@@ -1,0 +1,39 @@
+source_id	relation	target_id	target_label	start_year	end_year	evidence_url	note
+p_alexander_darwall	FOUNDED	org_devon_equity	Devon Equity Management	2019		https://www.devonem.com/	Founded after managing Jupiter European.
+p_andre_kostolany	AUTHORED	book_kostolany_money	The Art of Thinking About Money	1999		https://en.wikipedia.org/wiki/Andr%C3%A9_Kostolany	Best-selling investment book.
+p_ann_miura_ko	COFOUNDED	org_floodgate	Floodgate	2010		https://www.floodgate.com/	Co-founded the seed fund.
+p_bill_lipschutz	FOUNDED	org_hathersage	Hathersage Capital Management	1995		https://www.hathersage.com/	Founded FX-focused firm.
+p_bill_lipschutz	WORKED_AT	org_salomon_brothers	Salomon Brothers			https://en.wikipedia.org/wiki/Bill_Lipschutz	Star currency trader.
+p_geoff_wilson	FOUNDED	org_wilson_asset_management	Wilson Asset Management	1997		https://www.wilsonassetmanagement.com.au/	Founded the LIC manager.
+p_hamish_douglass	COFOUNDED	org_magellan	Magellan Financial Group	2006		https://www.magellangroup.com.au/	Co-founded with Chris Mackay.
+p_hamish_douglass	PARTNERED_WITH	p_chris_mackay	Chris Mackay	2006		https://www.magellangroup.com.au/	Magellan co-founders.
+p_jim_slater	FOUNDED	org_slater_walker	Slater Walker	1964	1975	https://en.wikipedia.org/wiki/Jim_Slater_(businessman)	Built and lost the conglomerate.
+p_jim_slater	AUTHORED	book_zulu_principle	The Zulu Principle	1992		https://en.wikipedia.org/wiki/The_Zulu_Principle	Classic UK growth-investing book.
+p_mark_slater	FOUNDED	org_slater_investments	Slater Investments	1994		https://www.slaterinvestments.com/	Founded the fund firm.
+p_william_eckhardt	FOUNDED	org_eckhardt_trading	Eckhardt Trading Company	1991		https://www.eckhardttrading.com/	Founded systematic CTA.
+p_william_eckhardt	PARTNERED_WITH	p_richard_dennis	Richard Dennis			https://en.wikipedia.org/wiki/Richard_Dennis	The Turtle Traders experiment.
+p_marty_schwartz	AUTHORED	book_pit_bull	Pit Bull: Lessons from Wall Street's Champion Day Trader	1998		https://en.wikipedia.org/wiki/Martin_Schwartz_(trader)	Trading memoir.
+p_tom_basso	FOUNDED	org_trendstat_capital	Trendstat Capital Management	1984		https://enjoytheride.world/	Trend-following CTA.
+p_vijay_kedia	FOUNDED	org_kedia_securities	Kedia Securities	1992		https://en.wikipedia.org/wiki/Vijay_Kedia	Personal investment vehicle.
+p_kerr_neilson	FOUNDED	org_platinum	Platinum Asset Management	1994		https://www.platinum.com.au/	Founded the global manager.
+p_kevin_oleary	FOUNDED	org_oleary_ventures	O'Leary Ventures	2018		https://www.olearyventures.com/	Venture and brand investing.
+p_kevin_oleary	COFOUNDED	org_softkey	SoftKey / The Learning Company	1986		https://en.wikipedia.org/wiki/Kevin_O%27Leary	Software company sold to Mattel.
+p_william_browne	LED	org_tweedy_browne	Tweedy, Browne Company			https://www.tweedyfunds.com/	Longtime managing director.
+p_william_browne	PARTNERED_WITH	p_christopher_browne	Christopher Browne			https://www.tweedyfunds.com/	Tweedy, Browne partners.
+p_david_webb	FOUNDED	org_webb_site	Webb-site.com	1998		https://webb-site.com/	Independent governance platform.
+p_chris_mackay	LED	org_mff_capital	MFF Capital Investments	2006		https://www.mffcapital.com.au/	Manages the listed investment company.
+p_chris_mackay	COFOUNDED	org_magellan	Magellan Financial Group	2006		https://www.magellangroup.com.au/	Co-founded with Hamish Douglass.
+p_hugh_young	LED	org_aberdeen_asia	Aberdeen / abrdn Asia	1985		https://www.abrdn.com/	Built the Asian equities franchise.
+p_chamath_palihapitiya	FOUNDED	org_social_capital	Social Capital	2011		https://www.socialcapital.com/	Founded the VC and growth firm.
+p_chamath_palihapitiya	WORKED_AT	org_facebook	Facebook			https://en.wikipedia.org/wiki/Chamath_Palihapitiya	Early growth executive.
+p_kenneth_andrade	FOUNDED	org_old_bridge_capital	Old Bridge Capital	2016		https://en.wikipedia.org/wiki/Kenneth_Andrade	Founded his own firm.
+p_kenneth_andrade	WORKED_AT	org_idfc_mf	IDFC Mutual Fund			https://en.wikipedia.org/wiki/Kenneth_Andrade	Star mid/small-cap manager.
+p_madhu_kela	FOUNDED	org_mk_ventures	MK Ventures			https://en.wikipedia.org/wiki/Madhusudan_Kela	Family-office investment platform.
+p_madhu_kela	WORKED_AT	org_reliance_capital	Reliance Capital			https://en.wikipedia.org/wiki/Madhusudan_Kela	Chief investment strategist.
+p_sanjay_bakshi	LED	org_valuequest_capital	ValueQuest Capital			https://fundooprofessor.wordpress.com/	Value fund adviser.
+p_sanjay_bakshi	WORKED_AT	org_flame_university	FLAME University			https://fundooprofessor.wordpress.com/	Taught behavioral finance and valuation.
+p_scott_minerd	LED	org_guggenheim	Guggenheim Partners	2005	2022	https://www.guggenheiminvestments.com/	Global Chief Investment Officer.
+p_richard_woolnough	LED	org_mandg	M&G Investments	2004		https://www.mandg.com/	Leading UK bond manager.
+p_richard_woolnough	MANAGED	fund_mg_optimal_income	M&G Optimal Income Fund	2006		https://www.mandg.com/	Flagship flexible bond fund.
+p_kenneth_dart	FOUNDED	org_dart_management	Dart Management			https://en.wikipedia.org/wiki/Kenneth_Dart	Distressed sovereign-debt vehicle.
+p_kenneth_dart	LED	org_dart_container	Dart Container			https://en.wikipedia.org/wiki/Kenneth_Dart	Family packaging business.

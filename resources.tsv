@@ -1,0 +1,982 @@
+id	person_id	type	title	publisher_or_platform	year_or_status	url	note
+r_buffett_letters	p_warren_buffett	letters	Berkshire Hathaway shareholder letters	Berkshire Hathaway	1977-2025	https://www.berkshirehathaway.com/letters/letters.html	Primary annual letters.
+r_buffett_archive	p_warren_buffett	video	CNBC Warren Buffett Archive	CNBC	active	https://www.cnbc.com/warren-buffett-archive/	Interviews and annual meeting clips.
+r_munger_almanack	p_charlie_munger	book	Poor Charlie's Almanack	Donning / Stripe Press	2005 / 2023	https://www.stripe.press/poor-charlies-almanack	Book of speeches and mental models.
+r_graham_security	p_benjamin_graham	book	Security Analysis	McGraw-Hill	1934	https://en.wikipedia.org/wiki/Security_Analysis_(book)	With David Dodd.
+r_graham_intelligent	p_benjamin_graham	book	The Intelligent Investor	Harper	1949	https://en.wikipedia.org/wiki/The_Intelligent_Investor	Foundational value investing text.
+r_fisher_common	p_philip_fisher	book	Common Stocks and Uncommon Profits	Harper	1958	https://en.wikipedia.org/wiki/Common_Stocks_and_Uncommon_Profits	Growth investing classic.
+r_templeton_foundation	p_john_templeton	bio	John Templeton Foundation history	John Templeton Foundation	active	https://www.templeton.org/news/the-purpose-of-the-john-templeton-foundation	Biography and founding context.
+r_lynch_one_up	p_peter_lynch	book	One Up on Wall Street	Simon & Schuster	1989	https://en.wikipedia.org/wiki/One_Up_on_Wall_Street	Popular investing book.
+r_lynch_fidelity	p_peter_lynch	fund_profile	Fidelity Magellan Fund	Fidelity	active	https://fundresearch.fidelity.com/mutual-funds/performance-and-risk/316184100	Current fund page.
+r_soros_open_society	p_george_soros	bio	George Soros biography	Open Society Foundations	active	https://www.opensocietyfoundations.org/george-soros	Official biography.
+r_soros_alchemy	p_george_soros	book	The Alchemy of Finance	Simon & Schuster	1987	https://en.wikipedia.org/wiki/The_Alchemy_of_Finance	Reflexivity book.
+r_dalio_founder	p_ray_dalio	official_bio	Our Founder	Bridgewater	active	https://www.bridgewater.com/our-founder	Official Bridgewater profile.
+r_dalio_principles	p_ray_dalio	book	Principles: Life and Work	Simon & Schuster	2017	https://www.bridgewater.com/_document/principles-excerpt?id=00000174-ffa8-d25e-a9ff-ffeabe9d0000	Excerpt hosted by Bridgewater.
+r_dalio_debt	p_ray_dalio	book_pdf	Principles for Navigating Big Debt Crises	Bridgewater	active	https://bridgewater.com/big-debt-crises/principles-for-navigating-big-debt-crises-by-ray-dalio.pdf	Free PDF.
+r_dalio_lex	p_ray_dalio	podcast	Lex Fridman Podcast: Ray Dalio	Lex Fridman Podcast	2019	https://podcasts.apple.com/us/podcast/ray-dalio-principles-the-economic-machine-artificial/id1434243584?i=1000458453499	Long-form interview.
+r_simons_paper	p_jim_simons	paper	Medallion Fund analysis	Cornell Capital Group	2019	https://www.cornell-capital.com/uploads/papers/medallion-fund.pdf	Secondary performance analysis.
+r_simons_book	p_jim_simons	book	The Man Who Solved the Market	Gregory Zuckerman	2019	https://en.wikipedia.org/wiki/The_Man_Who_Solved_the_Market	Biography of Simons/Renaissance.
+r_thorp_beat	p_edward_thorp	book	Beat the Dealer	Random House	1962	https://en.wikipedia.org/wiki/Beat_the_Dealer	Probability edge classic.
+r_thorp_market	p_edward_thorp	book	A Man for All Markets	Random House	2017	https://en.wikipedia.org/wiki/A_Man_for_All_Markets	Autobiography.
+r_marks_memos	p_howard_marks	memos	The Complete Collection	Oaktree	active	https://www.oaktreecapital.com/docs/default-source/memos/the-complete-collection.pdf	Official memo anthology.
+r_marks_important	p_howard_marks	book	The Most Important Thing	Columbia University Press	2011	https://cup.columbia.edu/book/the-most-important-thing/9780231527095/	Book based on memos.
+r_klarman_baupost	p_seth_klarman	bio	Seth A. Klarman profile	Baupost	active	https://www.baupost.com/Team/Seth-A-Klarman	Official team profile.
+r_klarman_margin	p_seth_klarman	book	Margin of Safety	HarperBusiness	1991	https://books.google.com/books/about/Margin_of_Safety.html?id=l2GEzwEACAAJ	Out-of-print book.
+r_greenblatt_genius	p_joel_greenblatt	book	You Can Be a Stock Market Genius	Simon & Schuster	1997	https://en.wikipedia.org/wiki/Joel_Greenblatt	Special situations classic.
+r_burry_bigshort	p_michael_burry	book	The Big Short	W. W. Norton	2010	https://en.wikipedia.org/wiki/The_Big_Short	Includes Burry subprime case.
+r_gross_pimco	p_bill_gross	fund_profile	PIMCO Total Return Fund	PIMCO	active	https://www.pimco.com/us/en/documents/9f9eb2387611ff684c81dbd73d8f6204c964fcfc3c311ff90af148de4405d97b8e9f4d533df52437400635e9607e831b?app=dot	Fund profile.
+r_bogle_archive	p_john_bogle	archive	The Bogle Archive	Bogle Center	active	https://boglecenter.net/bogle-archive/	Speeches and memos.
+r_bogle_indexing	p_john_bogle	article	50 years. 50 facts. Indexing since 1976.	Vanguard	2026	https://corporate.vanguard.com/content/corporatesite/us/en/corp/articles/50-years-50-facts-indexing-since-1976.html	Official indexing history.
+r_swensen_pioneering	p_david_swensen	book	Pioneering Portfolio Management	Free Press	2000	https://en.wikipedia.org/wiki/David_F._Swensen	Endowment model book.
+r_icahn_reports	p_carl_icahn	website	Icahn Enterprises investor relations	Icahn Enterprises	active	https://www.ielp.com/	Public company materials.
+r_tudor_profile	p_paul_tudor_jones	bio	Paul Tudor Jones profile	Wikipedia	active	https://en.wikipedia.org/wiki/Paul_Tudor_Jones	Starting source.
+r_robertson_profile	p_julian_robertson	bio	Julian Robertson profile	Wikipedia	active	https://en.wikipedia.org/wiki/Julian_Robertson	Starting source.
+r_morningstar_decade	p_bruce_berkowitz	award	Fund Managers of the Decade	Morningstar	2010	https://newsroom.morningstar.com/newsroom/news-archive/press-release-details/2010/Morningstar-Names-Bruce-Berkowitz-David-Herro-and-Bill-Gross-Fund-Managers-of-the-Decade/default.aspx	Award source.
+r_morningstar_decade_herro	p_david_herro	award	Fund Managers of the Decade	Morningstar	2010	https://newsroom.morningstar.com/newsroom/news-archive/press-release-details/2010/Morningstar-Names-Bruce-Berkowitz-David-Herro-and-Bill-Gross-Fund-Managers-of-the-Decade/default.aspx	Award source.
+r_rajiv_morningstar	p_rajiv_jain	award	2012 U.S. Fund Manager of the Year	Morningstar	2013	https://newsroom.morningstar.com/newsroom/news-archive/press-release-details/2013/Morningstar-Announces-2012-US-Fund-Manager-of-the-Year-Award-Winners/default.aspx	Award source.
+r_ark_big_ideas	p_cathie_wood	research	Big Ideas 2026	ARK Invest	2026	https://europe.ark-funds.com/wp-content/uploads/2026/01/Press-Release-Big-Ideas-2026.pdf	Current ARK research entry.
+r_fundsmith_docs	p_terry_smith	letters	Fundsmith documents and annual letters	Fundsmith	active	https://www.fundsmith.co.uk/documents	Official letters.
+r_fundsmith_manual	p_terry_smith	manual	Fundsmith Owner's Manual	Fundsmith	active	https://www.fundsmith.co.uk/media/t5vjdlkm/fsf-owners-manual.pdf	Investment approach.
+r_lindsell_business	p_nick_train	bio	Our Business	Lindsell Train	active	https://www.lindselltrain.com/about-us/our-business/	Official history.
+r_lindsell_approach	p_nick_train	method	Investment Approach	Lindsell Train	active	https://www.lindselltrain.com/about-us/investment-approach/	Official philosophy.
+r_parames_award	p_francisco_parames	award	Pan-Europe Fund Manager of the Year	Morningstar	2010	https://newsroom.morningstar.com/newsroom/news-archive/press-release-details/2010/Morningstar-Inc-Announces-Pan-Europe-Fund-Manager-of-the-Year-Award-Winners/default.aspx	Award source.
+r_carmignac_award	p_edouard_carmignac	award	Pan-Europe Fund Manager of the Year	Morningstar	2010	https://newsroom.morningstar.com/newsroom/news-archive/press-release-details/2010/Morningstar-Inc-Announces-Pan-Europe-Fund-Manager-of-the-Year-Award-Winners/default.aspx	Award source.
+r_lilu_bio	p_li_lu	bio	Asia Society Li Lu bio	Asia Society	2015	https://asiasociety.org/files/uploads/467files/Li%20Lu%20bio%20012115.pdf	Biography PDF.
+r_lilu_interview	p_li_lu	interview	Li Lu interview notes	Columbia / value community	2021	https://cdn.fs.teachablecdn.com/QVjusjzcRrVU9Xsiu1q5	Interview transcript-like source.
+r_zhang_lei_value	p_zhang_lei	book	价值	Zhejiang Education Publishing	2020	https://book.douban.com/subject/35188185/	Chinese book reference.
+r_duan_scmp	p_duan_yongping	article	Duan Yongping praises Temu	SCMP	2025	https://www.scmp.com/tech/big-tech/article/3293630/pdds-chinese-american-billionaire-investor-duan-yongping-heaps-praise-temu	Recent public article.
+r_jhunjhunwala_forbes	p_rakesh_jhunjhunwala	article	Rakesh Jhunjhunwala profile	Forbes India	2022	https://www.forbesindia.com/article/news/rakesh-jhunjhunwala-the-billionaireinvestor-who-lived-on-his-own-terms-and-never-gave-up/78971/1	Obituary/profile.
+r_pabrai_dhandho	p_mohnish_pabrai	book	The Dhandho Investor	Wiley	2007	https://en.wikipedia.org/wiki/Mohnish_Pabrai	Book and biography start.
+r_spier_education	p_guy_spier	book	The Education of a Value Investor	Palgrave Macmillan	2014	https://en.wikipedia.org/wiki/Guy_Spier	Autobiography.
+r_oneil_how	p_william_oneil	book	How to Make Money in Stocks	McGraw-Hill	1988	https://en.wikipedia.org/wiki/William_O%27Neil_(businessman)	CAN SLIM book.
+r_darvas_book	p_nicolas_darvas	book	How I Made $2,000,000 in the Stock Market	Lyle Stuart	1960	https://en.wikipedia.org/wiki/Nicolas_Darvas	Darvas Box source.
+r_livermore_reminiscences	p_jesse_livermore	book	Reminiscences of a Stock Operator	George H. Doran	1923	https://en.wikipedia.org/wiki/Reminiscences_of_a_Stock_Operator	Classic trader biography novel.
+r_lin_yuan_wiki	p_lin_yuan	bio	林园	Wikipedia / zh	active	https://zh.wikipedia.org/wiki/%E6%9E%97%E5%9B%AD_(%E6%8A%95%E8%B5%84%E4%BA%BA)	Needs stronger primary source.
+r_dan_bin_wiki	p_dan_bin	bio	但斌	Wikipedia / zh	active	https://zh.wikipedia.org/wiki/%E4%BD%86%E6%96%8C	Needs stronger primary source.
+r_feng_liu_wiki	p_feng_liu	bio	冯柳	Wikipedia / zh	active	https://zh.wikipedia.org/wiki/%E5%86%AF%E6%9F%B3	Needs stronger primary source.
+r_morningstar_hall	p_joel_tillinghast	award	Morningstar Fund Manager Hall of Fame	Morningstar	2007	https://newsroom.morningstar.com/newsroom/news-archive/press-release-details/2007/Morningstar-Hall-of-Fame-Fund-Manager-of-the-Year-Winners/default.aspx	Useful list for expansion.
+r_market_wizards	p_bruce_kovner	book	Market Wizards	Jack Schwager	1989	https://www.phoenixassetmanagement.com/insights/reading-room/market-wizards-interviews-top-traders	Interview collection.
+r_new_market_wizards	p_linda_raschke	book	The New Market Wizards	Jack Schwager	1992	https://marketswiki.com/wiki/Market_Wizards	Interview collection.
+r_forbes_midas_2025	p_neil_shen	ranking	Forbes Midas List 2025	Forbes	2025	https://www.forbes.com/lists/midas/	VC ranking source.
+r_forbes_midas_europe_2025	p_danny_rimer	ranking	Forbes Midas Europe 2025	Forbes	2025	https://www.forbes.com/midas-europe/	European VC ranking source.
+r_bogle_archive_extra	p_john_bogle	archive	Bogle speeches and memos	Bogle Center	active	https://boglecenter.net/bogle-archive/	Primary archive for Bogle.
+r_oakmark_nygren	p_bill_nygren	bio	Bill Nygren profile	Oakmark	active	https://www.oakmark.com/our-team/bill-nygren/	Official profile.
+r_icici_naren	p_sankaran_naren	bio	S. Naren leadership profile	ICICI Prudential AMC	active	https://www.icicipruamc.com/about-us/leadership/s-naren	Official profile.
+r_nbim_tangen	p_nicolai_tangen	bio	Nicolai Tangen profile	NBIM	active	https://www.nbim.no/en/about-us/leader-group/leadergroup-persons/nicolai-tangen/	Official profile.
+r_nbim_podcast	p_nicolai_tangen	podcast	In Good Company	NBIM	active	https://www.nbim.no/en/publications/podcast/	Podcast hosted by Tangen.
+r_fundsmith_terry	p_terry_smith	letters	Fundsmith annual letters	Fundsmith	active	https://www.fundsmith.co.uk/documents	Official documents.
+r_lindsell_train	p_nick_train	method	Lindsell Train investment approach	Lindsell Train	active	https://www.lindselltrain.com/about-us/investment-approach/	Official philosophy.
+r_baupost_klarman	p_seth_klarman	bio	Seth Klarman profile	Baupost	active	https://www.baupost.com/Team/Seth-A-Klarman	Official profile.
+r_berkshire_letters_extra	p_warren_buffett	letters	Berkshire Hathaway letters	Berkshire Hathaway	active	https://www.berkshirehathaway.com/letters/letters.html	Primary letters.
+r_bridgewater_founder_extra	p_ray_dalio	bio	Ray Dalio founder story	Bridgewater	active	https://www.bridgewater.com/our-founder	Official profile.
+r_asness_wiki	p_cliff_asness	bio	Cliff Asness profile	Wikipedia	active	https://en.wikipedia.org/wiki/Cliff_Asness	Starting source.
+r_deshaw_wiki	p_david_shaw	bio	David E. Shaw profile	Wikipedia	active	https://en.wikipedia.org/wiki/David_E._Shaw	Starting source.
+r_two_sigma_overdeck	p_john_overdeck	bio	John Overdeck profile	Wikipedia	active	https://en.wikipedia.org/wiki/John_Overdeck	Starting source.
+r_two_sigma_siegel	p_david_siegel_twosigma	bio	David Siegel profile	Wikipedia	active	https://en.wikipedia.org/wiki/David_Siegel_(computer_scientist)	Starting source.
+r_citadel_griffin	p_kenneth_griffin	bio	Ken Griffin profile	Wikipedia	active	https://en.wikipedia.org/wiki/Kenneth_C._Griffin	Starting source.
+r_tiger_robertson_extra	p_julian_robertson	bio	Julian Robertson profile	Wikipedia	active	https://en.wikipedia.org/wiki/Julian_Robertson	Starting source.
+r_pershing_ackman	p_bill_ackman	bio	Bill Ackman profile	Wikipedia	active	https://en.wikipedia.org/wiki/Bill_Ackman	Starting source.
+r_thirdpoint_loeb	p_daniel_loeb	bio	Daniel Loeb profile	Wikipedia	active	https://en.wikipedia.org/wiki/Daniel_S._Loeb	Starting source.
+r_greenlight_einhorn	p_david_einhorn	bio	David Einhorn profile	Wikipedia	active	https://en.wikipedia.org/wiki/David_Einhorn_(hedge_fund_manager)	Starting source.
+r_appaloosa_tepper	p_david_tepper	bio	David Tepper profile	Wikipedia	active	https://en.wikipedia.org/wiki/David_Tepper	Starting source.
+r_ren_peter_brown	p_peter_brown	bio	Peter Brown profile	Wikipedia	active	https://en.wikipedia.org/wiki/Peter_Brown_(businessman)	Starting source.
+r_turtle_dennis	p_richard_dennis	bio	Richard Dennis profile	Wikipedia	active	https://en.wikipedia.org/wiki/Richard_Dennis	Starting source.
+r_turtle_eckhardt	p_william_eckhardt	bio	William Eckhardt profile	Wikipedia	active	https://en.wikipedia.org/wiki/William_Eckhardt	Starting source.
+r_seykota	p_ed_seykota	bio	Ed Seykota profile	Wikipedia	active	https://en.wikipedia.org/wiki/Ed_Seykota	Starting source.
+r_larry_hite	p_larry_hite	bio	Larry Hite profile	Wikipedia	active	https://en.wikipedia.org/wiki/Larry_Hite	Starting source.
+r_minervini	p_mark_minervini	bio	Mark Minervini profile	Wikipedia	active	https://en.wikipedia.org/wiki/Mark_Minervini	Starting source.
+r_damodaran	p_aswath_damodaran	data	Damodaran valuation data / profile	Wikipedia	active	https://en.wikipedia.org/wiki/Aswath_Damodaran	Valuation educator source.
+r_mauboussin	p_michael_mauboussin	bio	Michael Mauboussin profile	Wikipedia	active	https://en.wikipedia.org/wiki/Michael_Mauboussin	Decision science source.
+r_india_damani	p_rakesh_damani	bio	Radhakishan Damani profile	Wikipedia	active	https://en.wikipedia.org/wiki/Radhakishan_Damani	Starting source.
+r_india_raamdeo	p_raamdeo_agrawal	bio	Raamdeo Agrawal profile	Wikipedia	active	https://en.wikipedia.org/wiki/Raamdeo_Agrawal	Starting source.
+r_india_saurabh	p_saurabh_mukherjea	bio	Saurabh Mukherjea profile	Wikipedia	active	https://en.wikipedia.org/wiki/Saurabh_Mukherjea	Starting source.
+r_china_wang_yawei	p_wang_yawei	bio	王亚伟	中文百科	active	https://zh.wikipedia.org/wiki/%E7%8E%8B%E4%BA%9A%E4%BC%9F	Needs stronger primary source.
+r_china_qiu_guolu	p_qiu_guolu	bio	邱国鹭	百度百科	active	https://baike.baidu.com/item/%E9%82%B1%E5%9B%BD%E9%B9%AD	Needs stronger primary source.
+r_china_zhang_kun	p_zhang_kun	bio	张坤	百度百科	active	https://baike.baidu.com/item/%E5%BC%A0%E5%9D%A4/22645932	Needs stronger primary source.
+r_china_zhu_shaoxing	p_zhu_shaoxing	bio	朱少醒	百度百科	active	https://baike.baidu.com/item/%E6%9C%B1%E5%B0%91%E9%86%92	Needs stronger primary source.
+r_china_xie_zhiyu	p_xie_zhiyu	bio	谢治宇	百度百科	active	https://baike.baidu.com/item/%E8%B0%A2%E6%B2%BB%E5%AE%87	Needs stronger primary source.
+r_china_fu_pengbo	p_fu_pengbo	bio	傅鹏博	百度百科	active	https://baike.baidu.com/item/%E5%82%85%E9%B9%8F%E5%8D%9A	Needs stronger primary source.
+r_china_zhao_danyang	p_zhao_danyang	bio	赵丹阳	Wikipedia / zh	active	https://zh.wikipedia.org/wiki/%E8%B5%B5%E4%B8%B9%E9%98%B3	Needs stronger primary source.
+r_china_ge_weidong	p_ge_weidong	bio	葛卫东	百度百科	active	https://baike.baidu.com/item/%E8%91%9B%E5%8D%AB%E4%B8%9C	Needs stronger primary source.
+r_vc_alfred_lin	p_alfred_lin	ranking	Forbes Midas List 2025	Forbes	2025	https://www.forbes.com/lists/midas/	Ranking source.
+r_vc_midas_2025	p_peter_fenton	ranking	Forbes Midas List 2025	Forbes	2025	https://www.forbes.com/midas/	Ranking source.
+r_vc_doug_roelof	p_doug_leone	ranking	Forbes Midas continuity note	Forbes Spain	2025	https://forbes.es/listas/721540/lista-forbes-los-principales-inversores-de-capital-riesgo-del-mundo-en-2025/	Continuity source.
+r_vc_john_doerr	p_john_doerr	bio	John Doerr profile	Wikipedia	active	https://en.wikipedia.org/wiki/John_Doerr	Starting source.
+r_vc_bill_gurley	p_bill_gurley	bio	Bill Gurley profile	Wikipedia	active	https://en.wikipedia.org/wiki/Bill_Gurley	Starting source.
+r_vc_marc	p_marc_andreessen	bio	Marc Andreessen profile	Wikipedia	active	https://en.wikipedia.org/wiki/Marc_Andreessen	Starting source.
+r_vc_peter_thiel	p_peter_thiel	bio	Peter Thiel profile	Wikipedia	active	https://en.wikipedia.org/wiki/Peter_Thiel	Starting source.
+r_vc_fred_wilson	p_fred_wilson	blog	AVC blog / profile	Wikipedia	active	https://en.wikipedia.org/wiki/Fred_Wilson_(financier)	Blog/profile starting source.
+r_joe_lonsdale_8vc	p_joe_lonsdale	official_profile	Joe Lonsdale	8VC	active	https://8vc.com/team/joe-lonsdale	Official 8VC profile with firm AUM and company-building claims.
+r_joe_lonsdale_home	p_joe_lonsdale	official_website	Joe Lonsdale official site	Joe Lonsdale	active	https://joelonsdale.com/	Official personal site.
+r_paul_graham_bio	p_paul_graham	official_bio	Bio	Paul Graham	active	https://www.paulgraham.com/bio.html?viewfullsite=1	Official biography with YC startup examples.
+r_paul_graham_wiki	p_paul_graham	encyclopedia_profile	Paul Graham	Wikipedia	active	https://en.wikipedia.org/wiki/Paul_Graham_(programmer)	Secondary profile.
+r_alfred_winslow_jones_wiki	p_alfred_winslow_jones	encyclopedia_profile	Alfred Winslow Jones	Wikipedia	active	https://en.wikipedia.org/wiki/Alfred_Winslow_Jones	Historical starting source.
+r_alfred_winslow_jones_fa	p_alfred_winslow_jones	article	Hedge Fund History: The Golden Age of Hedge Funds	Financial Advisor	active	https://www.fa-mag.com/news/hedge-fund-history--the-golden-age-of-hedge-funds-6346.html	Secondary historical hedge-fund source.
+r_chris_rokos_chatham	p_chris_rokos	official_profile	Chris Rokos	Chatham House	active	https://www.chathamhouse.org/about-us/our-people/chris-rokos	Strong profile verifying Founder & CIO role.
+r_chris_rokos_rokos	p_chris_rokos	official_website	About	Rokos Capital Management	active	https://www.rokoscapital.com/about	Official firm source.
+r_larry_robbins_forbes	p_larry_robbins	profile	Larry Robbins	Forbes	active	https://www.forbes.com/profile/larry-robbins/	Profile with founder/CEO/AUM detail.
+r_larry_robbins_sec	p_larry_robbins	filing	SEC filing mentioning Glenview role	SEC / issuer filing	2021	https://d18rn0p25nwr6d.cloudfront.net/CIK-0001804176/53e355ed-f0d4-4e0b-866b-6775b8ddb144.pdf	Strong filing source for founder/PM/CEO role.
+r_nancy_zimmerman_bracebridge	p_nancy_zimmerman	official_website	About	Bracebridge Capital	active	https://www.bracebridgecapital.com/about/	Official firm strategy source.
+r_nancy_zimmerman_wiki	p_nancy_zimmerman	encyclopedia_profile	Nancy Zimmerman	Wikipedia	active	https://en.wikipedia.org/wiki/Nancy_Zimmerman	Secondary profile.
+r_ann_lamont_oak	p_ann_lamont	official_profile	Annie Lamont	Oak HC/FT	active	https://www.oakhcft.com/team-members/annie-lamont	Official profile.
+r_ann_lamont_mckinsey	p_ann_lamont	interview	An interview with healthcare venture capitalist Annie Lamont	McKinsey	2020	https://www.mckinsey.com/industries/healthcare/our-insights/the-shift-to-virtual-and-home-care-an-interview-with-annie-lamont	Interview.
+r_eugene_kleiner_kp	p_eugene_kleiner	official_history	Our History	Kleiner Perkins	active	https://www.kleinerperkins.com/our-history	Official firm history.
+r_eugene_kleiner_wiki	p_eugene_kleiner	encyclopedia_profile	Eugene Kleiner	Wikipedia	active	https://en.wikipedia.org/wiki/Eugene_Kleiner	Secondary historical profile.
+r_garry_tan_yc	p_garry_tan	official_profile	Garry Tan	Y Combinator	active	https://www.ycombinator.com/people/garry-tan	Official YC profile.
+r_garry_tan_tc	p_garry_tan	article	Garry Tan is the next president and CEO of Y Combinator	TechCrunch	2022	https://techcrunch.com/2022/08/29/garry-tan-is-the-next-president-and-ceo-of-y-combinator/	Strong transition/profile source.
+r_paul_singer_elliott	p_paul_singer	official_profile	Paul Singer	Elliott Management	active	https://www.elliottmgmt.com/who-we-are/paul-singer/	Official role source.
+r_paul_singer_wiki	p_paul_singer	encyclopedia_profile	Paul Singer	Wikipedia	active	https://en.wikipedia.org/wiki/Paul_Singer_(businessman)	Secondary profile.
+r_barry_rosenstein_jana	p_barry_rosenstein	official_profile	Barry Rosenstein	JANA Partners	active	https://www.janapartners.com/leadership/Barry%20Rosenstein	Official leadership source.
+r_barry_rosenstein_wiki	p_barry_rosenstein	encyclopedia_profile	Barry Rosenstein	Wikipedia	active	https://en.wikipedia.org/wiki/Barry_Rosenstein	Secondary profile.
+r_nir_bar_dea_bridgewater	p_nir_bar_dea	official_profile	Nir Bar Dea	Bridgewater Associates	active	https://www.bridgewater.com/people/nir-bar-dea	Official profile.
+r_nir_bar_dea_bloomberg	p_nir_bar_dea	interview	CEO Nir Bar Dea Joins Bloomberg Invest	Bridgewater Associates	2025	https://www.bridgewater.com/in-the-news/ceo-nir-bar-dea-joins-bloomberg-invest-to-discuss-global-paradigm-shifts-and-bridgewaters-playbook	Interview/event source.
+r_jim_breyer_breyer	p_jim_breyer	official_profile	Jim Breyer	Breyer Capital	active	https://breyercapital.com/jim-breyer/	Official profile.
+r_jim_breyer_wiki	p_jim_breyer	encyclopedia_profile	Jim Breyer	Wikipedia	active	https://en.wikipedia.org/wiki/Jim_Breyer	Secondary profile.
+r_alexis_ohanian_776	p_alexis_ohanian	official_profile	Alexis Ohanian	Seven Seven Six	active	https://sevensevensix.com/team/1	Official team profile.
+r_alexis_ohanian_site	p_alexis_ohanian	official_website	Alexis Ohanian	Personal website	active	https://alexisohanian.com/	Personal website.
+r_andrew_hall_wiki	p_andrew_hall	encyclopedia_profile	Andrew Hall	Wikipedia	active	https://en.wikipedia.org/wiki/Andrew_Hall_(hedge_fund_manager)	Secondary profile.
+r_andrew_hall_cnbc	p_andrew_hall	article	Oil trading god Andy Hall says he has met his match: robots	CNBC	2017	https://www.cnbc.com/2017/08/14/oil-trading-god-andy-hall-says-hes-met-his-match-robots.html	Closure/drawdown context.
+r_greg_coffey_kirkoswald	p_greg_coffey	official_website	Who We Are	Kirkoswald Capital Partners	active	https://www.kirkoswald.com/who-we-are	Official firm strategy source.
+r_greg_coffey_wiki	p_greg_coffey	encyclopedia_profile	Greg Coffey	Wikipedia	active	https://en.wikipedia.org/wiki/Greg_Coffey	Secondary profile.
+r_nicola_horlick_site	p_nicola_horlick	official_website	Nicola Horlick	Personal website	active	https://www.nicolahorlick.co.uk/	Official/personal profile entry.
+r_nicola_horlick_wiki	p_nicola_horlick	encyclopedia_profile	Nicola Horlick	Wikipedia	active	https://en.wikipedia.org/wiki/Nicola_Horlick	Secondary profile and career risk context.
+r_tao_li_tengyue	p_tao_li	official_profile	Tao Li	Teng Yue Partners	active	https://tengyuepartners.com/tao-li/	Official founder/managing-partner source.
+r_tao_li_tengyue_about	p_tao_li	official_website	About Teng Yue Partners	Teng Yue Partners	active	https://tengyuepartners.com/about-us/	Official firm strategy source.
+r_daniel_zwirn_arena	p_daniel_zwirn	official_profile	Daniel Zwirn	Arena Investors	active	https://www.arenaco.com/team/daniel-zwirn/	Official co-founder profile.
+r_daniel_zwirn_newsroom	p_daniel_zwirn	official_website	Newsroom	Arena Investors	active	https://www.arenaco.com/newsroom/	Official interview/commentary index.
+r_bryan_rosenblatt_craft	p_bryan_rosenblatt	official_profile	Bryan Rosenblatt	Craft Ventures	active	https://www.craftventures.com/team/bryan-rosenblatt	Official venture-partner profile.
+r_bryan_rosenblatt_craft_posts	p_bryan_rosenblatt	official_blog	Bryan Rosenblatt blog posts	Craft Ventures	active	https://www.craftventures.com/team/bryan-rosenblatt	Official investment posts source.
+r_joanne_wilson_gothamgal	p_joanne_wilson	official_profile	About Gotham Gal	Gotham Gal	active	https://gothamgal.com/about-gothamgal/	Official profile and portfolio scale source.
+r_joanne_wilson_wiki	p_joanne_wilson	encyclopedia_profile	Joanne Wilson	Wikipedia	active	https://en.wikipedia.org/wiki/Joanne_Wilson	Secondary profile.
+r_jewel_burks_site	p_jewel_burks_solomon	official_profile	Jewel Burks Solomon	Personal website	active	https://www.jewelmelanie.com/	Official profile.
+r_jewel_burks_tc	p_jewel_burks_solomon	article	Collab Capital closes $75M Fund II	TechCrunch	2025	https://techcrunch.com/2025/06/11/jewel-burks-solomons-collab-capital-has-closed-a-new-75m-fund/	Fund context.
+r_sitar_teli_connect	p_sitar_teli	official_profile	Sitar Teli	Connect Ventures	active	https://www.connectventures.co/team-members/sitar-teli	Official managing-partner profile.
+r_sitar_teli_connect_home	p_sitar_teli	official_website	Connect Ventures	Connect Ventures	active	https://www.connectventures.co/	Official firm strategy and portfolio source.
+r_wally_wang_sav	p_wally_wang	official_profile	Wally Wang	SAV	active	https://www.sav.vc/team/wally-wang	Official founding/managing-partner profile.
+r_wally_wang_sav_about	p_wally_wang	official_website	About Us	SAV	active	https://www.sav.vc/team/wally-wang	Official team/firm source.
+r_vikram_chachra_8i_team	p_vikram_chachra	official_profile	Team	8i Ventures	active	https://www.8ivc.com/team	Official GP/CIO source.
+r_vikram_chachra_8i_home	p_vikram_chachra	official_website	8i Ventures	8i Ventures	active	https://www.8ivc.com/	Official firm source.
+r_bruce_gibney_wiki	p_bruce_gibney	encyclopedia_profile	Bruce Gibney	Wikipedia	active	https://en.wikipedia.org/wiki/Bruce_Gibney	Secondary profile.
+r_bruce_gibney_tc	p_bruce_gibney	article	Founders Fund Partner Bruce Gibney Has Left The Firm	TechCrunch	2012	https://techcrunch.com/2012/12/11/founders-fund-bruce-gibney/	Role/exit source.
+r_ethan_cho_ventureoracle	p_ethan_cho	official_profile	Ethan Cho	VentureOracle	active	https://www.ventureoracle.kr/about/ethan-cho	Official profile.
+r_ethan_cho_ai_native	p_ethan_cho	essay	AI Native VC	VentureOracle	active	https://www.ventureoracle.kr/concepts/ai-native-vc	Investment process source.
+r_ian_wace_mw	p_ian_wace	official_website	About Us	Marshall Wace	active	https://www.mwam.com/about-us/	Official firm source.
+r_ian_wace_wiki	p_ian_wace	encyclopedia_profile	Ian Wace	Wikipedia	active	https://en.wikipedia.org/wiki/Ian_Wace	Secondary profile.
+r_james_dinan_cnbc_reg	p_james_dinan	interview	Hedge Fund CEO: We're Safe from Regulation...For Now	CNBC	2010	https://www.cnbc.com/2010/05/19/hedge-fund-ceo-were-safe-from-regulationfor-now.html	Role/interview source.
+r_james_dinan_cnbc_rules	p_james_dinan	interview	3 stocks, 3 investing rules from a billionaire	CNBC	2014	https://www.cnbc.com/2014/03/06/3-stocks-3-investing-rules-from-a-billionaire.html	Investment-style source.
+r_jeffrey_ubben_exxon	p_jeffrey_w_ubben	profile	Jeffrey W. Ubben	ExxonMobil	active	https://corporate.exxonmobil.com/corporate-governance/board-of-directors/jeffrey-ubben	Board bio with investment background.
+r_jeffrey_ubben_prn	p_jeffrey_w_ubben	press_release	ValueAct Capital Founder Jeff Ubben to Retire to Launch Inclusive Capital Partners	PR Newswire	2020	https://www.prnewswire.com/news-releases/valueact-capital-founder-jeff-ubben-to-retire-to-launch-inclusive-capital-partners-301082555.html	Retirement/new firm source.
+r_ole_halvorsen_wiki	p_ole_andreas_halvorsen	encyclopedia_profile	Ole Andreas Halvorsen	Wikipedia	active	https://en.wikipedia.org/wiki/Ole_Andreas_Halvorsen	Secondary profile.
+r_ole_halvorsen_viking_wiki	p_ole_andreas_halvorsen	encyclopedia_profile	Viking Global Investors	Wikipedia	active	https://en.wikipedia.org/wiki/Viking_Global_Investors	Firm source.
+r_paul_marshall_mw	p_paul_marshall	official_website	About Us	Marshall Wace	active	https://www.mwam.com/about-us/	Official firm source.
+r_paul_marshall_mw_wiki	p_paul_marshall	encyclopedia_profile	Marshall Wace	Wikipedia	active	https://en.wikipedia.org/wiki/Marshall_Wace	Secondary firm profile.
+r_robert_citrone_milken	p_robert_citrone	profile	Rob Citrone	Milken Institute	active	https://milkeninstitute.org/events/global-investors-symposium-mexico-city-2024/speakers/rob-citrone	Speaker bio.
+r_robert_citrone_discovery_bw	p_robert_citrone	press_release	Discovery Capital Management Will Vote For WaterMill Proposals	Business Wire	2020	https://www.businesswire.com/news/home/20201110006218/en/Discovery-Capital-Management-Will-Vote-For-All-of-WaterMills-Stated-Proposals-at-Ziopharm-Oncology	Firm founder source.
+r_ewan_kirk_wiki	p_ewan_kirk	encyclopedia_profile	Ewan Kirk	Wikipedia	active	https://en.wikipedia.org/wiki/Ewan_Kirk	Secondary profile.
+r_ewan_kirk_cantab_wiki	p_ewan_kirk	encyclopedia_profile	Cantab Capital Partners	Wikipedia	active	https://en.wikipedia.org/wiki/Cantab_Capital_Partners	Firm/source profile.
+r_bill_maris_s32	p_bill_maris	official_profile	Bill Maris	S32	active	https://www.s32.com/team/bill-maris	Official profile.
+r_bill_maris_cnbc	p_bill_maris	article	Bill Maris, ex-Google Ventures, brings in new hires at Section 32	CNBC	2020	https://www.cnbc.com/2020/05/20/bill-maris-ex-google-ventures-brings-in-new-hires-at-section-32.html	Firm/team context.
+r_liang_wenfeng_highflyer	p_liang_wenfeng	official_website	High-Flyer Quant	High-Flyer	active	https://www.highflyerquantum.com/	Official firm/cofounder source.
+r_liang_wenfeng_forbes	p_liang_wenfeng	profile	Liang Wenfeng	Forbes	active	https://www.forbes.com/profile/liang-wenfeng/	Profile.
+r_martin_schwartz_wiki	p_martin_s_schwartz	encyclopedia_profile	Martin S. Schwartz	Wikipedia	active	https://en.wikipedia.org/wiki/Martin_S._Schwartz	Secondary profile.
+r_martin_schwartz_pitbull	p_martin_s_schwartz	book	Pit Bull	HarperCollins	1998	https://www.harpercollins.com/products/pit-bull-martin-schwartz	Book source.
+r_adam_sender_wiki	p_adam_sender	encyclopedia_profile	Adam Sender	Wikipedia	active	https://en.wikipedia.org/wiki/Adam_Sender	Secondary profile.
+r_adam_sender_frick	p_adam_sender	profile	Sender, Adam D.	Frick Archives	active	https://research.frick.org/directory/detail/2331	Art/history profile verifying hedge fund manager/CEO context.
+r_hugh_sloane_wiki	p_hugh_sloane	encyclopedia_profile	Hugh Sloane	Wikipedia	active	https://en.wikipedia.org/wiki/Hugh_Sloane	Secondary profile.
+r_hugh_sloane_adv	p_hugh_sloane	filing	Sloane Robinson ADV	SEC IAPD	active	https://reports.adviserinfo.sec.gov/reports/ADV/161350/PDF/161350.pdf	Regulatory firm source.
+r_john_armitage_wiki	p_john_armitage	encyclopedia_profile	John Armitage	Wikipedia	active	https://en.wikipedia.org/wiki/John_Armitage_(investor)	Secondary profile.
+r_john_armitage_egerton	p_john_armitage	encyclopedia_profile	Egerton Capital	Wikipedia	active	https://en.wikipedia.org/wiki/Egerton_Capital	Firm profile.
+r_jeffrey_talpins_element	p_jeffrey_talpins	official_profile	Jeffrey Talpins	Element Capital	active	https://www.elementcapital.com/jeffrey-talpins	Official profile.
+r_jeffrey_talpins_element_wiki	p_jeffrey_talpins	encyclopedia_profile	Element Capital Management	Wikipedia	active	https://en.wikipedia.org/wiki/Element_Capital_Management	Firm profile.
+r_nathan_anderson_ap	p_nathan_anderson	article	Hindenburg Research founder says he is closing shop	Associated Press	2025	https://apnews.com/article/7b15103ccb72779aeb89ec66a5c0e4bc	Closure/impact source.
+r_nathan_anderson_hindenburg_wiki	p_nathan_anderson	encyclopedia_profile	Hindenburg Research	Wikipedia	active	https://en.wikipedia.org/wiki/Hindenburg_Research	Firm profile.
+r_nicholas_roditi_wiki	p_nicholas_roditi	encyclopedia_profile	Nicholas Roditi	Wikipedia	active	https://en.wikipedia.org/wiki/Nicholas_Roditi	Secondary profile.
+r_nicholas_roditi_forbes	p_nicholas_roditi	profile	Nicholas Roditi	Forbes	active	https://www.forbes.com/profile/nicholas-roditi/	Profile.
+r_remy_trafelet_wiki	p_remy_w_trafelet	encyclopedia_profile	Remy W. Trafelet	Wikipedia	active	https://en.wikipedia.org/wiki/Remy_W._Trafelet	Secondary profile.
+r_remy_trafelet_sec	p_remy_w_trafelet	filing	Trafelet Brokaw SEC filing	SEC	2014	https://www.sec.gov/Archives/edgar/data/1387672/000092963814000230/trafelet_cbanks-amend2.htm	SEC filing source.
+r_russell_abrams_wiki	p_russell_abrams	encyclopedia_profile	Russell Abrams	Wikipedia	active	https://en.wikipedia.org/wiki/Russell_Abrams	Secondary profile.
+r_russell_abrams_forbes	p_russell_abrams	article	Russell Abrams' Hedge Fund Accused of Fraud Amid Losses of 70%	Forbes	2010	https://www.forbes.com/sites/nathanvardi/2010/12/08/russell-abrams-hedge-fund-accused-of-fraud-amid-losses-of-70/	Risk context.
+r_harvey_mcgrath_wiki	p_harvey_mcgrath	encyclopedia_profile	Harvey McGrath	Wikipedia	active	https://en.wikipedia.org/wiki/Harvey_McGrath	Secondary profile.
+r_harvey_mcgrath_man	p_harvey_mcgrath	official_website	About Man	Man Group	active	https://www.man.com/about-us	Official firm context.
+r_heath_freeman_wiki	p_heath_freeman	encyclopedia_profile	Heath Freeman	Wikipedia	active	https://en.wikipedia.org/wiki/Heath_Freeman_(businessman)	Secondary profile.
+r_heath_freeman_alden_wiki	p_heath_freeman	encyclopedia_profile	Alden Global Capital	Wikipedia	active	https://en.wikipedia.org/wiki/Alden_Global_Capital	Firm profile and controversy context.
+r_bernard_selz_hfdb	p_bernard_selz	profile	Selz Capital LLC	Hedge Fund Database	active	https://www.hedgefunddb.com/Home/FundDetails/801-73954/SELZ-CAPITAL-LLC	Firm/profile source.
+r_bernard_selz_wiki	p_bernard_selz	encyclopedia_profile	Bernard Selz	Wikipedia	active	https://en.wikipedia.org/wiki/Bernard_Selz	Secondary profile.
+r_charles_murphy_wiki	p_charles_murphy	encyclopedia_profile	Charles Murphy	Wikipedia	active	https://en.wikipedia.org/wiki/Charles_Murphy_(hedge_fund_manager)	Secondary profile.
+r_charles_murphy_fairfield_wiki	p_charles_murphy	encyclopedia_profile	Fairfield Greenwich Group	Wikipedia	active	https://en.wikipedia.org/wiki/Fairfield_Greenwich_Group	Risk/context source.
+r_george_robinson_wiki	p_george_robinson	encyclopedia_profile	George Robinson	Wikipedia	active	https://en.wikipedia.org/wiki/George_Robinson_(hedge_fund_manager)	Secondary profile.
+r_george_robinson_sbai	p_george_robinson	profile	Hedge Fund Standards Board profile	SBAI	active	https://www.sbai.org/asset/2A34BA69-01F9-425A-939D0C81E25F1B95/	Profile source.
+r_james_matthews_wiki	p_james_matthews	encyclopedia_profile	James Matthews	Wikipedia	active	https://en.wikipedia.org/wiki/James_Matthews_(hedge_fund_manager)	Secondary profile.
+r_james_matthews_edenrock	p_james_matthews	profile	Eden Rock Capital Management	Hedge Fund Contacts	active	https://hedgefundcontacts.com/blog/eden-rock-capital-management/	Firm profile.
+r_julien_balkany_wiki	p_julien_balkany	encyclopedia_profile	Julien Balkany	Wikipedia	active	https://en.wikipedia.org/wiki/Julien_Balkany	Secondary profile.
+r_julien_balkany_carriedin	p_julien_balkany	profile	Nanes Balkany Partners	CarriedIn	active	https://www.carriedin.com/activist-investors/nanes-balkany-partners/	Firm profile.
+r_oliver_marti_hfj	p_oliver_marti	article	CCI Healthcare Marks 15 Years	The Hedge Fund Journal	active	https://thehedgefundjournal.com/cci-healthcare-marks-15-years/	Portfolio-manager/strategy profile.
+r_oliver_marti_wiki	p_oliver_marti	encyclopedia_profile	Oliver Marti	Wikipedia	active	https://en.wikipedia.org/wiki/Oliver_Marti	Secondary profile.
+r_patrick_degorce_wiki	p_patrick_degorce	encyclopedia_profile	Patrick Degorce	Wikipedia	active	https://en.wikipedia.org/wiki/Patrick_Degorce	Secondary profile.
+r_patrick_degorce_fintool	p_patrick_degorce	profile	Theleme Partners LLP	Fintool	active	https://fintool.com/app/research/funds/hedge-funds/theleme-partners-llp	Firm profile.
+r_paul_newey_nwv	p_paul_newey	official_profile	The Team	New Wave Ventures	active	https://nwventures.co.uk/the-team/	Official co-founder/member source.
+r_paul_newey_wiki	p_paul_newey	encyclopedia_profile	Paul Newey	Wikipedia	active	https://en.wikipedia.org/wiki/Paul_Newey	Secondary profile.
+r_ryan_lee_about	p_ryan_lee	profile	Ryan Lee	about.me	active	https://about.me/ryanlee	Low-confidence profile.
+r_ryan_lee_wiki	p_ryan_lee	encyclopedia_profile	Ryan Lee	Wikipedia	active	https://en.wikipedia.org/wiki/Ryan_Lee_(hedge_fund_manager)	Secondary profile.
+r_tim_tacchi_hfj	p_tim_tacchi	interview	Tim Tacchi and Mark Williams interview	The Hedge Fund Journal	2008	https://thehedgefundjournal.com/interview-d1/	Founder/strategy interview.
+r_tim_tacchi_wiki	p_tim_tacchi	encyclopedia_profile	Tim Tacchi	Wikipedia	active	https://en.wikipedia.org/wiki/Tim_Tacchi	Secondary profile.
+r_lawrence_goldfarb_site	p_lawrence_goldfarb	official_website	Lawrence Goldfarb Report	Personal website	active	https://www.lawrencegoldfarbreport.com/	Personal source.
+r_david_yong_site	p_david_yong	official_website	David Yong	Personal website	active	https://davidyong.asia	Official/personal source.
+r_gerald_glasauer_falkenstein	p_gerald_glasauer	official_website	Falkenstein Forst	Falkenstein Forst	active	https://falkenstein-forst.de/	Official real-asset/private investment source.
+r_kristen_faulkner_site	p_kristen_faulkner	official_website	Kristen Faulkner	Personal website	active	https://kristenfaulkner.com	Official/personal source.
+r_mark_dubowitz_site	p_mark_dubowitz	official_website	Mark Dubowitz	Personal website	active	http://markdubowitz.org//	Personal source.
+r_moritz_baier_lentz_lsvp	p_moritz_baier_lentz	official_profile	Lightspeed Gaming	Lightspeed	active	https://gaming.lsvp.com	Official platform source.
+r_william_saito_site	p_william_saito	official_website	William Saito	Personal website	active	https://saitohome.com/ja/	Official/personal source.
+r_ertan_enginalev_site	p_ertan_enginalev	official_website	Ertan Enginalev	Personal website	active	https://www.ertan.me/	Personal source.
+r_patrick_horsman_site	p_patrick_horsman	official_website	Patrick Horsman	Personal website	active	https://www.patrickhorsman.com	Personal source.
+r_ramon_verastegui_kairos	p_ramon_verastegui	official_website	Kairos Investment Advisors	Kairos	active	https://www.kairos-ia.com/	Official firm source.
+r_brian_zhan_site	p_brian_zhan	official_website	Brian Zhan	Personal website	active	https://brianzhan.com/	Personal source.
+r_burak_arik_site	p_burak_arik	official_website	Burak Arik	Personal website	active	https://burakarik.com	Personal source.
+r_chalinda_abeykoon_nventures	p_chalinda_abeykoon	official_website	nVentures	nVentures	active	https://nventures.sg/	Official firm source.
+r_inmaculada_martinez_site	p_inmaculada_martinez	official_website	Inmaculada Martinez	Personal website	active	http://www.inmaculadamartinez.com/	Personal source.
+r_jakob_diepenbrock_discipulus	p_jakob_diepenbrock	official_profile	Team	Discipulus Ventures	active	https://www.discipulusventures.com/team	Official team source.
+r_jesse_robbins_site	p_jesse_robbins	official_website	Jesse Robbins	Personal website	active	https://jesserobbins.com/	Personal source.
+r_mark_bonham_mayerbrown	p_mark_everett_bonham	official_profile	Mark Bonham	Mayer Brown	active	https://www.mayerbrown.com/en/people/b/mark-bonham	Professional profile.
+r_oleg_mukhanov_site	p_oleg_mukhanov	official_website	Oleg Mukhanov	Personal website	active	https://www.olegmukhanov.com/	Personal source.
+r_peter_saddington_staas	p_peter_saddington	official_website	STaaS Fund	STaaS	active	https://staas.fund	Crypto/venture source.
+r_robert_tepper_blog	p_robert_tepper	blog	Robert Tepper blog	WordPress	active	https://votetepper.wordpress.com/	Weak/boundary source.
+r_vitaly_soldatenko_northline	p_vitaly_soldatenko	official_website	Northline	Northline	active	https://northline.systems/	Firm source.
+r_james_altucher_site	p_james_altucher	official_website	James Altucher	Personal website	active	https://jamesaltucher.com/	Official/personal source.
+r_max_otte_site	p_max_otte	official_website	Max Otte	Personal website	active	http://max-otte.de/	Official/personal source.
+r_florian_homm_site	p_florian_homm	official_website	Florian Homm	Personal website	active	http://www.florianhomm.org/	Personal source.
+r_joi_ito_site	p_joi_ito	official_website	Joi Ito	Personal website	active	https://ito.com/	Personal source.
+r_bill_hwang_wiki	p_bill_hwang	encyclopedia_profile	Bill Hwang	Wikipedia	active	https://en.wikipedia.org/wiki/Bill_Hwang	Risk-case profile.
+r_p_are_s_berg_official	p_are_s_berg	official_website	Are Søberg	Research pending	active	https://noenandrebetaler.no	Bulk source queue official URL.
+r_p_himayani_puri_official	p_himayani_puri	official_website	Himayani Puri	雷曼兄弟; First Manhattan	active	https://firstmanhattan.com/team/himayani-puri	Bulk source queue official URL.
+r_p_kenton_gray_official	p_kenton_gray	official_website	Kenton Gray	Research pending	active	https://KentonGray.com	Bulk source queue official URL.
+r_p_nikola_bro_eta_official	p_nikola_bro_eta	official_website	Nikola Broćeta	Research pending	active	https://nikolabroceta.com	Bulk source queue official URL.
+r_p_albert_wenger_enwiki	p_albert_wenger	encyclopedia_profile	Albert Wenger	Wikipedia	active	https://en.wikipedia.org/wiki/Albert_Wenger	Bulk source queue secondary URL.
+r_p_alex_van_someren_enwiki	p_alex_van_someren	encyclopedia_profile	Alex van Someren	Wikipedia	active	https://en.wikipedia.org/wiki/Alex_van_Someren	Bulk source queue secondary URL.
+r_p_andrew_s_rappaport_enwiki	p_andrew_s_rappaport	encyclopedia_profile	Andrew S. Rappaport	Wikipedia	active	https://en.wikipedia.org/wiki/Andrew_S._Rappaport	Bulk source queue secondary URL.
+r_p_brad_feld_enwiki	p_brad_feld	encyclopedia_profile	Brad Feld	Wikipedia	active	https://en.wikipedia.org/wiki/Brad_Feld	Bulk source queue secondary URL.
+r_p_brad_harrison_enwiki	p_brad_harrison	encyclopedia_profile	Brad Harrison	Wikipedia	active	https://en.wikipedia.org/wiki/Brad_Harrison	Bulk source queue secondary URL.
+r_p_brianne_kimmel_enwiki	p_brianne_kimmel	encyclopedia_profile	Brianne Kimmel	Wikipedia	active	https://en.wikipedia.org/wiki/Brianne_Kimmel	Bulk source queue secondary URL.
+r_p_chamath_palihapitiya_enwiki	p_chamath_palihapitiya	encyclopedia_profile	Chamath Palihapitiya	Wikipedia	active	https://en.wikipedia.org/wiki/Chamath_Palihapitiya	Bulk source queue secondary URL.
+r_p_chase_koch_enwiki	p_chase_koch	encyclopedia_profile	Chase Koch	Wikipedia	active	https://en.wikipedia.org/wiki/Chase_Koch	Bulk source queue secondary URL.
+r_p_david_cowan_enwiki	p_david_cowan	encyclopedia_profile	David Cowan	Wikipedia	active	https://en.wikipedia.org/wiki/David_Cowan_(venture_capitalist)	Bulk source queue secondary URL.
+r_p_david_hornik_enwiki	p_david_hornik	encyclopedia_profile	David Hornik	Wikipedia	active	https://en.wikipedia.org/wiki/David_Hornik	Bulk source queue secondary URL.
+r_p_deena_shakir_enwiki	p_deena_shakir	encyclopedia_profile	Deena Shakir	Wikipedia	active	https://en.wikipedia.org/wiki/Deena_Shakir	Bulk source queue secondary URL.
+r_p_douglas_leone_enwiki	p_douglas_leone	encyclopedia_profile	Douglas Leone	Wikipedia	active	https://en.wikipedia.org/wiki/Douglas_Leone	Bulk source queue secondary URL.
+r_p_evelyn_berezin_enwiki	p_evelyn_berezin	encyclopedia_profile	Evelyn Berezin	Wikipedia	active	https://en.wikipedia.org/wiki/Evelyn_Berezin	Bulk source queue secondary URL.
+r_p_florian_heinemann_enwiki	p_florian_heinemann	encyclopedia_profile	Florian Heinemann	Wikipedia	active	https://en.wikipedia.org/wiki/Florian_Heinemann	Bulk source queue secondary URL.
+r_p_forest_baskett_enwiki	p_forest_baskett	encyclopedia_profile	Forest Baskett	Wikipedia	active	https://en.wikipedia.org/wiki/Forest_Baskett	Bulk source queue secondary URL.
+r_p_franklin_pitcher_johnson_jr_enwiki	p_franklin_pitcher_johnson_jr	encyclopedia_profile	Franklin Pitcher Johnson Jr.	Wikipedia	active	https://en.wikipedia.org/wiki/Franklin_Pitcher_Johnson_Jr.	Bulk source queue secondary URL.
+r_p_freada_kapor_klein_enwiki	p_freada_kapor_klein	encyclopedia_profile	Freada Kapor Klein	Wikipedia	active	https://en.wikipedia.org/wiki/Freada_Kapor_Klein	Bulk source queue secondary URL.
+r_p_george_kurtz_enwiki	p_george_kurtz	encyclopedia_profile	George Kurtz	Wikipedia	active	https://en.wikipedia.org/wiki/George_Kurtz	Bulk source queue secondary URL.
+r_p_howard_ellis_cox_jr_enwiki	p_howard_ellis_cox_jr	encyclopedia_profile	Howard Ellis Cox Jr.	Wikipedia	active	https://en.wikipedia.org/wiki/Howard_Ellis_Cox_Jr.	Bulk source queue secondary URL.
+r_p_ivor_royston_enwiki	p_ivor_royston	encyclopedia_profile	Ivor Royston	Wikipedia	active	https://en.wikipedia.org/wiki/Ivor_Royston	Bulk source queue secondary URL.
+r_p_jack_altman_enwiki	p_jack_altman	encyclopedia_profile	Jack Altman	Wikipedia	active	https://en.wikipedia.org/wiki/Jack_Altman_(investor)	Bulk source queue secondary URL.
+r_p_jack_wyant_enwiki	p_jack_wyant	encyclopedia_profile	Jack Wyant	Wikipedia	active	https://en.wikipedia.org/wiki/Jack_Wyant	Bulk source queue secondary URL.
+r_p_jennifer_fonstad_enwiki	p_jennifer_fonstad	encyclopedia_profile	Jennifer Fonstad	Wikipedia	active	https://en.wikipedia.org/wiki/Jennifer_Fonstad	Bulk source queue secondary URL.
+r_p_jessica_o_matthews_enwiki	p_jessica_o_matthews	encyclopedia_profile	Jessica O. Matthews	Wikipedia	active	https://en.wikipedia.org/wiki/Jessica_O._Matthews	Bulk source queue secondary URL.
+r_p_jessica_verrilli_enwiki	p_jessica_verrilli	encyclopedia_profile	Jessica Verrilli	Wikipedia	active	https://en.wikipedia.org/wiki/Jessica_Verrilli	Bulk source queue secondary URL.
+r_p_joanna_rees_enwiki	p_joanna_rees	encyclopedia_profile	Joanna Rees	Wikipedia	active	https://en.wikipedia.org/wiki/Joanna_Rees	Bulk source queue secondary URL.
+r_p_john_kluge_jr_enwiki	p_john_kluge_jr	encyclopedia_profile	John Kluge Jr.	Wikipedia	active	https://en.wikipedia.org/wiki/John_Kluge_Jr.	Bulk source queue secondary URL.
+r_p_john_o_farrell_enwiki	p_john_o_farrell	encyclopedia_profile	John O'Farrell	Wikipedia	active	https://en.wikipedia.org/wiki/John_O%27Farrell_(venture_capitalist)	Bulk source queue secondary URL.
+r_p_jordan_fudge_enwiki	p_jordan_fudge	encyclopedia_profile	Jordan Fudge	Wikipedia	active	https://en.wikipedia.org/wiki/Jordan_Fudge	Bulk source queue secondary URL.
+r_p_khaled_bin_alwaleed_bin_talal_al_saud_enwiki	p_khaled_bin_alwaleed_bin_talal_al_saud	encyclopedia_profile	Khaled bin Alwaleed bin Talal Al Saud	Wikipedia	active	https://en.wikipedia.org/wiki/Khaled_bin_Alwaleed_Al_Saud	Bulk source queue secondary URL.
+r_p_larsen_jensen_enwiki	p_larsen_jensen	encyclopedia_profile	Larsen Jensen	Wikipedia	active	https://en.wikipedia.org/wiki/Larsen_Jensen	Bulk source queue secondary URL.
+r_p_leslie_feinzaig_enwiki	p_leslie_feinzaig	encyclopedia_profile	Leslie Feinzaig	Wikipedia	active	https://en.wikipedia.org/wiki/Leslie_Feinzaig	Bulk source queue secondary URL.
+r_p_lydia_jett_enwiki	p_lydia_jett	encyclopedia_profile	Lydia Jett	Wikipedia	active	https://en.wikipedia.org/wiki/Lydia_Jett	Bulk source queue secondary URL.
+r_p_marie_ekeland_enwiki	p_marie_ekeland	encyclopedia_profile	Marie Ekeland	Wikipedia	active	https://en.wikipedia.org/wiki/Marie_Ekeland	Bulk source queue secondary URL.
+r_p_mark_suster_enwiki	p_mark_suster	encyclopedia_profile	Mark Suster	Wikipedia	active	https://en.wikipedia.org/wiki/Mark_Suster	Bulk source queue secondary URL.
+r_p_mike_solana_enwiki	p_mike_solana	encyclopedia_profile	Mike Solana	Wikipedia	active	https://en.wikipedia.org/wiki/Mike_Solana	Bulk source queue secondary URL.
+r_p_nicholas_brathwaite_enwiki	p_nicholas_brathwaite	encyclopedia_profile	Nicholas Brathwaite	Wikipedia	active	https://en.wikipedia.org/wiki/Nicholas_E._Brathwaite	Bulk source queue secondary URL.
+r_p_peter_levine_enwiki	p_peter_levine	encyclopedia_profile	Peter Levine	Wikipedia	active	https://en.wikipedia.org/wiki/Peter_J._Levine	Bulk source queue secondary URL.
+r_p_risto_siilasmaa_enwiki	p_risto_siilasmaa	encyclopedia_profile	Risto Siilasmaa	Wikipedia	active	https://en.wikipedia.org/wiki/Risto_Siilasmaa	Bulk source queue secondary URL.
+r_p_s_somasegar_enwiki	p_s_somasegar	encyclopedia_profile	S. Somasegar	Wikipedia	active	https://en.wikipedia.org/wiki/Sivaramakichenane_Somasegar	Bulk source queue secondary URL.
+r_p_scott_hassan_enwiki	p_scott_hassan	encyclopedia_profile	Scott Hassan	Wikipedia	active	https://en.wikipedia.org/wiki/Scott_Hassan	Bulk source queue secondary URL.
+r_p_shaun_maguire_enwiki	p_shaun_maguire	encyclopedia_profile	Shaun Maguire	Wikipedia	active	https://en.wikipedia.org/wiki/Shaun_Maguire	Bulk source queue secondary URL.
+r_p_shelly_bell_enwiki	p_shelly_bell	encyclopedia_profile	Shelly Bell	Wikipedia	active	https://en.wikipedia.org/wiki/Shelly_Bell	Bulk source queue secondary URL.
+r_p_shervin_pishevar_enwiki	p_shervin_pishevar	encyclopedia_profile	Shervin Pishevar	Wikipedia	active	https://en.wikipedia.org/wiki/Shervin_Pishevar	Bulk source queue secondary URL.
+r_p_shivon_zilis_enwiki	p_shivon_zilis	encyclopedia_profile	Shivon Zilis	Wikipedia	active	https://en.wikipedia.org/wiki/Shivon_Zilis	Bulk source queue secondary URL.
+r_p_sir_thomas_skinner_1st_bt_enwiki	p_sir_thomas_skinner_1st_bt	encyclopedia_profile	Sir Thomas Skinner, 1st Bt.	Wikipedia	active	https://en.wikipedia.org/wiki/Sir_Thomas_Skinner,_1st_Baronet	Bulk source queue secondary URL.
+r_p_solina_chau_enwiki	p_solina_chau	encyclopedia_profile	Solina Chau	Wikipedia	active	https://en.wikipedia.org/wiki/Solina_Chau	Bulk source queue secondary URL.
+r_p_sonja_hoel_perkins_enwiki	p_sonja_hoel_perkins	encyclopedia_profile	Sonja Hoel Perkins	Wikipedia	active	https://en.wikipedia.org/wiki/Sonja_Hoel_Perkins	Bulk source queue secondary URL.
+r_p_sriram_krishnan_enwiki	p_sriram_krishnan	encyclopedia_profile	Sriram Krishnan	Wikipedia	active	https://en.wikipedia.org/wiki/Sriram_Krishnan	Bulk source queue secondary URL.
+r_p_stephen_e_coit_enwiki	p_stephen_e_coit	encyclopedia_profile	Stephen E. Coit	Wikipedia	active	https://en.wikipedia.org/wiki/Stephen_E._Coit	Bulk source queue secondary URL.
+r_p_tahira_rehmatullah_enwiki	p_tahira_rehmatullah	encyclopedia_profile	Tahira Rehmatullah	Wikipedia	active	https://en.wikipedia.org/wiki/Tahira_Rehmatullah	Bulk source queue secondary URL.
+r_p_walter_channing_enwiki	p_walter_channing	encyclopedia_profile	Walter Channing	Wikipedia	active	https://en.wikipedia.org/wiki/Walter_Channing_Jr.	Bulk source queue secondary URL.
+r_p_eddie_c_brown_enwiki	p_eddie_c_brown	encyclopedia_profile	Eddie C. Brown	Wikipedia	active	https://en.wikipedia.org/wiki/Eddie_C._Brown	Bulk source queue secondary URL.
+r_p_eileen_rominger_enwiki	p_eileen_rominger	encyclopedia_profile	Eileen Rominger	Wikipedia	active	https://en.wikipedia.org/wiki/Eileen_Rominger	Bulk source queue secondary URL.
+r_p_gina_miller_enwiki	p_gina_miller	encyclopedia_profile	Gina Miller	Wikipedia	active	https://en.wikipedia.org/wiki/Gina_Miller	Bulk source queue secondary URL.
+r_p_helen_young_hayes_enwiki	p_helen_young_hayes	encyclopedia_profile	Helen Young Hayes	Wikipedia	active	https://en.wikipedia.org/wiki/Helen_Young_Hayes	Bulk source queue secondary URL.
+r_p_jan_petter_sissener_enwiki	p_jan_petter_sissener	encyclopedia_profile	Jan Petter Sissener	Wikipedia	active	https://en.wikipedia.org/wiki/Jan_Petter_Sissener	Bulk source queue secondary URL.
+r_p_manu_daftary_enwiki	p_manu_daftary	encyclopedia_profile	Manu Daftary	Wikipedia	active	https://en.wikipedia.org/wiki/Manu_Daftary	Bulk source queue secondary URL.
+r_p_pankaj_tibrewal_enwiki	p_pankaj_tibrewal	encyclopedia_profile	Pankaj Tibrewal	Wikipedia	active	https://en.wikipedia.org/wiki/Pankaj_Tibrewal	Bulk source queue secondary URL.
+r_p_philip_may_enwiki	p_philip_may	encyclopedia_profile	Philip May	Wikipedia	active	https://en.wikipedia.org/wiki/Philip_May	Bulk source queue secondary URL.
+r_p_richard_driehaus_enwiki	p_richard_driehaus	encyclopedia_profile	Richard Driehaus	Wikipedia	active	https://en.wikipedia.org/wiki/Richard_Driehaus	Bulk source queue secondary URL.
+r_p_takumi_shibata_enwiki	p_takumi_shibata	encyclopedia_profile	Takumi Shibata	Wikipedia	active	https://en.wikipedia.org/wiki/Shibata_Takumi_(fund_manager)	Bulk source queue secondary URL.
+r_p_william_danoff_enwiki	p_william_danoff	encyclopedia_profile	William Danoff	Wikipedia	active	https://en.wikipedia.org/wiki/William_Danoff	Bulk source queue secondary URL.
+r_p_abdullah_al_salloum_official	p_abdullah_al_salloum	official_website	Abdullah Al-Salloum	Research pending	active	https://abdullah.kw	Bulk source queue official URL.
+r_p_abdullah_al_salloum_enwiki	p_abdullah_al_salloum	encyclopedia_profile	Abdullah Al-Salloum	Wikipedia	active	https://en.wikipedia.org/wiki/Abdullah_Al-Salloum	Bulk source queue secondary URL.
+r_p_anri_sugihara_official	p_anri_sugihara	official_website	Anri Sugihara	Research pending	active	http://landing.sugiharaanri-toushiacademy.com/	Bulk source queue official URL.
+r_p_anri_sugihara_enwiki	p_anri_sugihara	encyclopedia_profile	Anri Sugihara	Wikipedia	active	https://en.wikipedia.org/wiki/Anri_Sugihara	Bulk source queue secondary URL.
+r_p_bijan_sabet_official	p_bijan_sabet	official_website	Bijan Sabet	Research pending	active	https://bijansabet.com	Bulk source queue official URL.
+r_p_bijan_sabet_enwiki	p_bijan_sabet	encyclopedia_profile	Bijan Sabet	Wikipedia	active	https://en.wikipedia.org/wiki/Bijan_Sabet	Bulk source queue secondary URL.
+r_p_bill_gates_official	p_bill_gates	official_website	Bill Gates	比尔及梅琳达·盖茨基金会	active	http://www.thegatesnotes.com/	Bulk source queue official URL.
+r_p_bill_gates_enwiki	p_bill_gates	encyclopedia_profile	Bill Gates	Wikipedia	active	https://en.wikipedia.org/wiki/Bill_Gates	Bulk source queue secondary URL.
+r_p_bj_rg_lfur_thor_bj_rg_lfsson_official	p_bj_rg_lfur_thor_bj_rg_lfsson	official_website	Björgólfur Thor Björgólfsson	Research pending	active	https://www.btb.is	Bulk source queue official URL.
+r_p_bj_rg_lfur_thor_bj_rg_lfsson_enwiki	p_bj_rg_lfur_thor_bj_rg_lfsson	encyclopedia_profile	Björgólfur Thor Björgólfsson	Wikipedia	active	https://en.wikipedia.org/wiki/Bj%C3%B6rg%C3%B3lfur_Thor	Bulk source queue secondary URL.
+r_p_carina_tyrrell_official	p_carina_tyrrell	official_website	Carina Tyrrell	Research pending	active	https://carinatyrrell.com	Bulk source queue official URL.
+r_p_carina_tyrrell_enwiki	p_carina_tyrrell	encyclopedia_profile	Carina Tyrrell	Wikipedia	active	https://en.wikipedia.org/wiki/Carina_Tyrrell	Bulk source queue secondary URL.
+r_p_carlos_cardoen_official	p_carlos_cardoen	official_website	Carlos Cardoen	Research pending	active	https://www.fundacioncardoen.cl/	Bulk source queue official URL.
+r_p_carlos_cardoen_enwiki	p_carlos_cardoen	encyclopedia_profile	Carlos Cardoen	Wikipedia	active	https://en.wikipedia.org/wiki/Carlos_Cardoen	Bulk source queue secondary URL.
+r_p_carlos_slim_official	p_carlos_slim	official_website	Carlos Slim	美洲電信; 卡蘇集團; 墨西哥電信	active	http://www.carlosslim.com	Bulk source queue official URL.
+r_p_carlos_slim_enwiki	p_carlos_slim	encyclopedia_profile	Carlos Slim	Wikipedia	active	https://en.wikipedia.org/wiki/Carlos_Slim	Bulk source queue secondary URL.
+r_p_clifton_robbins_official	p_clifton_robbins	official_website	Clifton Robbins	Research pending	active	https://www.bhgrp.com/team/clifton-s-robbins/	Bulk source queue official URL.
+r_p_deborah_meaden_official	p_deborah_meaden	official_website	Deborah Meaden	Research pending	active	https://www.deborahmeaden.com/	Bulk source queue official URL.
+r_p_deborah_meaden_enwiki	p_deborah_meaden	encyclopedia_profile	Deborah Meaden	Wikipedia	active	https://en.wikipedia.org/wiki/Deborah_Meaden	Bulk source queue secondary URL.
+r_p_diogo_m_nica_official	p_diogo_m_nica	official_website	Diogo Mónica	Research pending	active	https://diogomonica.com	Bulk source queue official URL.
+r_p_diogo_m_nica_enwiki	p_diogo_m_nica	encyclopedia_profile	Diogo Mónica	Wikipedia	active	https://en.wikipedia.org/wiki/Diogo_M%C3%B3nica	Bulk source queue secondary URL.
+r_p_dmitry_balyasny_official	p_dmitry_balyasny	official_website	Dmitry Balyasny	Balyasny Asset Management	active	https://www.bamfunds.com/about-us/leadership/dmitry-balyasny	Bulk source queue official URL.
+r_p_duncan_bannatyne_official	p_duncan_bannatyne	official_website	Duncan Bannatyne	Research pending	active	https://www.bannatyne.co.uk/	Bulk source queue official URL.
+r_p_duncan_bannatyne_enwiki	p_duncan_bannatyne	encyclopedia_profile	Duncan Bannatyne	Wikipedia	active	https://en.wikipedia.org/wiki/Duncan_Bannatyne	Bulk source queue secondary URL.
+r_p_fernando_de_leon_official	p_fernando_de_leon	official_website	Fernando De Leon	Leon Capital Group	active	https://leoncapitalgroup.com/fernando-de-leon/	Bulk source queue official URL.
+r_p_fernando_de_leon_enwiki	p_fernando_de_leon	encyclopedia_profile	Fernando De Leon	Wikipedia	active	https://en.wikipedia.org/wiki/Fernando_De_Leon_(businessman)	Bulk source queue secondary URL.
+r_p_foster_friess_official	p_foster_friess	official_website	Foster Friess	Research pending	active	http://www.fosterfriess.com/	Bulk source queue official URL.
+r_p_foster_friess_enwiki	p_foster_friess	encyclopedia_profile	Foster Friess	Wikipedia	active	https://en.wikipedia.org/wiki/Foster_Friess	Bulk source queue secondary URL.
+r_p_frank_thelen_official	p_frank_thelen	official_website	Frank Thelen	Research pending	active	https://frank.io/	Bulk source queue official URL.
+r_p_frank_thelen_enwiki	p_frank_thelen	encyclopedia_profile	Frank Thelen	Wikipedia	active	https://en.wikipedia.org/wiki/Frank_Thelen	Bulk source queue secondary URL.
+r_p_glenn_dubin_official	p_glenn_dubin	official_website	Glenn Dubin	Research pending	active	https://dubinfamilyfoundation.org/team/glenn-dubin/	Bulk source queue official URL.
+r_p_glenn_dubin_enwiki	p_glenn_dubin	encyclopedia_profile	Glenn Dubin	Wikipedia	active	https://en.wikipedia.org/wiki/Glenn_Dubin	Bulk source queue secondary URL.
+r_p_graham_stephan_official	p_graham_stephan	official_website	Graham Stephan	Research pending	active	https://www.grahamstephan.com/	Bulk source queue official URL.
+r_p_graham_stephan_enwiki	p_graham_stephan	encyclopedia_profile	Graham Stephan	Wikipedia	active	https://en.wikipedia.org/wiki/Graham_Stephan	Bulk source queue secondary URL.
+r_p_greg_brockman_official	p_greg_brockman	official_website	Greg Brockman	Stripe; 開放人工智能	active	https://gregbrockman.com/	Bulk source queue official URL.
+r_p_greg_brockman_enwiki	p_greg_brockman	encyclopedia_profile	Greg Brockman	Wikipedia	active	https://en.wikipedia.org/wiki/Greg_Brockman	Bulk source queue secondary URL.
+r_p_greg_jensen_official	p_greg_jensen	official_website	Greg Jensen	橋水基金	active	https://www.bridgewater.com/people/greg-jensen	Bulk source queue official URL.
+r_p_izak_parviz_nazarian_official	p_izak_parviz_nazarian	official_website	Izak Parviz Nazarian	Research pending	active	http://omninet.com/	Bulk source queue official URL.
+r_p_izak_parviz_nazarian_enwiki	p_izak_parviz_nazarian	encyclopedia_profile	Izak Parviz Nazarian	Wikipedia	active	https://en.wikipedia.org/wiki/Izak_Parviz_Nazarian	Bulk source queue secondary URL.
+r_p_jacob_wohl_official	p_jacob_wohl	official_website	Jacob Wohl	The Gateway Pundit	active	https://jacobwohl.org/	Bulk source queue official URL.
+r_p_jacob_wohl_enwiki	p_jacob_wohl	encyclopedia_profile	Jacob Wohl	Wikipedia	active	https://en.wikipedia.org/wiki/Jacob_Wohl	Bulk source queue secondary URL.
+r_p_jesse_lumsden_official	p_jesse_lumsden	official_website	Jesse Lumsden	Research pending	active	http://www.jesselumsden.ca/	Bulk source queue official URL.
+r_p_jesse_lumsden_enwiki	p_jesse_lumsden	encyclopedia_profile	Jesse Lumsden	Wikipedia	active	https://en.wikipedia.org/wiki/Jesse_Lumsden	Bulk source queue secondary URL.
+r_p_johan_h_andresen_jr_official	p_johan_h_andresen_jr	official_website	Johan H. Andresen Jr.	Research pending	active	https://ferd.no	Bulk source queue official URL.
+r_p_johan_h_andresen_jr_enwiki	p_johan_h_andresen_jr	encyclopedia_profile	Johan H. Andresen Jr.	Wikipedia	active	https://en.wikipedia.org/wiki/Johan_H._Andresen_Jr.	Bulk source queue secondary URL.
+r_p_kenneth_dart_official	p_kenneth_dart	official_website	Kenneth Dart	Research pending	active	https://www.dart.ky/about/our-story/ken-dart/	Bulk source queue official URL.
+r_p_kenneth_dart_enwiki	p_kenneth_dart	encyclopedia_profile	Kenneth Dart	Wikipedia	active	https://en.wikipedia.org/wiki/Kenneth_Dart	Bulk source queue secondary URL.
+r_p_khalid_bin_mahfouz_official	p_khalid_bin_mahfouz	official_website	Khalid bin Mahfouz	Research pending	active	http://www.binmahfouz.info	Bulk source queue official URL.
+r_p_khalid_bin_mahfouz_enwiki	p_khalid_bin_mahfouz	encyclopedia_profile	Khalid bin Mahfouz	Wikipedia	active	https://en.wikipedia.org/wiki/Khalid_bin_Mahfouz	Bulk source queue secondary URL.
+r_p_konstantin_malofeyev_official	p_konstantin_malofeyev	official_website	Konstantin Malofeyev	Marshall Capital Partners	active	http://tsgg.ru	Bulk source queue official URL.
+r_p_konstantin_malofeyev_enwiki	p_konstantin_malofeyev	encyclopedia_profile	Konstantin Malofeyev	Wikipedia	active	https://en.wikipedia.org/wiki/Konstantin_Malofeev	Bulk source queue secondary URL.
+r_p_kristofer_madu_official	p_kristofer_madu	official_website	Kristofer Madu	德州太平洋集團	active	https://kristofermadu.com	Bulk source queue official URL.
+r_p_kristofer_madu_enwiki	p_kristofer_madu	encyclopedia_profile	Kristofer Madu	Wikipedia	active	https://en.wikipedia.org/wiki/Kristofer_Madu	Bulk source queue secondary URL.
+r_p_alejandro_santo_domingo_official	p_alejandro_santo_domingo	official_website	Alejandro Santo Domingo	Research pending	active	https://www.valorem.com.co/	Bulk source queue official URL.
+r_p_alejandro_santo_domingo_enwiki	p_alejandro_santo_domingo	encyclopedia_profile	Alejandro Santo Domingo	Wikipedia	active	https://en.wikipedia.org/wiki/Alejandro_Santo_Domingo	Bulk source queue secondary URL.
+r_p_bruce_flatt_official	p_bruce_flatt	official_website	Bruce Flatt	布魯克菲爾德資產管理	active	https://www.brookfield.com	Bulk source queue official URL.
+r_p_bruce_flatt_enwiki	p_bruce_flatt	encyclopedia_profile	Bruce Flatt	Wikipedia	active	https://en.wikipedia.org/wiki/Bruce_Flatt	Bulk source queue secondary URL.
+r_p_bruce_lisman_official	p_bruce_lisman	official_website	Bruce Lisman	Research pending	active	http://www.lismanforvermont.com/	Bulk source queue official URL.
+r_p_bruce_lisman_enwiki	p_bruce_lisman	encyclopedia_profile	Bruce Lisman	Wikipedia	active	https://en.wikipedia.org/wiki/Bruce_Lisman	Bulk source queue secondary URL.
+r_p_chris_hohn_enwiki	p_chris_hohn	encyclopedia_profile	Chris Hohn	Wikipedia	active	https://en.wikipedia.org/wiki/Chris_Hohn	Bulk source queue secondary URL.
+r_p_clayton_bennett_official	p_clayton_bennett	official_website	Clayton Bennett	Research pending	active	http://www.dorchestercapital.com/	Bulk source queue official URL.
+r_p_clayton_bennett_enwiki	p_clayton_bennett	encyclopedia_profile	Clayton Bennett	Wikipedia	active	https://en.wikipedia.org/wiki/Clay_Bennett_(businessman)	Bulk source queue secondary URL.
+r_p_dan_pe_a_official	p_dan_pe_a	official_website	Dan Peña	Research pending	active	http://www.danpena.com	Bulk source queue official URL.
+r_p_dan_pe_a_enwiki	p_dan_pe_a	encyclopedia_profile	Dan Peña	Wikipedia	active	https://en.wikipedia.org/wiki/Dan_Pe%C3%B1a	Bulk source queue secondary URL.
+r_p_ed_sim_official	p_ed_sim	official_website	Ed Sim	Boldstart Ventures	active	https://edsim.net	Bulk source queue official URL.
+r_p_joshua_oduyemi_official	p_joshua_oduyemi	official_website	Joshua Oduyemi	Research pending	active	https://www.sheatrustcapital.com/joshua-oduyemi	Bulk source queue official URL.
+r_p_katie_haun_boundary_1	p_katie_haun	boundary_profile_source	Katie Haun	Official/Wikipedia	active	https://www.haun.co/team/katie-haun	Boundary P1 source; verify investment role and track record later.
+r_p_katie_haun_boundary_2	p_katie_haun	boundary_profile_source	Katie Haun	Official/Wikipedia	active	https://en.wikipedia.org/wiki/Katie_Haun	Boundary P1 source; verify investment role and track record later.
+r_p_mark_cuban_boundary_1	p_mark_cuban	boundary_profile_source	Mark Cuban	Official/Wikipedia	active	https://blogmaverick.com	Boundary P1 source; verify investment role and track record later.
+r_p_mark_cuban_boundary_2	p_mark_cuban	boundary_profile_source	Mark Cuban	Official/Wikipedia	active	https://en.wikipedia.org/wiki/Mark_Cuban	Boundary P1 source; verify investment role and track record later.
+r_p_mark_warner_boundary_1	p_mark_warner	boundary_profile_source	Mark Warner	Official/Wikipedia	active	https://www.warner.senate.gov/public/	Boundary P1 source; verify investment role and track record later.
+r_p_mark_warner_boundary_2	p_mark_warner	boundary_profile_source	Mark Warner	Official/Wikipedia	active	https://en.wikipedia.org/wiki/Mark_Warner	Boundary P1 source; verify investment role and track record later.
+r_p_ronald_cohen_boundary_1	p_ronald_cohen	boundary_profile_source	Ronald Cohen	Official/Wikipedia	active	http://www.ronaldcohen.org/	Boundary P1 source; verify investment role and track record later.
+r_p_ronald_cohen_boundary_2	p_ronald_cohen	boundary_profile_source	Ronald Cohen	Official/Wikipedia	active	https://en.wikipedia.org/wiki/Ronald_Mourad_Cohen	Boundary P1 source; verify investment role and track record later.
+r_p_scott_hartley_boundary_1	p_scott_hartley	boundary_profile_source	Scott Hartley	Official/Wikipedia	active	http://www.hartleyglobal.com/	Boundary P1 source; verify investment role and track record later.
+r_p_scott_hartley_boundary_2	p_scott_hartley	boundary_profile_source	Scott Hartley	Official/Wikipedia	active	https://en.wikipedia.org/wiki/Scott_Hartley	Boundary P1 source; verify investment role and track record later.
+r_p_simon_acland_boundary_1	p_simon_acland	boundary_profile_source	Simon Acland	Official/Wikipedia	active	http://www.simonacland.com	Boundary P1 source; verify investment role and track record later.
+r_p_simon_acland_boundary_2	p_simon_acland	boundary_profile_source	Simon Acland	Official/Wikipedia	active	https://en.wikipedia.org/wiki/Simon_Acland	Boundary P1 source; verify investment role and track record later.
+r_p_daniel_lacalle_boundary_1	p_daniel_lacalle	boundary_profile_source	Daniel Lacalle	Official/Wikipedia	active	https://dlacalle.com	Boundary P1 source; verify investment role and track record later.
+r_p_daniel_lacalle_boundary_2	p_daniel_lacalle	boundary_profile_source	Daniel Lacalle	Official/Wikipedia	active	https://en.wikipedia.org/wiki/Daniel_Lacalle	Boundary P1 source; verify investment role and track record later.
+r_p_jacob_rees_mogg_boundary_1	p_jacob_rees_mogg	boundary_profile_source	Jacob Rees-Mogg	Official/Wikipedia	active	http://www.jacobreesmogg.com/	Boundary P1 source; verify investment role and track record later.
+r_p_jacob_rees_mogg_boundary_2	p_jacob_rees_mogg	boundary_profile_source	Jacob Rees-Mogg	Official/Wikipedia	active	https://en.wikipedia.org/wiki/Jacob_Rees-Mogg	Boundary P1 source; verify investment role and track record later.
+r_p_neil_barsky_boundary_1	p_neil_barsky	boundary_profile_source	Neil Barsky	Official/Wikipedia	active	https://en.wikipedia.org/wiki/Neil_Barsky	Boundary P1 source; verify investment role and track record later.
+r_p_stanley_fink_baron_fink_boundary_1	p_stanley_fink_baron_fink	boundary_profile_source	Stanley Fink, Baron Fink	Official/Wikipedia	active	https://en.wikipedia.org/wiki/Stanley_Fink,_Baron_Fink	Boundary P1 source; verify investment role and track record later.
+r_p_avid_larizadeh_duggan_boundary_1	p_avid_larizadeh_duggan	boundary_profile_source	Avid Larizadeh Duggan	Official/Wikipedia	active	https://en.wikipedia.org/wiki/Avid_Larizadeh_Duggan	Boundary P1 source; verify investment role and track record later.
+r_p_blake_masters_boundary_1	p_blake_masters	boundary_profile_source	Blake Masters	Official/Wikipedia	active	https://en.wikipedia.org/wiki/Blake_Masters	Boundary P1 source; verify investment role and track record later.
+r_p_irene_aldridge_boundary_1	p_irene_aldridge	boundary_profile_source	Irene Aldridge	Official/Wikipedia	active	https://www.irenealdridge.com/	Boundary P1 source; verify investment role and track record later.
+r_p_jeffrey_gundlach_seed_source	p_jeffrey_gundlach	seed_profile_source	Jeffrey Gundlach	Seed source	active	https://en.wikipedia.org/wiki/Jeffrey_Gundlach	Original candidate universe source; verify role, performance and cases later.
+r_p_daniel_iversen_seed_source	p_daniel_iversen	seed_profile_source	Daniel Ivascyn	Seed source	active	https://www.pimco.com/us/en/experts/daniel-j-ivascyn	Original candidate universe source; verify role, performance and cases later.
+r_p_james_anderson_seed_source	p_james_anderson	seed_profile_source	James Anderson	Seed source	active	https://en.wikipedia.org/wiki/James_Anderson_(fund_manager)	Original candidate universe source; verify role, performance and cases later.
+r_p_tom_slater_seed_source	p_tom_slater	seed_profile_source	Tom Slater	Seed source	active	https://www.bailliegifford.com/	Original candidate universe source; verify role, performance and cases later.
+r_p_samire_arora_seed_source	p_samire_arora	seed_profile_source	Samir Arora	Seed source	active	https://www.helioscapital.in/	Original candidate universe source; verify role, performance and cases later.
+r_p_trader_krieger_seed_source	p_trader_krieger	seed_profile_source	Andy Krieger	Seed source	active	https://en.wikipedia.org/wiki/Andy_Krieger	Original candidate universe source; verify role, performance and cases later.
+r_p_trader_marcus_seed_source	p_trader_marcus	seed_profile_source	Michael Marcus	Seed source	active	https://en.wikipedia.org/wiki/Michael_Marcus	Original candidate universe source; verify role, performance and cases later.
+r_p_trader_victor_sperandeo_seed_source	p_trader_victor_sperandeo	seed_profile_source	Victor Sperandeo	Seed source	active	https://en.wikipedia.org/wiki/Victor_Sperandeo	Original candidate universe source; verify role, performance and cases later.
+r_p_trader_toby_crabel_seed_source	p_trader_toby_crabel	seed_profile_source	Toby Crabel	Seed source	active	https://www.crabel.com/	Original candidate universe source; verify role, performance and cases later.
+r_p_trader_blair_hull_seed_source	p_trader_blair_hull	seed_profile_source	Blair Hull	Seed source	active	https://en.wikipedia.org/wiki/Blair_Hull	Original candidate universe source; verify role, performance and cases later.
+r_p_trader_jeff_yass_seed_source	p_trader_jeff_yass	seed_profile_source	Jeff Yass	Seed source	active	https://en.wikipedia.org/wiki/Jeff_Yass	Original candidate universe source; verify role, performance and cases later.
+r_p_pe_orlando_bravo_seed_source	p_pe_orlando_bravo	seed_profile_source	Orlando Bravo	Seed source	active	https://en.wikipedia.org/wiki/Orlando_Bravo	Original candidate universe source; verify role, performance and cases later.
+r_p_pe_robert_smith_seed_source	p_pe_robert_smith	seed_profile_source	Robert F. Smith	Seed source	active	https://en.wikipedia.org/wiki/Robert_F._Smith_(investor)	Original candidate universe source; verify role, performance and cases later.
+r_p_pe_marc_rowan_seed_source	p_pe_marc_rowan	seed_profile_source	Marc Rowan	Seed source	active	https://en.wikipedia.org/wiki/Marc_Rowan	Original candidate universe source; verify role, performance and cases later.
+r_p_pe_josh_harris_seed_source	p_pe_josh_harris	seed_profile_source	Josh Harris	Seed source	active	https://en.wikipedia.org/wiki/Josh_Harris_(businessman)	Original candidate universe source; verify role, performance and cases later.
+r_p_pe_joseph_bae_seed_source	p_pe_joseph_bae	seed_profile_source	Joseph Bae	Seed source	active	https://www.kkr.com/	Original candidate universe source; verify role, performance and cases later.
+r_p_pe_scott_nuttall_seed_source	p_pe_scott_nuttall	seed_profile_source	Scott Nuttall	Seed source	active	https://www.kkr.com/	Original candidate universe source; verify role, performance and cases later.
+r_p_pe_jon_gray_seed_source	p_pe_jon_gray	seed_profile_source	Jon Gray	Seed source	active	https://en.wikipedia.org/wiki/Jon_Gray	Original candidate universe source; verify role, performance and cases later.
+r_p_pe_jim_coulter_seed_source	p_pe_jim_coulter	seed_profile_source	Jim Coulter	Seed source	active	https://en.wikipedia.org/wiki/James_Coulter_(businessman)	Original candidate universe source; verify role, performance and cases later.
+r_p_pe_david_bonderman_seed_source	p_pe_david_bonderman	seed_profile_source	David Bonderman	Seed source	active	https://en.wikipedia.org/wiki/David_Bonderman	Original candidate universe source; verify role, performance and cases later.
+r_p_pe_egon_durban_seed_source	p_pe_egon_durban	seed_profile_source	Egon Durban	Seed source	active	https://www.silverlake.com/	Original candidate universe source; verify role, performance and cases later.
+r_p_hf_boaz_weinstein_seed_source	p_hf_boaz_weinstein	seed_profile_source	Boaz Weinstein	Seed source	active	https://en.wikipedia.org/wiki/Boaz_Weinstein	Original candidate universe source; verify role, performance and cases later.
+r_p_hf_mark_baum_seed_source	p_hf_mark_baum	seed_profile_source	Steve Eisman	Seed source	active	https://en.wikipedia.org/wiki/Steve_Eisman	Original candidate universe source; verify role, performance and cases later.
+r_p_hf_kyle_bass_seed_source	p_hf_kyle_bass	seed_profile_source	Kyle Bass	Seed source	active	https://en.wikipedia.org/wiki/Kyle_Bass	Original candidate universe source; verify role, performance and cases later.
+r_p_hf_mark_spitznagel_seed_source	p_hf_mark_spitznagel	seed_profile_source	Mark Spitznagel	Seed source	active	https://en.wikipedia.org/wiki/Mark_Spitznagel	Original candidate universe source; verify role, performance and cases later.
+r_p_hf_nassim_taleb_seed_source	p_hf_nassim_taleb	seed_profile_source	Nassim Nicholas Taleb	Seed source	active	https://en.wikipedia.org/wiki/Nassim_Nicholas_Taleb	Original candidate universe source; verify role, performance and cases later.
+r_p_hf_alan_howard_seed_source	p_hf_alan_howard	seed_profile_source	Alan Howard	Seed source	active	https://en.wikipedia.org/wiki/Alan_Howard_(businessman)	Original candidate universe source; verify role, performance and cases later.
+r_p_hf_michael_platt_seed_source	p_hf_michael_platt	seed_profile_source	Michael Platt	Seed source	active	https://en.wikipedia.org/wiki/Michael_Platt_(financier)	Original candidate universe source; verify role, performance and cases later.
+r_p_hf_leda_braga_seed_source	p_hf_leda_braga	seed_profile_source	Leda Braga	Seed source	active	https://en.wikipedia.org/wiki/Leda_Braga	Original candidate universe source; verify role, performance and cases later.
+r_p_hf_david_harding_seed_source	p_hf_david_harding	seed_profile_source	David Harding	Seed source	active	https://en.wikipedia.org/wiki/David_Harding_(financier)	Original candidate universe source; verify role, performance and cases later.
+r_p_hf_bill_dunn_seed_source	p_hf_bill_dunn	seed_profile_source	Bill Dunn	Seed source	active	https://www.dunncapital.com/	Original candidate universe source; verify role, performance and cases later.
+r_p_hf_jerry_parker_seed_source	p_hf_jerry_parker	seed_profile_source	Jerry Parker	Seed source	active	https://www.chesapeakecapital.com/	Original candidate universe source; verify role, performance and cases later.
+r_p_hf_arminio_fraga_seed_source	p_hf_arminio_fraga	seed_profile_source	Arminio Fraga	Seed source	active	https://en.wikipedia.org/wiki/Arminio_Fraga	Original candidate universe source; verify role, performance and cases later.
+r_p_venture_vinod_khosla_seed_source	p_venture_vinod_khosla	seed_profile_source	Vinod Khosla	Seed source	active	https://en.wikipedia.org/wiki/Vinod_Khosla	Original candidate universe source; verify role, performance and cases later.
+r_p_venture_reid_hoffman_seed_source	p_venture_reid_hoffman	seed_profile_source	Reid Hoffman	Seed source	active	https://en.wikipedia.org/wiki/Reid_Hoffman	Original candidate universe source; verify role, performance and cases later.
+r_p_venture_mike_volpi_seed_source	p_venture_mike_volpi	seed_profile_source	Mike Volpi	Seed source	active	https://www.forbes.com/midas/	Original candidate universe source; verify role, performance and cases later.
+r_p_venture_sonali_de_rycker_seed_source	p_venture_sonali_de_rycker	seed_profile_source	Sonali De Rycker	Seed source	active	https://www.forbes.com/midas-europe/	Original candidate universe source; verify role, performance and cases later.
+r_p_venture_matt_cohler_seed_source	p_venture_matt_cohler	seed_profile_source	Matt Cohler	Seed source	active	https://en.wikipedia.org/wiki/Matt_Cohler	Original candidate universe source; verify role, performance and cases later.
+r_p_venture_mamoon_hamid_seed_source	p_venture_mamoon_hamid	seed_profile_source	Mamoon Hamid	Seed source	active	https://www.forbes.com/midas/	Original candidate universe source; verify role, performance and cases later.
+r_p_venture_pat_grady_seed_source	p_venture_pat_grady	seed_profile_source	Pat Grady	Seed source	active	https://www.forbes.com/midas/	Original candidate universe source; verify role, performance and cases later.
+r_p_venture_hemant_taneja_seed_source	p_venture_hemant_taneja	seed_profile_source	Hemant Taneja	Seed source	active	https://www.forbes.com/midas/	Original candidate universe source; verify role, performance and cases later.
+r_p_venture_duane_kuang_seed_source	p_venture_duane_kuang	seed_profile_source	Duane Kuang	Seed source	active	https://www.forbes.com/midas/	Original candidate universe source; verify role, performance and cases later.
+r_p_venture_gary_rieschel_seed_source	p_venture_gary_rieschel	seed_profile_source	Gary Rieschel	Seed source	active	https://en.wikipedia.org/wiki/Gary_Rieschel	Original candidate universe source; verify role, performance and cases later.
+r_p_venture_nisa_leung_seed_source	p_venture_nisa_leung	seed_profile_source	Nisa Leung	Seed source	active	https://www.forbes.com/midas/	Original candidate universe source; verify role, performance and cases later.
+r_p_venture_lei_jun_seed_source	p_venture_lei_jun	seed_profile_source	Lei Jun	Seed source	active	https://en.wikipedia.org/wiki/Lei_Jun	Original candidate universe source; verify role, performance and cases later.
+r_p_venture_fang_fenglei_seed_source	p_venture_fang_fenglei	seed_profile_source	Fang Fenglei	Seed source	active	https://en.wikipedia.org/wiki/Fang_Fenglei	Original candidate universe source; verify role, performance and cases later.
+r_p_pe_john_zhao_seed_source	p_pe_john_zhao	seed_profile_source	John Zhao	Seed source	active	https://en.wikipedia.org/wiki/Hony_Capital	Original candidate universe source; verify role, performance and cases later.
+r_p_global_macro_felix_zulauf_seed_source	p_global_macro_felix_zulauf	seed_profile_source	Felix Zulauf	Seed source	active	https://en.wikipedia.org/wiki/Felix_Zulauf	Original candidate universe source; verify role, performance and cases later.
+r_p_global_macro_jim_rogers_seed_source	p_global_macro_jim_rogers	seed_profile_source	Jim Rogers	Seed source	active	https://en.wikipedia.org/wiki/Jim_Rogers	Original candidate universe source; verify role, performance and cases later.
+r_p_personal_david_ryan_seed_source	p_personal_david_ryan	seed_profile_source	David Ryan	Seed source	active	https://en.wikipedia.org/wiki/David_Ryan_(investor)	Original candidate universe source; verify role, performance and cases later.
+r_p_personal_larry_williams_seed_source	p_personal_larry_williams	seed_profile_source	Larry Williams	Seed source	active	https://en.wikipedia.org/wiki/Larry_R._Williams	Original candidate universe source; verify role, performance and cases later.
+r_p_personal_monroe_trout_seed_source	p_personal_monroe_trout	seed_profile_source	Monroe Trout	Seed source	active	https://en.wikipedia.org/wiki/Monroe_Trout	Original candidate universe source; verify role, performance and cases later.
+r_p_fund_christopher_davis_seed_source	p_fund_christopher_davis	seed_profile_source	Christopher Davis	Seed source	active	https://davisadvisors.com/	Original candidate universe source; verify role, performance and cases later.
+r_p_fund_brian_rogers_seed_source	p_fund_brian_rogers	seed_profile_source	Brian Rogers	Seed source	active	https://en.wikipedia.org/wiki/Brian_Rogers_(investor)	Original candidate universe source; verify role, performance and cases later.
+r_p_fund_thomas_rowe_price_seed_source	p_fund_thomas_rowe_price	seed_profile_source	Thomas Rowe Price Jr.	Seed source	active	https://en.wikipedia.org/wiki/Thomas_Rowe_Price_Jr.	Original candidate universe source; verify role, performance and cases later.
+r_p_fund_henry_singleton_seed_source	p_fund_henry_singleton	seed_profile_source	Henry Singleton	Seed source	active	https://en.wikipedia.org/wiki/Henry_Earl_Singleton	Original candidate universe source; verify role, performance and cases later.
+r_p_fund_leon_cooperman_seed_source	p_fund_leon_cooperman	seed_profile_source	Leon Cooperman	Seed source	active	https://en.wikipedia.org/wiki/Leon_Cooperman	Original candidate universe source; verify role, performance and cases later.
+r_p_scott_minerd_p1_seed_source	p_scott_minerd	seed_profile_source	Scott Minerd	Seed source	active	https://en.wikipedia.org/wiki/Scott_Minerd	Original P1 candidate source; verify role, performance and cases later.
+r_p_dan_fuss_p1_seed_source	p_dan_fuss	seed_profile_source	Dan Fuss	Seed source	active	https://en.wikipedia.org/wiki/Dan_Fuss	Original P1 candidate source; verify role, performance and cases later.
+r_p_michael_hasenstab_p1_seed_source	p_michael_hasenstab	seed_profile_source	Michael Hasenstab	Seed source	active	https://www.franklintempleton.com/	Original P1 candidate source; verify role, performance and cases later.
+r_p_hugh_young_p1_seed_source	p_hugh_young	seed_profile_source	Hugh Young	Seed source	active	https://www.abrdn.com/	Original P1 candidate source; verify role, performance and cases later.
+r_p_angus_tulloch_p1_seed_source	p_angus_tulloch	seed_profile_source	Angus Tulloch	Seed source	active	https://www.stewartinvestors.com/	Original P1 candidate source; verify role, performance and cases later.
+r_p_david_gait_p1_seed_source	p_david_gait	seed_profile_source	David Gait	Seed source	active	https://www.stewartinvestors.com/	Original P1 candidate source; verify role, performance and cases later.
+r_p_richard_woolnough_p1_seed_source	p_richard_woolnough	seed_profile_source	Richard Woolnough	Seed source	active	https://www.mandg.com/	Original P1 candidate source; verify role, performance and cases later.
+r_p_john_hempton_p1_seed_source	p_john_hempton	seed_profile_source	John Hempton	Seed source	active	https://brontecapital.blogspot.com/	Original P1 candidate source; verify role, performance and cases later.
+r_p_chris_mackay_p1_seed_source	p_chris_mackay	seed_profile_source	Chris Mackay	Seed source	active	https://mffcapital.com.au/	Original P1 candidate source; verify role, performance and cases later.
+r_p_david_webb_p1_seed_source	p_david_webb	seed_profile_source	David Webb	Seed source	active	https://webb-site.com/	Original P1 candidate source; verify role, performance and cases later.
+r_p_zhao_jun_p1_seed_source	p_zhao_jun	seed_profile_source	Zhao Jun	Seed source	active	https://www.dsqfunds.com/	Original P1 candidate source; verify role, performance and cases later.
+r_p_cao_mingchang_p1_seed_source	p_cao_mingchang	seed_profile_source	Cao Mingchang	Seed source	active	https://baike.baidu.com/item/%E6%9B%B9%E5%90%8D%E9%95%BF	Original P1 candidate source; verify role, performance and cases later.
+r_p_zhou_yingbo_p1_seed_source	p_zhou_yingbo	seed_profile_source	Zhou Yingbo	Seed source	active	https://baike.baidu.com/item/%E5%91%A8%E5%BA%94%E6%B3%A2	Original P1 candidate source; verify role, performance and cases later.
+r_p_liu_yanchun_p1_seed_source	p_liu_yanchun	seed_profile_source	Liu Yanchun	Seed source	active	https://www.igwfmc.com/	Original P1 candidate source; verify role, performance and cases later.
+r_p_ge_lan_p1_seed_source	p_ge_lan	seed_profile_source	Ge Lan	Seed source	active	https://www.zofund.com/	Original P1 candidate source; verify role, performance and cases later.
+r_p_xiao_nan_p1_seed_source	p_xiao_nan	seed_profile_source	Xiao Nan	Seed source	active	https://www.efunds.com.cn/	Original P1 candidate source; verify role, performance and cases later.
+r_p_lin_lijun_p1_seed_source	p_lin_lijun	seed_profile_source	Lin Lijun	Seed source	active	https://www.amac.org.cn/	Original P1 candidate source; verify role, performance and cases later.
+r_p_sanjay_bakshi_p1_seed_source	p_sanjay_bakshi	seed_profile_source	Sanjay Bakshi	Seed source	active	https://fundooprofessor.wordpress.com/	Original P1 candidate source; verify role, performance and cases later.
+r_p_madhu_kela_p1_seed_source	p_madhu_kela	seed_profile_source	Madhu Kela	Seed source	active	https://en.wikipedia.org/wiki/Madhu_Kela	Original P1 candidate source; verify role, performance and cases later.
+r_p_sunil_singhania_p1_seed_source	p_sunil_singhania	seed_profile_source	Sunil Singhania	Seed source	active	https://www.abakkusinvest.com/	Original P1 candidate source; verify role, performance and cases later.
+r_p_kenneth_andrade_p1_seed_source	p_kenneth_andrade	seed_profile_source	Kenneth Andrade	Seed source	active	https://www.oldbridgecapital.com/	Original P1 candidate source; verify role, performance and cases later.
+r_p_ashish_dhawan_p1_seed_source	p_ashish_dhawan	seed_profile_source	Ashish Dhawan	Seed source	active	https://en.wikipedia.org/wiki/Ashish_Dhawan	Original P1 candidate source; verify role, performance and cases later.
+r_p_shailendra_singh_p1_seed_source	p_shailendra_singh	seed_profile_source	Shailendra Singh	Seed source	active	https://www.forbes.com/midas/	Original P1 candidate source; verify role, performance and cases later.
+r_p_sanjeev_bikhchandani_p1_seed_source	p_sanjeev_bikhchandani	seed_profile_source	Sanjeev Bikhchandani	Seed source	active	https://en.wikipedia.org/wiki/Sanjeev_Bikhchandani	Original P1 candidate source; verify role, performance and cases later.
+r_p_warren_buffett_source_2	p_warren_buffett	official_profile	Warren Buffett	Berkshire Hathaway	active	https://www.berkshirehathaway.com/	Backfilled from investors.source_urls.
+r_p_charlie_munger_source_1	p_charlie_munger	official_profile	Charlie Munger	Berkshire Hathaway	active	https://www.berkshirehathaway.com/letters/letters.html	Backfilled from investors.source_urls.
+r_p_charlie_munger_source_2	p_charlie_munger	profile_source	Charlie Munger	Source URL	active	https://www.dailypuck.com/charlie-munger-dies-at-99/	Backfilled from investors.source_urls.
+r_p_benjamin_graham_source_1	p_benjamin_graham	encyclopedia_profile	Benjamin Graham	Wikipedia	active	https://en.wikipedia.org/wiki/Benjamin_Graham	Backfilled from investors.source_urls.
+r_p_philip_fisher_source_1	p_philip_fisher	encyclopedia_profile	Philip Fisher	Wikipedia	active	https://en.wikipedia.org/wiki/Philip_Arthur_Fisher	Backfilled from investors.source_urls.
+r_p_john_templeton_source_2	p_john_templeton	profile_source	John Templeton	Source URL	active	https://www.franklintempleton.com/investments/options/mutual-funds/products/105/R/templeton-growth-fund-inc/TEGRX	Backfilled from investors.source_urls.
+r_p_peter_lynch_source_2	p_peter_lynch	encyclopedia_profile	Peter Lynch	Wikipedia	active	https://en.wikipedia.org/wiki/Peter_Lynch	Backfilled from investors.source_urls.
+r_p_george_soros_source_2	p_george_soros	profile_source	George Soros	Source URL	active	https://www.loc.gov/loc/lcib/0102/open_society.html	Backfilled from investors.source_urls.
+r_p_stanley_druckenmiller_source_1	p_stanley_druckenmiller	encyclopedia_profile	Stanley Druckenmiller	Wikipedia	active	https://en.wikipedia.org/wiki/Stanley_Druckenmiller	Backfilled from investors.source_urls.
+r_p_jim_simons_source_1	p_jim_simons	encyclopedia_profile	Jim Simons	Wikipedia	active	https://en.wikipedia.org/wiki/Jim_Simons	Backfilled from investors.source_urls.
+r_p_edward_thorp_source_1	p_edward_thorp	encyclopedia_profile	Edward Thorp	Wikipedia	active	https://en.wikipedia.org/wiki/Edward_O._Thorp	Backfilled from investors.source_urls.
+r_p_howard_marks_source_1	p_howard_marks	profile_source	Howard Marks	Source URL	active	https://www.oaktreecapital.com/insights/memo/the-complete-collection	Backfilled from investors.source_urls.
+r_p_michael_burry_source_1	p_michael_burry	encyclopedia_profile	Michael Burry	Wikipedia	active	https://en.wikipedia.org/wiki/Michael_Burry	Backfilled from investors.source_urls.
+r_p_bill_gross_source_1	p_bill_gross	official_profile	Bill Gross	PIMCO	active	https://www.pimco.com/us/en/about-us	Backfilled from investors.source_urls.
+r_p_carl_icahn_source_1	p_carl_icahn	encyclopedia_profile	Carl Icahn	Wikipedia	active	https://en.wikipedia.org/wiki/Carl_Icahn	Backfilled from investors.source_urls.
+r_p_cathie_wood_source_2	p_cathie_wood	encyclopedia_profile	Cathie Wood	Wikipedia	active	https://en.wikipedia.org/wiki/Ark_Invest	Backfilled from investors.source_urls.
+r_p_terry_smith_source_2	p_terry_smith	profile_source	Terry Smith	Source URL	active	https://www.fundsmith.com/	Backfilled from investors.source_urls.
+r_p_li_lu_source_2	p_li_lu	encyclopedia_profile	Li Lu	Wikipedia	active	https://en.wikipedia.org/wiki/Li_Lu	Backfilled from investors.source_urls.
+r_p_zhang_lei_source_1	p_zhang_lei	encyclopedia_profile	Zhang Lei	Wikipedia	active	https://en.wikipedia.org/wiki/Hillhouse_Investment	Backfilled from investors.source_urls.
+r_p_zhang_lei_source_2	p_zhang_lei	encyclopedia_profile	Zhang Lei	Wikipedia	active	https://en.wikipedia.org/wiki/Zhang_Lei_(investor)	Backfilled from investors.source_urls.
+r_p_duan_yongping_source_1	p_duan_yongping	encyclopedia_profile	Duan Yongping	Wikipedia	active	https://en.wikipedia.org/wiki/Duan_Yongping	Backfilled from investors.source_urls.
+r_p_rakesh_jhunjhunwala_source_2	p_rakesh_jhunjhunwala	encyclopedia_profile	Rakesh Jhunjhunwala	Wikipedia	active	https://en.wikipedia.org/wiki/Rakesh_Jhunjhunwala	Backfilled from investors.source_urls.
+r_p_william_oneil_source_1	p_william_oneil	encyclopedia_profile	William J. O'Neil	Wikipedia	active	https://en.wikipedia.org/wiki/William_O%27Neil_%28businessman%29	Backfilled from investors.source_urls.
+r_p_jesse_livermore_source_1	p_jesse_livermore	encyclopedia_profile	Jesse Livermore	Wikipedia	active	https://en.wikipedia.org/wiki/Jesse_Livermore	Backfilled from investors.source_urls.
+r_p_walter_schloss_source_1	p_walter_schloss	encyclopedia_profile	Walter Schloss	Wikipedia	active	https://en.wikipedia.org/wiki/Walter_Schloss	Backfilled from investors.source_urls.
+r_p_irving_kahn_source_1	p_irving_kahn	encyclopedia_profile	Irving Kahn	Wikipedia	active	https://en.wikipedia.org/wiki/Irving_Kahn	Backfilled from investors.source_urls.
+r_p_lou_simpson_source_1	p_lou_simpson	encyclopedia_profile	Lou Simpson	Wikipedia	active	https://en.wikipedia.org/wiki/Lou_Simpson	Backfilled from investors.source_urls.
+r_p_tom_russo_source_1	p_tom_russo	encyclopedia_profile	Tom Russo	Wikipedia	active	https://en.wikipedia.org/wiki/Tom_Russo_(investor)	Backfilled from investors.source_urls.
+r_p_chuck_akre_source_1	p_chuck_akre	encyclopedia_profile	Chuck Akre	Wikipedia	active	https://en.wikipedia.org/wiki/Chuck_Akre	Backfilled from investors.source_urls.
+r_p_tom_gayner_source_1	p_tom_gayner	encyclopedia_profile	Tom Gayner	Wikipedia	active	https://en.wikipedia.org/wiki/Tom_Gayner	Backfilled from investors.source_urls.
+r_p_prem_watsa_source_1	p_prem_watsa	encyclopedia_profile	Prem Watsa	Wikipedia	active	https://en.wikipedia.org/wiki/Prem_Watsa	Backfilled from investors.source_urls.
+r_p_peter_cundill_source_1	p_peter_cundill	encyclopedia_profile	Peter Cundill	Wikipedia	active	https://en.wikipedia.org/wiki/Peter_Cundill	Backfilled from investors.source_urls.
+r_p_francis_chou_source_1	p_francis_chou	encyclopedia_profile	Francis Chou	Wikipedia	active	https://en.wikipedia.org/wiki/Francis_Chou	Backfilled from investors.source_urls.
+r_p_jean_marie_eveillard_source_1	p_jean_marie_eveillard	encyclopedia_profile	Jean-Marie Eveillard	Wikipedia	active	https://en.wikipedia.org/wiki/Jean-Marie_Eveillard	Backfilled from investors.source_urls.
+r_p_marty_whitman_source_1	p_marty_whitman	encyclopedia_profile	Martin J. Whitman	Wikipedia	active	https://en.wikipedia.org/wiki/Martin_J._Whitman	Backfilled from investors.source_urls.
+r_p_mason_hawkins_source_1	p_mason_hawkins	encyclopedia_profile	Mason Hawkins	Wikipedia	active	https://en.wikipedia.org/wiki/Mason_Hawkins	Backfilled from investors.source_urls.
+r_p_donald_yacktman_source_1	p_donald_yacktman	encyclopedia_profile	Donald Yacktman	Wikipedia	active	https://en.wikipedia.org/wiki/Donald_Yacktman	Backfilled from investors.source_urls.
+r_p_ron_baron_source_1	p_ron_baron	encyclopedia_profile	Ron Baron	Wikipedia	active	https://en.wikipedia.org/wiki/Ron_Baron	Backfilled from investors.source_urls.
+r_p_ken_fisher_source_1	p_ken_fisher	encyclopedia_profile	Ken Fisher	Wikipedia	active	https://en.wikipedia.org/wiki/Kenneth_Fisher	Backfilled from investors.source_urls.
+r_p_mario_gabelli_source_1	p_mario_gabelli	encyclopedia_profile	Mario Gabelli	Wikipedia	active	https://en.wikipedia.org/wiki/Mario_Gabelli	Backfilled from investors.source_urls.
+r_p_bill_miller_source_1	p_bill_miller	encyclopedia_profile	Bill Miller	Wikipedia	active	https://en.wikipedia.org/wiki/Bill_Miller_(investor)	Backfilled from investors.source_urls.
+r_p_will_danoff_source_1	p_will_danoff	encyclopedia_profile	Will Danoff	Wikipedia	active	https://en.wikipedia.org/wiki/Will_Danoff	Backfilled from investors.source_urls.
+r_p_joel_tillinghast_source_1	p_joel_tillinghast	ranking	Joel Tillinghast	Morningstar	active	https://newsroom.morningstar.com/newsroom/news-archive/press-release-details/2003/Morningstar-Announces-Fund-Managers-of-the-Year-for-2002---Fund-Leaders-Prove-Their-Worth-in-Bear-Market/default.aspx	Backfilled from investors.source_urls.
+r_p_anthony_bolton_source_1	p_anthony_bolton	encyclopedia_profile	Anthony Bolton	Wikipedia	active	https://en.wikipedia.org/wiki/Anthony_Bolton	Backfilled from investors.source_urls.
+r_p_neil_woodford_source_1	p_neil_woodford	encyclopedia_profile	Neil Woodford	Wikipedia	active	https://en.wikipedia.org/wiki/Neil_Woodford	Backfilled from investors.source_urls.
+r_p_alexander_darwall_source_1	p_alexander_darwall	encyclopedia_profile	Alexander Darwall	Wikipedia	active	https://en.wikipedia.org/wiki/Alexander_Darwall	Backfilled from investors.source_urls.
+r_p_mark_slater_source_1	p_mark_slater	encyclopedia_profile	Mark Slater	Wikipedia	active	https://en.wikipedia.org/wiki/Mark_Slater_(investor)	Backfilled from investors.source_urls.
+r_p_jim_slater_source_1	p_jim_slater	encyclopedia_profile	Jim Slater	Wikipedia	active	https://en.wikipedia.org/wiki/Jim_Slater	Backfilled from investors.source_urls.
+r_p_mark_mobius_source_1	p_mark_mobius	encyclopedia_profile	Mark Mobius	Wikipedia	active	https://en.wikipedia.org/wiki/Mark_Mobius	Backfilled from investors.source_urls.
+r_p_allan_gray_source_1	p_allan_gray	encyclopedia_profile	Allan Gray	Wikipedia	active	https://en.wikipedia.org/wiki/Allan_Gray_(businessman)	Backfilled from investors.source_urls.
+r_p_william_browne_source_1	p_william_browne	encyclopedia_profile	William Browne	Wikipedia	active	https://en.wikipedia.org/wiki/Tweedy,_Browne_Company	Backfilled from investors.source_urls.
+r_p_alvaro_guzman_source_1	p_alvaro_guzman	ranking	Alvaro Guzman de Lazaro	Morningstar	active	https://newsroom.morningstar.com/newsroom/news-archive/press-release-details/2010/Morningstar-Inc-Announces-Pan-Europe-Fund-Manager-of-the-Year-Award-Winners/default.aspx	Backfilled from investors.source_urls.
+r_p_fernando_bernad_source_1	p_fernando_bernad	ranking	Fernando Bernad	Morningstar	active	https://newsroom.morningstar.com/newsroom/news-archive/press-release-details/2010/Morningstar-Inc-Announces-Pan-Europe-Fund-Manager-of-the-Year-Award-Winners/default.aspx	Backfilled from investors.source_urls.
+r_p_luis_stuhlberger_source_1	p_luis_stuhlberger	encyclopedia_profile	Luis Stuhlberger	Wikipedia	active	https://en.wikipedia.org/wiki/Luis_Stuhlberger	Backfilled from investors.source_urls.
+r_p_jorge_paulo_lemann_source_1	p_jorge_paulo_lemann	encyclopedia_profile	Jorge Paulo Lemann	Wikipedia	active	https://en.wikipedia.org/wiki/Jorge_Paulo_Lemann	Backfilled from investors.source_urls.
+r_p_yngve_slyngstad_source_1	p_yngve_slyngstad	encyclopedia_profile	Yngve Slyngstad	Wikipedia	active	https://en.wikipedia.org/wiki/Yngve_Slyngstad	Backfilled from investors.source_urls.
+r_p_jeremy_grantham_source_1	p_jeremy_grantham	encyclopedia_profile	Jeremy Grantham	Wikipedia	active	https://en.wikipedia.org/wiki/Jeremy_Grantham	Backfilled from investors.source_urls.
+r_p_mohamed_el_erian_source_1	p_mohamed_el_erian	encyclopedia_profile	Mohamed El-Erian	Wikipedia	active	https://en.wikipedia.org/wiki/Mohamed_A._El-Erian	Backfilled from investors.source_urls.
+r_p_bruce_kovner_source_1	p_bruce_kovner	encyclopedia_profile	Bruce Kovner	Wikipedia	active	https://en.wikipedia.org/wiki/Bruce_Kovner	Backfilled from investors.source_urls.
+r_p_louis_bacon_source_1	p_louis_bacon	encyclopedia_profile	Louis Bacon	Wikipedia	active	https://en.wikipedia.org/wiki/Louis_Bacon	Backfilled from investors.source_urls.
+r_p_michael_steinhardt_source_1	p_michael_steinhardt	encyclopedia_profile	Michael Steinhardt	Wikipedia	active	https://en.wikipedia.org/wiki/Michael_Steinhardt	Backfilled from investors.source_urls.
+r_p_steven_cohen_source_1	p_steven_cohen	encyclopedia_profile	Steven A. Cohen	Wikipedia	active	https://en.wikipedia.org/wiki/Steven_A._Cohen	Backfilled from investors.source_urls.
+r_p_john_paulson_source_1	p_john_paulson	encyclopedia_profile	John Paulson	Wikipedia	active	https://en.wikipedia.org/wiki/John_Paulson	Backfilled from investors.source_urls.
+r_p_chase_coleman_source_1	p_chase_coleman	encyclopedia_profile	Chase Coleman	Wikipedia	active	https://en.wikipedia.org/wiki/Chase_Coleman_III	Backfilled from investors.source_urls.
+r_p_lee_ainslie_source_1	p_lee_ainslie	encyclopedia_profile	Lee Ainslie	Wikipedia	active	https://en.wikipedia.org/wiki/Lee_Ainslie	Backfilled from investors.source_urls.
+r_p_andreas_halvorsen_source_1	p_andreas_halvorsen	encyclopedia_profile	Andreas Halvorsen	Wikipedia	active	https://en.wikipedia.org/wiki/Andreas_Halvorsen	Backfilled from investors.source_urls.
+r_p_israel_englander_source_1	p_israel_englander	encyclopedia_profile	Israel Englander	Wikipedia	active	https://en.wikipedia.org/wiki/Israel_Englander	Backfilled from investors.source_urls.
+r_p_robert_mercer_source_1	p_robert_mercer	encyclopedia_profile	Robert Mercer	Wikipedia	active	https://en.wikipedia.org/wiki/Robert_Mercer	Backfilled from investors.source_urls.
+r_p_marty_schwartz_source_1	p_marty_schwartz	encyclopedia_profile	Marty Schwartz	Wikipedia	active	https://en.wikipedia.org/wiki/Marty_Schwartz	Backfilled from investors.source_urls.
+r_p_linda_raschke_source_1	p_linda_raschke	encyclopedia_profile	Linda Bradford Raschke	Wikipedia	active	https://en.wikipedia.org/wiki/Linda_Bradford_Raschke	Backfilled from investors.source_urls.
+r_p_tom_basso_source_1	p_tom_basso	encyclopedia_profile	Tom Basso	Wikipedia	active	https://en.wikipedia.org/wiki/Tom_Basso	Backfilled from investors.source_urls.
+r_p_bill_lipschutz_source_1	p_bill_lipschutz	encyclopedia_profile	Bill Lipschutz	Wikipedia	active	https://en.wikipedia.org/wiki/Bill_Lipschutz	Backfilled from investors.source_urls.
+r_p_vijay_kedia_source_1	p_vijay_kedia	encyclopedia_profile	Vijay Kedia	Wikipedia	active	https://en.wikipedia.org/wiki/Vijay_Kedia	Backfilled from investors.source_urls.
+r_p_ashish_kacholia_source_1	p_ashish_kacholia	profile_source	Ashish Kacholia	Source URL	active	https://trendlyne.com/portfolio/superstar-shareholders/5379/ashish-kacholia/	Backfilled from investors.source_urls.
+r_p_nemish_shah_source_1	p_nemish_shah	encyclopedia_profile	Nemish Shah	Wikipedia	active	https://en.wikipedia.org/wiki/ENAM	Backfilled from investors.source_urls.
+r_p_prashant_jain_source_1	p_prashant_jain	encyclopedia_profile	Prashant Jain	Wikipedia	active	https://en.wikipedia.org/wiki/Prashant_Jain	Backfilled from investors.source_urls.
+r_p_masayoshi_son_source_1	p_masayoshi_son	encyclopedia_profile	Masayoshi Son	Wikipedia	active	https://en.wikipedia.org/wiki/Masayoshi_Son	Backfilled from investors.source_urls.
+r_p_neil_shen_source_2	p_neil_shen	encyclopedia_profile	Neil Shen	Wikipedia	active	https://en.wikipedia.org/wiki/Neil_Shen	Backfilled from investors.source_urls.
+r_p_jenny_lee_source_1	p_jenny_lee	ranking	Jenny Lee	Forbes	active	https://www.forbes.com/midas/	Backfilled from investors.source_urls.
+r_p_anna_fang_source_1	p_anna_fang	ranking	Anna Fang	Forbes	active	https://www.forbes.com/midas/	Backfilled from investors.source_urls.
+r_p_xu_xiaoping_source_1	p_xu_xiaoping	encyclopedia_profile	Xu Xiaoping	Wikipedia	active	https://en.wikipedia.org/wiki/Xu_Xiaoping	Backfilled from investors.source_urls.
+r_p_zhu_xiaohu_source_1	p_zhu_xiaohu	encyclopedia_profile	Zhu Xiaohu	Wikipedia	active	https://en.wikipedia.org/wiki/Zhu_Xiaohu	Backfilled from investors.source_urls.
+r_p_hans_tung_source_1	p_hans_tung	ranking	Hans Tung	Forbes	active	https://www.forbes.com/midas/	Backfilled from investors.source_urls.
+r_p_jixun_foo_source_1	p_jixun_foo	ranking	Jixun Foo	Forbes	active	https://www.forbes.com/midas/	Backfilled from investors.source_urls.
+r_p_kathy_xu_source_1	p_kathy_xu	encyclopedia_profile	Kathy Xu	Wikipedia	active	https://en.wikipedia.org/wiki/Kathy_Xu	Backfilled from investors.source_urls.
+r_p_michael_moritz_source_1	p_michael_moritz	encyclopedia_profile	Michael Moritz	Wikipedia	active	https://en.wikipedia.org/wiki/Michael_Moritz	Backfilled from investors.source_urls.
+r_p_roelof_botha_source_1	p_roelof_botha	profile_source	Roelof Botha	Source URL	active	https://forbes.es/listas/721540/lista-forbes-los-principales-inversores-de-capital-riesgo-del-mundo-en-2025/	Backfilled from investors.source_urls.
+r_p_ben_horowitz_source_1	p_ben_horowitz	encyclopedia_profile	Ben Horowitz	Wikipedia	active	https://en.wikipedia.org/wiki/Ben_Horowitz	Backfilled from investors.source_urls.
+r_p_mary_meeker_source_1	p_mary_meeker	profile_source	Mary Meeker	Source URL	active	https://forbes.es/listas/721540/lista-forbes-los-principales-inversores-de-capital-riesgo-del-mundo-en-2025/	Backfilled from investors.source_urls.
+r_p_jim_goetz_source_1	p_jim_goetz	encyclopedia_profile	Jim Goetz	Wikipedia	active	https://en.wikipedia.org/wiki/Jim_Goetz	Backfilled from investors.source_urls.
+r_p_josh_kopelman_source_1	p_josh_kopelman	ranking	Josh Kopelman	Forbes	active	https://www.forbes.com/midas/	Backfilled from investors.source_urls.
+r_p_chris_sacca_source_1	p_chris_sacca	encyclopedia_profile	Chris Sacca	Wikipedia	active	https://en.wikipedia.org/wiki/Chris_Sacca	Backfilled from investors.source_urls.
+r_p_yuri_milner_source_1	p_yuri_milner	encyclopedia_profile	Yuri Milner	Wikipedia	active	https://en.wikipedia.org/wiki/Yuri_Milner	Backfilled from investors.source_urls.
+r_p_lee_fixel_source_1	p_lee_fixel	ranking	Lee Fixel	Forbes	active	https://www.forbes.com/midas/	Backfilled from investors.source_urls.
+r_p_luciana_lixandru_source_1	p_luciana_lixandru	ranking	Luciana Lixandru	Forbes	active	https://www.forbes.com/midas/	Backfilled from investors.source_urls.
+r_p_brian_singerman_source_1	p_brian_singerman	ranking	Brian Singerman	Forbes	active	https://www.forbes.com/midas/	Backfilled from investors.source_urls.
+r_p_elad_gil_source_1	p_elad_gil	ranking	Elad Gil	Forbes	active	https://www.forbes.com/midas/	Backfilled from investors.source_urls.
+r_p_kirsten_green_source_1	p_kirsten_green	ranking	Kirsten Green	Forbes	active	https://www.forbes.com/midas/	Backfilled from investors.source_urls.
+r_p_ann_miura_ko_source_1	p_ann_miura_ko	encyclopedia_profile	Ann Miura-Ko	Wikipedia	active	https://en.wikipedia.org/wiki/Ann_Miura-Ko	Backfilled from investors.source_urls.
+r_p_aileen_lee_source_1	p_aileen_lee	encyclopedia_profile	Aileen Lee	Wikipedia	active	https://en.wikipedia.org/wiki/Aileen_Lee	Backfilled from investors.source_urls.
+r_p_kai_fu_lee_source_1	p_kai_fu_lee	encyclopedia_profile	Kai-Fu Lee	Wikipedia	active	https://en.wikipedia.org/wiki/Kai-Fu_Lee	Backfilled from investors.source_urls.
+r_p_deng_xiaofeng_source_1	p_deng_xiaofeng	profile_source	Deng Xiaofeng	Source URL	active	https://baike.baidu.com/item/%E9%82%93%E6%99%93%E5%B3%B0	Backfilled from investors.source_urls.
+r_p_chen_guangming_source_1	p_chen_guangming	profile_source	Chen Guangming	Source URL	active	https://baike.baidu.com/item/%E9%99%88%E5%85%89%E6%98%8E/6085887	Backfilled from investors.source_urls.
+r_p_dong_chengfei_source_1	p_dong_chengfei	profile_source	Dong Chengfei	Source URL	active	https://baike.baidu.com/item/%E8%91%A3%E6%89%BF%E9%9D%9E	Backfilled from investors.source_urls.
+r_p_wang_guobin_source_1	p_wang_guobin	profile_source	Wang Guobin	Source URL	active	https://baike.baidu.com/item/%E7%8E%8B%E5%9B%BD%E6%96%8C/23036622	Backfilled from investors.source_urls.
+r_p_qiu_guogen_source_1	p_qiu_guogen	profile_source	Qiu Guogen	Source URL	active	https://baike.baidu.com/item/%E8%A3%98%E5%9B%BD%E6%A0%B9	Backfilled from investors.source_urls.
+r_p_li_chi_source_1	p_li_chi	profile_source	Li Chi	Source URL	active	https://baike.baidu.com/item/%E6%9D%8E%E9%A9%B0/33777	Backfilled from investors.source_urls.
+r_p_yang_dong_source_1	p_yang_dong	profile_source	Yang Dong	Source URL	active	https://baike.baidu.com/item/%E6%9D%A8%E4%B8%9C/22374993	Backfilled from investors.source_urls.
+r_p_li_jie_source_1	p_li_jie	profile_source	Li Jie	Source URL	active	https://baike.baidu.com/item/%E6%9D%8E%E6%9D%B0/59445460	Backfilled from investors.source_urls.
+r_p_liang_hong_source_1	p_liang_hong	profile_source	Liang Hong	Source URL	active	https://book.douban.com/subject_search?search_text=%E6%A2%81%E5%AE%8F%20%E6%8A%95%E8%B5%84	Backfilled from investors.source_urls.
+r_p_shan_weijian_source_1	p_shan_weijian	encyclopedia_profile	Shan Weijian	Wikipedia	active	https://en.wikipedia.org/wiki/Shan_Weijian	Backfilled from investors.source_urls.
+r_p_henry_kravis_source_1	p_henry_kravis	encyclopedia_profile	Henry Kravis	Wikipedia	active	https://en.wikipedia.org/wiki/Henry_Kravis	Backfilled from investors.source_urls.
+r_p_stephen_schwarzman_source_1	p_stephen_schwarzman	encyclopedia_profile	Stephen Schwarzman	Wikipedia	active	https://en.wikipedia.org/wiki/Stephen_A._Schwarzman	Backfilled from investors.source_urls.
+r_p_david_rubenstein_source_1	p_david_rubenstein	encyclopedia_profile	David Rubenstein	Wikipedia	active	https://en.wikipedia.org/wiki/David_Rubenstein	Backfilled from investors.source_urls.
+r_p_leon_black_source_1	p_leon_black	encyclopedia_profile	Leon Black	Wikipedia	active	https://en.wikipedia.org/wiki/Leon_Black	Backfilled from investors.source_urls.
+r_p_kkr_george_roberts_source_1	p_kkr_george_roberts	encyclopedia_profile	George Roberts	Wikipedia	active	https://en.wikipedia.org/wiki/George_R._Roberts	Backfilled from investors.source_urls.
+r_p_kerr_neilson_source_1	p_kerr_neilson	encyclopedia_profile	Kerr Neilson	Wikipedia	active	https://en.wikipedia.org/wiki/Kerr_Neilson	Backfilled from investors.source_urls.
+r_p_hamish_douglass_source_1	p_hamish_douglass	encyclopedia_profile	Hamish Douglass	Wikipedia	active	https://en.wikipedia.org/wiki/Hamish_Douglass	Backfilled from investors.source_urls.
+r_p_geoff_wilson_source_1	p_geoff_wilson	encyclopedia_profile	Geoff Wilson	Wikipedia	active	https://en.wikipedia.org/wiki/Geoff_Wilson_(fund_manager)	Backfilled from investors.source_urls.
+r_p_abigail_johnson_source_1	p_abigail_johnson	encyclopedia_profile	Abigail Johnson	Wikipedia	active	https://en.wikipedia.org/wiki/Abigail_Johnson	Backfilled from investors.source_urls.
+r_p_larry_fink_source_1	p_larry_fink	encyclopedia_profile	Larry Fink	Wikipedia	active	https://en.wikipedia.org/wiki/Larry_Fink	Backfilled from investors.source_urls.
+r_p_barbara_corcoran_source_1	p_barbara_corcoran	encyclopedia_profile	Barbara Corcoran	Wikipedia	active	https://en.wikipedia.org/wiki/Barbara_Corcoran	Backfilled from investors.source_urls.
+r_p_kevin_oleary_source_1	p_kevin_oleary	encyclopedia_profile	Kevin O'Leary	Wikipedia	active	https://en.wikipedia.org/wiki/Kevin_O%27Leary	Backfilled from investors.source_urls.
+r_p_tobias_carlisle_source_1	p_tobias_carlisle	encyclopedia_profile	Tobias Carlisle	Wikipedia	active	https://en.wikipedia.org/wiki/Tobias_Carlisle	Backfilled from investors.source_urls.
+r_p_john_neff_source_1	p_john_neff	encyclopedia_profile	John Neff	Wikipedia	active	https://en.wikipedia.org/wiki/John_Neff	Backfilled from investors.source_urls.
+r_p_richard_chandler_source_1	p_richard_chandler	encyclopedia_profile	Richard Chandler	Wikipedia	active	https://en.wikipedia.org/wiki/Richard_Chandler_(businessman)	Backfilled from investors.source_urls.
+r_p_christopher_chandler_source_1	p_christopher_chandler	encyclopedia_profile	Christopher Chandler	Wikipedia	active	https://en.wikipedia.org/wiki/Christopher_Chandler	Backfilled from investors.source_urls.
+r_p_wilbur_ross_source_1	p_wilbur_ross	encyclopedia_profile	Wilbur Ross	Wikipedia	active	https://en.wikipedia.org/wiki/Wilbur_Ross	Backfilled from investors.source_urls.
+r_p_sam_zell_source_1	p_sam_zell	encyclopedia_profile	Sam Zell	Wikipedia	active	https://en.wikipedia.org/wiki/Sam_Zell	Backfilled from investors.source_urls.
+r_p_stephen_mandel_source_1	p_stephen_mandel	encyclopedia_profile	Stephen Mandel	Wikipedia	active	https://en.wikipedia.org/wiki/Stephen_Mandel	Backfilled from investors.source_urls.
+r_p_philippe_laffont_source_1	p_philippe_laffont	encyclopedia_profile	Philippe Laffont	Wikipedia	active	https://en.wikipedia.org/wiki/Philippe_Laffont	Backfilled from investors.source_urls.
+r_p_alexis_ohanian_source_3	p_alexis_ohanian	encyclopedia_profile	Alexis Ohanian	Wikipedia	active	https://en.wikipedia.org/wiki/Alexis_Ohanian	Backfilled from investors.source_urls.
+r_p_lawrence_goldfarb_source_2	p_lawrence_goldfarb	encyclopedia_profile	Lawrence Goldfarb	Wikipedia	active	https://en.wikipedia.org/wiki/Lawrence_R._Goldfarb	Backfilled from investors.source_urls.
+r_p_david_yong_source_2	p_david_yong	encyclopedia_profile	David Yong	Wikipedia	active	https://en.wikipedia.org/wiki/David_Yong	Backfilled from investors.source_urls.
+r_p_gerald_glasauer_source_2	p_gerald_glasauer	encyclopedia_profile	Gerald Glasauer	Wikipedia	active	https://en.wikipedia.org/wiki/Gerald_Glasauer	Backfilled from investors.source_urls.
+r_p_kristen_faulkner_source_2	p_kristen_faulkner	encyclopedia_profile	Kristen Faulkner	Wikipedia	active	https://en.wikipedia.org/wiki/Kristen_Faulkner	Backfilled from investors.source_urls.
+r_p_mark_dubowitz_source_2	p_mark_dubowitz	encyclopedia_profile	Mark Dubowitz	Wikipedia	active	https://en.wikipedia.org/wiki/Mark_Dubowitz	Backfilled from investors.source_urls.
+r_p_moritz_baier_lentz_source_2	p_moritz_baier_lentz	encyclopedia_profile	Moritz Baier-Lentz	Wikipedia	active	https://en.wikipedia.org/wiki/Moritz_Baier-Lentz	Backfilled from investors.source_urls.
+r_p_william_saito_source_2	p_william_saito	encyclopedia_profile	William Saito	Wikipedia	active	https://en.wikipedia.org/wiki/William_Saito	Backfilled from investors.source_urls.
+r_p_jesse_robbins_source_2	p_jesse_robbins	encyclopedia_profile	Jesse Robbins	Wikipedia	active	https://en.wikipedia.org/wiki/Jesse_Robbins	Backfilled from investors.source_urls.
+r_p_oleg_mukhanov_source_2	p_oleg_mukhanov	encyclopedia_profile	Oleg Mukhanov	Wikipedia	active	https://en.wikipedia.org/wiki/Oleg_Mukhanov_(business_executive)	Backfilled from investors.source_urls.
+r_p_james_altucher_source_2	p_james_altucher	encyclopedia_profile	James Altucher	Wikipedia	active	https://en.wikipedia.org/wiki/James_Altucher	Backfilled from investors.source_urls.
+r_p_max_otte_source_2	p_max_otte	encyclopedia_profile	Max Otte	Wikipedia	active	https://en.wikipedia.org/wiki/Max_Otte	Backfilled from investors.source_urls.
+r_p_florian_homm_source_2	p_florian_homm	encyclopedia_profile	Florian Homm	Wikipedia	active	https://en.wikipedia.org/wiki/Florian_Homm	Backfilled from investors.source_urls.
+r_p_joi_ito_source_2	p_joi_ito	encyclopedia_profile	Joi Ito	Wikipedia	active	https://en.wikipedia.org/wiki/Joi_Ito	Backfilled from investors.source_urls.
+r_p_are_s_berg_source_2	p_are_s_berg	wikidata_profile	Are Søberg	Wikidata	active	https://www.wikidata.org/wiki/Q107378738	Backfilled from investors.source_urls.
+r_p_himayani_puri_source_2	p_himayani_puri	wikidata_profile	Himayani Puri	Wikidata	active	https://www.wikidata.org/wiki/Q139270218	Backfilled from investors.source_urls.
+r_p_kenton_gray_source_2	p_kenton_gray	wikidata_profile	Kenton Gray	Wikidata	active	https://www.wikidata.org/wiki/Q137213331	Backfilled from investors.source_urls.
+r_p_nikola_bro_eta_source_2	p_nikola_bro_eta	wikidata_profile	Nikola Broćeta	Wikidata	active	https://www.wikidata.org/wiki/Q138796838	Backfilled from investors.source_urls.
+r_p_albert_wenger_source_2	p_albert_wenger	wikidata_profile	Albert Wenger	Wikidata	active	https://www.wikidata.org/wiki/Q51062695	Backfilled from investors.source_urls.
+r_p_alex_van_someren_source_2	p_alex_van_someren	wikidata_profile	Alex van Someren	Wikidata	active	https://www.wikidata.org/wiki/Q124519229	Backfilled from investors.source_urls.
+r_p_andrew_s_rappaport_source_2	p_andrew_s_rappaport	wikidata_profile	Andrew S. Rappaport	Wikidata	active	https://www.wikidata.org/wiki/Q4758482	Backfilled from investors.source_urls.
+r_p_brad_feld_source_2	p_brad_feld	wikidata_profile	Brad Feld	Wikidata	active	https://www.wikidata.org/wiki/Q16196004	Backfilled from investors.source_urls.
+r_p_brad_harrison_source_2	p_brad_harrison	wikidata_profile	Brad Harrison	Wikidata	active	https://www.wikidata.org/wiki/Q4953981	Backfilled from investors.source_urls.
+r_p_brianne_kimmel_source_2	p_brianne_kimmel	wikidata_profile	Brianne Kimmel	Wikidata	active	https://www.wikidata.org/wiki/Q116286225	Backfilled from investors.source_urls.
+r_p_chamath_palihapitiya_source_2	p_chamath_palihapitiya	wikidata_profile	Chamath Palihapitiya	Wikidata	active	https://www.wikidata.org/wiki/Q16734050	Backfilled from investors.source_urls.
+r_p_chase_koch_source_2	p_chase_koch	wikidata_profile	Chase Koch	Wikidata	active	https://www.wikidata.org/wiki/Q23771630	Backfilled from investors.source_urls.
+r_p_david_cowan_source_2	p_david_cowan	wikidata_profile	David Cowan	Wikidata	active	https://www.wikidata.org/wiki/Q55609090	Backfilled from investors.source_urls.
+r_p_david_hornik_source_2	p_david_hornik	wikidata_profile	David Hornik	Wikidata	active	https://www.wikidata.org/wiki/Q115297741	Backfilled from investors.source_urls.
+r_p_deena_shakir_source_2	p_deena_shakir	wikidata_profile	Deena Shakir	Wikidata	active	https://www.wikidata.org/wiki/Q104537090	Backfilled from investors.source_urls.
+r_p_douglas_leone_source_2	p_douglas_leone	wikidata_profile	Douglas Leone	Wikidata	active	https://www.wikidata.org/wiki/Q5301728	Backfilled from investors.source_urls.
+r_p_evelyn_berezin_source_2	p_evelyn_berezin	wikidata_profile	Evelyn Berezin	Wikidata	active	https://www.wikidata.org/wiki/Q11431	Backfilled from investors.source_urls.
+r_p_florian_heinemann_source_2	p_florian_heinemann	wikidata_profile	Florian Heinemann	Wikidata	active	https://www.wikidata.org/wiki/Q88982327	Backfilled from investors.source_urls.
+r_p_forest_baskett_source_2	p_forest_baskett	wikidata_profile	Forest Baskett	Wikidata	active	https://www.wikidata.org/wiki/Q60678151	Backfilled from investors.source_urls.
+r_p_franklin_pitcher_johnson_jr_source_2	p_franklin_pitcher_johnson_jr	wikidata_profile	Franklin Pitcher Johnson Jr.	Wikidata	active	https://www.wikidata.org/wiki/Q5491758	Backfilled from investors.source_urls.
+r_p_freada_kapor_klein_source_2	p_freada_kapor_klein	wikidata_profile	Freada Kapor Klein	Wikidata	active	https://www.wikidata.org/wiki/Q5494136	Backfilled from investors.source_urls.
+r_p_george_kurtz_source_2	p_george_kurtz	wikidata_profile	George Kurtz	Wikidata	active	https://www.wikidata.org/wiki/Q50082669	Backfilled from investors.source_urls.
+r_p_howard_ellis_cox_jr_source_2	p_howard_ellis_cox_jr	wikidata_profile	Howard Ellis Cox Jr.	Wikidata	active	https://www.wikidata.org/wiki/Q136601430	Backfilled from investors.source_urls.
+r_p_ivor_royston_source_2	p_ivor_royston	wikidata_profile	Ivor Royston	Wikidata	active	https://www.wikidata.org/wiki/Q16662494	Backfilled from investors.source_urls.
+r_p_jack_altman_source_2	p_jack_altman	wikidata_profile	Jack Altman	Wikidata	active	https://www.wikidata.org/wiki/Q136430975	Backfilled from investors.source_urls.
+r_p_jack_wyant_source_2	p_jack_wyant	wikidata_profile	Jack Wyant	Wikidata	active	https://www.wikidata.org/wiki/Q23023288	Backfilled from investors.source_urls.
+r_p_jennifer_fonstad_source_2	p_jennifer_fonstad	wikidata_profile	Jennifer Fonstad	Wikidata	active	https://www.wikidata.org/wiki/Q47087153	Backfilled from investors.source_urls.
+r_p_jessica_o_matthews_source_2	p_jessica_o_matthews	wikidata_profile	Jessica O. Matthews	Wikidata	active	https://www.wikidata.org/wiki/Q29160452	Backfilled from investors.source_urls.
+r_p_jessica_verrilli_source_2	p_jessica_verrilli	wikidata_profile	Jessica Verrilli	Wikidata	active	https://www.wikidata.org/wiki/Q61283849	Backfilled from investors.source_urls.
+r_p_joanna_rees_source_2	p_joanna_rees	wikidata_profile	Joanna Rees	Wikidata	active	https://www.wikidata.org/wiki/Q6205946	Backfilled from investors.source_urls.
+r_p_john_kluge_jr_source_2	p_john_kluge_jr	wikidata_profile	John Kluge Jr.	Wikidata	active	https://www.wikidata.org/wiki/Q108485084	Backfilled from investors.source_urls.
+r_p_john_o_farrell_source_2	p_john_o_farrell	wikidata_profile	John O'Farrell	Wikidata	active	https://www.wikidata.org/wiki/Q6250876	Backfilled from investors.source_urls.
+r_p_jordan_fudge_source_2	p_jordan_fudge	wikidata_profile	Jordan Fudge	Wikidata	active	https://www.wikidata.org/wiki/Q117251369	Backfilled from investors.source_urls.
+r_p_khaled_bin_alwaleed_bin_talal_al_saud_source_2	p_khaled_bin_alwaleed_bin_talal_al_saud	wikidata_profile	Khaled bin Alwaleed bin Talal Al Saud	Wikidata	active	https://www.wikidata.org/wiki/Q61679974	Backfilled from investors.source_urls.
+r_p_larsen_jensen_source_2	p_larsen_jensen	wikidata_profile	Larsen Jensen	Wikidata	active	https://www.wikidata.org/wiki/Q602679	Backfilled from investors.source_urls.
+r_p_leslie_feinzaig_source_2	p_leslie_feinzaig	wikidata_profile	Leslie Feinzaig	Wikidata	active	https://www.wikidata.org/wiki/Q128214388	Backfilled from investors.source_urls.
+r_p_lydia_jett_source_2	p_lydia_jett	wikidata_profile	Lydia Jett	Wikidata	active	https://www.wikidata.org/wiki/Q124804899	Backfilled from investors.source_urls.
+r_p_marie_ekeland_source_2	p_marie_ekeland	wikidata_profile	Marie Ekeland	Wikidata	active	https://www.wikidata.org/wiki/Q29968264	Backfilled from investors.source_urls.
+r_p_mark_suster_source_2	p_mark_suster	wikidata_profile	Mark Suster	Wikidata	active	https://www.wikidata.org/wiki/Q6769911	Backfilled from investors.source_urls.
+r_p_mike_solana_source_2	p_mike_solana	wikidata_profile	Mike Solana	Wikidata	active	https://www.wikidata.org/wiki/Q130647222	Backfilled from investors.source_urls.
+r_p_nicholas_brathwaite_source_2	p_nicholas_brathwaite	wikidata_profile	Nicholas Brathwaite	Wikidata	active	https://www.wikidata.org/wiki/Q114944481	Backfilled from investors.source_urls.
+r_p_peter_levine_source_2	p_peter_levine	wikidata_profile	Peter Levine	Wikidata	active	https://www.wikidata.org/wiki/Q7175439	Backfilled from investors.source_urls.
+r_p_risto_siilasmaa_source_2	p_risto_siilasmaa	wikidata_profile	Risto Siilasmaa	Wikidata	active	https://www.wikidata.org/wiki/Q5492733	Backfilled from investors.source_urls.
+r_p_s_somasegar_source_2	p_s_somasegar	wikidata_profile	S. Somasegar	Wikidata	active	https://www.wikidata.org/wiki/Q7387902	Backfilled from investors.source_urls.
+r_p_scott_hassan_source_2	p_scott_hassan	wikidata_profile	Scott Hassan	Wikidata	active	https://www.wikidata.org/wiki/Q108170512	Backfilled from investors.source_urls.
+r_p_shaun_maguire_source_2	p_shaun_maguire	wikidata_profile	Shaun Maguire	Wikidata	active	https://www.wikidata.org/wiki/Q59667927	Backfilled from investors.source_urls.
+r_p_shelly_bell_source_2	p_shelly_bell	wikidata_profile	Shelly Bell	Wikidata	active	https://www.wikidata.org/wiki/Q97245570	Backfilled from investors.source_urls.
+r_p_shervin_pishevar_source_2	p_shervin_pishevar	wikidata_profile	Shervin Pishevar	Wikidata	active	https://www.wikidata.org/wiki/Q20987648	Backfilled from investors.source_urls.
+r_p_shivon_zilis_source_2	p_shivon_zilis	wikidata_profile	Shivon Zilis	Wikidata	active	https://www.wikidata.org/wiki/Q112957545	Backfilled from investors.source_urls.
+r_p_sir_thomas_skinner_1st_bt_source_2	p_sir_thomas_skinner_1st_bt	wikidata_profile	Sir Thomas Skinner, 1st Bt.	Wikidata	active	https://www.wikidata.org/wiki/Q76142106	Backfilled from investors.source_urls.
+r_p_solina_chau_source_2	p_solina_chau	wikidata_profile	Solina Chau	Wikidata	active	https://www.wikidata.org/wiki/Q7558138	Backfilled from investors.source_urls.
+r_p_sonja_hoel_perkins_source_2	p_sonja_hoel_perkins	wikidata_profile	Sonja Hoel Perkins	Wikidata	active	https://www.wikidata.org/wiki/Q64010150	Backfilled from investors.source_urls.
+r_p_sriram_krishnan_source_2	p_sriram_krishnan	wikidata_profile	Sriram Krishnan	Wikidata	active	https://www.wikidata.org/wiki/Q110065107	Backfilled from investors.source_urls.
+r_p_stephen_e_coit_source_2	p_stephen_e_coit	wikidata_profile	Stephen E. Coit	Wikidata	active	https://www.wikidata.org/wiki/Q16124002	Backfilled from investors.source_urls.
+r_p_tahira_rehmatullah_source_2	p_tahira_rehmatullah	wikidata_profile	Tahira Rehmatullah	Wikidata	active	https://www.wikidata.org/wiki/Q113945837	Backfilled from investors.source_urls.
+r_p_walter_channing_source_2	p_walter_channing	wikidata_profile	Walter Channing	Wikidata	active	https://www.wikidata.org/wiki/Q7964534	Backfilled from investors.source_urls.
+r_p_adam_frej_source_1	p_adam_frej	wikidata_profile	Adam Frej	Wikidata	active	https://www.wikidata.org/wiki/Q136705455	Backfilled from investors.source_urls.
+r_p_anne_carolyn_dinning_source_1	p_anne_carolyn_dinning	wikidata_profile	Anne Carolyn Dinning	Wikidata	active	https://www.wikidata.org/wiki/Q102263076	Backfilled from investors.source_urls.
+r_p_eddie_c_brown_source_2	p_eddie_c_brown	wikidata_profile	Eddie C. Brown	Wikidata	active	https://www.wikidata.org/wiki/Q5335904	Backfilled from investors.source_urls.
+r_p_eden_webley_source_1	p_eden_webley	wikidata_profile	Eden Webley	Wikidata	active	https://www.wikidata.org/wiki/Q76509693	Backfilled from investors.source_urls.
+r_p_eileen_rominger_source_2	p_eileen_rominger	wikidata_profile	Eileen Rominger	Wikidata	active	https://www.wikidata.org/wiki/Q5349442	Backfilled from investors.source_urls.
+r_p_fahmi_quadir_source_1	p_fahmi_quadir	wikidata_profile	Fahmi Quadir	Wikidata	active	https://www.wikidata.org/wiki/Q106636273	Backfilled from investors.source_urls.
+r_p_frank_brosens_source_1	p_frank_brosens	wikidata_profile	Frank Brosens	Wikidata	active	https://www.wikidata.org/wiki/Q111723667	Backfilled from investors.source_urls.
+r_p_galen_hall_source_1	p_galen_hall	wikidata_profile	Galen Hall	Wikidata	active	https://www.wikidata.org/wiki/Q55404670	Backfilled from investors.source_urls.
+r_p_gina_miller_source_2	p_gina_miller	wikidata_profile	Gina Miller	Wikidata	active	https://www.wikidata.org/wiki/Q27685562	Backfilled from investors.source_urls.
+r_p_helen_young_hayes_source_2	p_helen_young_hayes	wikidata_profile	Helen Young Hayes	Wikidata	active	https://www.wikidata.org/wiki/Q43901172	Backfilled from investors.source_urls.
+r_p_jan_petter_sissener_source_2	p_jan_petter_sissener	wikidata_profile	Jan Petter Sissener	Wikidata	active	https://www.wikidata.org/wiki/Q6149706	Backfilled from investors.source_urls.
+r_p_keith_meister_source_1	p_keith_meister	wikidata_profile	Keith Meister	Wikidata	active	https://www.wikidata.org/wiki/Q95372319	Backfilled from investors.source_urls.
+r_p_manu_daftary_source_2	p_manu_daftary	wikidata_profile	Manu Daftary	Wikidata	active	https://www.wikidata.org/wiki/Q6752269	Backfilled from investors.source_urls.
+r_p_matt_halbower_source_1	p_matt_halbower	wikidata_profile	Matt Halbower	Wikidata	active	https://www.wikidata.org/wiki/Q122808542	Backfilled from investors.source_urls.
+r_p_mick_mcguire_source_1	p_mick_mcguire	wikidata_profile	Mick McGuire	Wikidata	active	https://www.wikidata.org/wiki/Q95409773	Backfilled from investors.source_urls.
+r_p_pankaj_tibrewal_source_2	p_pankaj_tibrewal	wikidata_profile	Pankaj Tibrewal	Wikidata	active	https://www.wikidata.org/wiki/Q125919012	Backfilled from investors.source_urls.
+r_p_patrick_o_shaughnessy_source_1	p_patrick_o_shaughnessy	wikidata_profile	Patrick O'Shaughnessy	Wikidata	active	https://www.wikidata.org/wiki/Q112080448	Backfilled from investors.source_urls.
+r_p_paul_glazer_source_1	p_paul_glazer	wikidata_profile	Paul Glazer	Wikidata	active	https://www.wikidata.org/wiki/Q128632255	Backfilled from investors.source_urls.
+r_p_philip_may_source_2	p_philip_may	wikidata_profile	Philip May	Wikidata	active	https://www.wikidata.org/wiki/Q25194731	Backfilled from investors.source_urls.
+r_p_richard_driehaus_source_2	p_richard_driehaus	wikidata_profile	Richard Driehaus	Wikidata	active	https://www.wikidata.org/wiki/Q7325280	Backfilled from investors.source_urls.
+r_p_robert_gibbins_source_1	p_robert_gibbins	wikidata_profile	Robert Gibbins	Wikidata	active	https://www.wikidata.org/wiki/Q60476656	Backfilled from investors.source_urls.
+r_p_roderick_hugo_campbell_source_1	p_roderick_hugo_campbell	wikidata_profile	Roderick Hugo Campbell	Wikidata	active	https://www.wikidata.org/wiki/Q75432466	Backfilled from investors.source_urls.
+r_p_takumi_shibata_source_2	p_takumi_shibata	wikidata_profile	Takumi Shibata	Wikidata	active	https://www.wikidata.org/wiki/Q11534829	Backfilled from investors.source_urls.
+r_p_william_danoff_source_2	p_william_danoff	wikidata_profile	William Danoff	Wikidata	active	https://www.wikidata.org/wiki/Q8007579	Backfilled from investors.source_urls.
+r_p_yizhong_chan_source_1	p_yizhong_chan	wikidata_profile	Yizhong Chan	Wikidata	active	https://www.wikidata.org/wiki/Q41223765	Backfilled from investors.source_urls.
+r_p_abdullah_al_salloum_source_3	p_abdullah_al_salloum	wikidata_profile	Abdullah Al-Salloum	Wikidata	active	https://www.wikidata.org/wiki/Q36324956	Backfilled from investors.source_urls.
+r_p_anri_sugihara_source_3	p_anri_sugihara	wikidata_profile	Anri Sugihara	Wikidata	active	https://www.wikidata.org/wiki/Q9039389	Backfilled from investors.source_urls.
+r_p_bijan_sabet_source_3	p_bijan_sabet	wikidata_profile	Bijan Sabet	Wikidata	active	https://www.wikidata.org/wiki/Q113464184	Backfilled from investors.source_urls.
+r_p_bill_gates_source_3	p_bill_gates	wikidata_profile	Bill Gates	Wikidata	active	https://www.wikidata.org/wiki/Q5284	Backfilled from investors.source_urls.
+r_p_bj_rg_lfur_thor_bj_rg_lfsson_source_3	p_bj_rg_lfur_thor_bj_rg_lfsson	wikidata_profile	Björgólfur Thor Björgólfsson	Wikidata	active	https://www.wikidata.org/wiki/Q725193	Backfilled from investors.source_urls.
+r_p_carina_tyrrell_source_3	p_carina_tyrrell	wikidata_profile	Carina Tyrrell	Wikidata	active	https://www.wikidata.org/wiki/Q17580379	Backfilled from investors.source_urls.
+r_p_carlos_cardoen_source_3	p_carlos_cardoen	wikidata_profile	Carlos Cardoen	Wikidata	active	https://www.wikidata.org/wiki/Q3822237	Backfilled from investors.source_urls.
+r_p_carlos_slim_source_3	p_carlos_slim	wikidata_profile	Carlos Slim	Wikidata	active	https://www.wikidata.org/wiki/Q170419	Backfilled from investors.source_urls.
+r_p_clifton_robbins_source_2	p_clifton_robbins	wikidata_profile	Clifton Robbins	Wikidata	active	https://www.wikidata.org/wiki/Q98163017	Backfilled from investors.source_urls.
+r_p_deborah_meaden_source_3	p_deborah_meaden	wikidata_profile	Deborah Meaden	Wikidata	active	https://www.wikidata.org/wiki/Q5248330	Backfilled from investors.source_urls.
+r_p_diogo_m_nica_source_3	p_diogo_m_nica	wikidata_profile	Diogo Mónica	Wikidata	active	https://www.wikidata.org/wiki/Q111948997	Backfilled from investors.source_urls.
+r_p_dmitry_balyasny_source_2	p_dmitry_balyasny	wikidata_profile	Dmitry Balyasny	Wikidata	active	https://www.wikidata.org/wiki/Q120720268	Backfilled from investors.source_urls.
+r_p_duncan_bannatyne_source_3	p_duncan_bannatyne	wikidata_profile	Duncan Bannatyne	Wikidata	active	https://www.wikidata.org/wiki/Q5314265	Backfilled from investors.source_urls.
+r_p_fernando_de_leon_source_3	p_fernando_de_leon	wikidata_profile	Fernando De Leon	Wikidata	active	https://www.wikidata.org/wiki/Q133821108	Backfilled from investors.source_urls.
+r_p_foster_friess_source_3	p_foster_friess	wikidata_profile	Foster Friess	Wikidata	active	https://www.wikidata.org/wiki/Q16105332	Backfilled from investors.source_urls.
+r_p_frank_thelen_source_3	p_frank_thelen	wikidata_profile	Frank Thelen	Wikidata	active	https://www.wikidata.org/wiki/Q15465039	Backfilled from investors.source_urls.
+r_p_glenn_dubin_source_3	p_glenn_dubin	wikidata_profile	Glenn Dubin	Wikidata	active	https://www.wikidata.org/wiki/Q16189009	Backfilled from investors.source_urls.
+r_p_graham_stephan_source_3	p_graham_stephan	wikidata_profile	Graham Stephan	Wikidata	active	https://www.wikidata.org/wiki/Q137690773	Backfilled from investors.source_urls.
+r_p_greg_brockman_source_3	p_greg_brockman	wikidata_profile	Greg Brockman	Wikidata	active	https://www.wikidata.org/wiki/Q100604534	Backfilled from investors.source_urls.
+r_p_greg_jensen_source_2	p_greg_jensen	wikidata_profile	Greg Jensen	Wikidata	active	https://www.wikidata.org/wiki/Q73888529	Backfilled from investors.source_urls.
+r_p_izak_parviz_nazarian_source_3	p_izak_parviz_nazarian	wikidata_profile	Izak Parviz Nazarian	Wikidata	active	https://www.wikidata.org/wiki/Q19865711	Backfilled from investors.source_urls.
+r_p_jacob_wohl_source_3	p_jacob_wohl	wikidata_profile	Jacob Wohl	Wikidata	active	https://www.wikidata.org/wiki/Q58100203	Backfilled from investors.source_urls.
+r_p_jesse_lumsden_source_3	p_jesse_lumsden	wikidata_profile	Jesse Lumsden	Wikidata	active	https://www.wikidata.org/wiki/Q648496	Backfilled from investors.source_urls.
+r_p_johan_h_andresen_jr_source_3	p_johan_h_andresen_jr	wikidata_profile	Johan H. Andresen Jr.	Wikidata	active	https://www.wikidata.org/wiki/Q3437771	Backfilled from investors.source_urls.
+r_p_kenneth_dart_source_3	p_kenneth_dart	wikidata_profile	Kenneth Dart	Wikidata	active	https://www.wikidata.org/wiki/Q16186632	Backfilled from investors.source_urls.
+r_p_khalid_bin_mahfouz_source_3	p_khalid_bin_mahfouz	wikidata_profile	Khalid bin Mahfouz	Wikidata	active	https://www.wikidata.org/wiki/Q325458	Backfilled from investors.source_urls.
+r_p_konstantin_malofeyev_source_3	p_konstantin_malofeyev	wikidata_profile	Konstantin Malofeyev	Wikidata	active	https://www.wikidata.org/wiki/Q4278463	Backfilled from investors.source_urls.
+r_p_kristofer_madu_source_3	p_kristofer_madu	wikidata_profile	Kristofer Madu	Wikidata	active	https://www.wikidata.org/wiki/Q138610890	Backfilled from investors.source_urls.
+r_p_alejandro_santo_domingo_source_3	p_alejandro_santo_domingo	wikidata_profile	Alejandro Santo Domingo	Wikidata	active	https://www.wikidata.org/wiki/Q3944751	Backfilled from investors.source_urls.
+r_p_bruce_flatt_source_3	p_bruce_flatt	wikidata_profile	Bruce Flatt	Wikidata	active	https://www.wikidata.org/wiki/Q20962718	Backfilled from investors.source_urls.
+r_p_bruce_lisman_source_3	p_bruce_lisman	wikidata_profile	Bruce Lisman	Wikidata	active	https://www.wikidata.org/wiki/Q24206163	Backfilled from investors.source_urls.
+r_p_chris_hohn_source_2	p_chris_hohn	wikidata_profile	Chris Hohn	Wikidata	active	https://www.wikidata.org/wiki/Q1086748	Backfilled from investors.source_urls.
+r_p_clayton_bennett_source_3	p_clayton_bennett	wikidata_profile	Clayton Bennett	Wikidata	active	https://www.wikidata.org/wiki/Q5130186	Backfilled from investors.source_urls.
+r_p_dan_pe_a_source_3	p_dan_pe_a	wikidata_profile	Dan Peña	Wikidata	active	https://www.wikidata.org/wiki/Q5218666	Backfilled from investors.source_urls.
+r_p_ed_sim_source_2	p_ed_sim	wikidata_profile	Ed Sim	Wikidata	active	https://www.wikidata.org/wiki/Q139564726	Backfilled from investors.source_urls.
+r_p_joshua_oduyemi_source_2	p_joshua_oduyemi	wikidata_profile	Joshua Oduyemi	Wikidata	active	https://www.wikidata.org/wiki/Q116213603	Backfilled from investors.source_urls.
+r_p_george_noble_source_1	p_george_noble	profile_source	George Noble	Source URL	active	https://www.upi.com/Archives/1991/01/18/Fidelity-fund-manager-quits-BARRY-FLYNN-UPI-Business-Writer/3914664174800/	Backfilled from investors.source_urls.
+r_p_george_noble_source_2	p_george_noble	ranking	George Noble	Forbes	active	https://www.forbes.com/sites/christopherhelman/2022/06/14/star-stockpicker-finds-new-crusade-raging-against-the-everything-bubble/	Backfilled from investors.source_urls.
+r_p_jeffrey_gundlach_source_2	p_jeffrey_gundlach	official_profile	Jeffrey Gundlach	DoubleLine	active	https://doubleline.com/markets-insights/doubleline-corporate-overview/	Backfilled from investors.source_urls.
+r_p_daniel_iversen_source_2	p_daniel_iversen	ranking	Daniel Ivascyn	Morningstar	active	https://www.morningstar.com/funds/how-pimcos-dan-ivascyn-is-navigating-private-debt-market	Backfilled from investors.source_urls.
+r_p_james_anderson_source_2	p_james_anderson	official_profile	James Anderson	Baillie Gifford	active	https://media.bailliegifford.com/mws/342288/20210318150233_baillie_gifford_announces_james_andersons_retirement_from_the_partnership_next_year_0321.pdf	Backfilled from investors.source_urls.
+r_p_tom_slater_source_2	p_tom_slater	official_profile	Tom Slater	Scottish Mortgage	active	https://www.scottishmortgage.com/en/uk/individual-investors/about-us/scottish-mortgage-team	Backfilled from investors.source_urls.
+r_p_global_macro_jim_rogers_source_2	p_global_macro_jim_rogers	official_profile	Jim Rogers	Jim Rogers	active	https://www.jimrogers.com/	Backfilled from investors.source_urls.
+r_p_global_macro_jim_rogers_source_3	p_global_macro_jim_rogers	official_profile	Jim Rogers	Beeland Interests	active	https://www.beelandinterests.com/	Backfilled from investors.source_urls.
+r_p_fund_thomas_rowe_price_source_2	p_fund_thomas_rowe_price	official_profile	Thomas Rowe Price Jr.	T. Rowe Price	active	https://www.troweprice.com/content/dam/ide/articles/pdfs/2020/q1/our-founders-words-still-ring-true-today-na.pdf	Backfilled from investors.source_urls.
+r_p_pe_joseph_bae_candidate_supplement_1	p_pe_joseph_bae	official_profile	Joseph Bae	KKR	active	https://www.kkr.com/about/our-people/joseph-bae	Backfilled from candidate_source_supplements.tsv.
+r_p_pe_scott_nuttall_candidate_supplement_1	p_pe_scott_nuttall	official_profile	Scott Nuttall	KKR	active	https://www.kkr.com/about/our-people/scott-nuttall	Backfilled from candidate_source_supplements.tsv.
+r_p_pe_jim_coulter_candidate_supplement_1	p_pe_jim_coulter	official_profile	Jim Coulter	TPG Investor Relations	active	https://shareholders.tpg.com/board-member-management/jim-coulter/	Backfilled from candidate_source_supplements.tsv.
+r_p_pe_david_bonderman_candidate_supplement_1	p_pe_david_bonderman	official_memorial	David Bonderman	TPG	active	https://www.tpg.com/remembering-david-bonderman	Backfilled from candidate_source_supplements.tsv.
+r_p_pe_egon_durban_candidate_supplement_1	p_pe_egon_durban	official_profile	Egon Durban	Silver Lake	active	https://www.silverlake.com/people/egon-durban/	Backfilled from candidate_source_supplements.tsv.
+r_p_hf_boaz_weinstein_candidate_supplement_1	p_hf_boaz_weinstein	official_profile	Boaz Weinstein	Saba Capital	active	https://www.sabacapital.com/team-members/boaz-weinstein	Backfilled from candidate_source_supplements.tsv.
+r_p_hf_kyle_bass_candidate_supplement_1	p_hf_kyle_bass	official_profile	Kyle Bass	Hayman Capital	active	https://www.haymancapital.com/leadership/	Backfilled from candidate_source_supplements.tsv.
+r_p_hf_mark_spitznagel_candidate_supplement_1	p_hf_mark_spitznagel	research_pdf	Mark Spitznagel	Universa Investments	active	https://universa.net/UniversaResearch_SafeHaven_AmorFati.pdf	Backfilled from candidate_source_supplements.tsv.
+r_p_hf_alan_howard_candidate_supplement_1	p_hf_alan_howard	official_profile	Brevan Howard	Brevan Howard	active	https://brevanhoward.com/about-us/	Backfilled from candidate_source_supplements.tsv.
+r_p_hf_leda_braga_candidate_supplement_1	p_hf_leda_braga	profile_source	Leda Braga	AMG Investor Relations	active	https://ir.amg.com/static-files/a3588468-c8e1-4870-b8a2-bbe45c1e0f0c	Backfilled from candidate_source_supplements.tsv.
+r_p_hf_david_harding_candidate_supplement_1	p_hf_david_harding	profile_source	David Harding	Harding Center	active	https://www.hardingcenter.de/en/the-harding-center/founder-david-harding	Backfilled from candidate_source_supplements.tsv.
+r_p_scott_minerd_candidate_supplement_1	p_scott_minerd	news_profile	Scott Minerd	Axios	active	https://www.axios.com/2022/12/22/scott-minerd-guggenheim-partners-dead	Backfilled from candidate_source_supplements.tsv.
+r_p_dan_fuss_candidate_supplement_1	p_dan_fuss	official_profile	Dan Fuss	Loomis Sayles	active	https://www.loomissayles.com/biographies/dan-fuss-cfa-cic/	Backfilled from candidate_source_supplements.tsv.
+r_p_michael_hasenstab_candidate_supplement_1	p_michael_hasenstab	official_profile	Michael Hasenstab	Franklin Templeton	active	https://www.franklintempleton.com/profiles/michael-hasenstab	Backfilled from candidate_source_supplements.tsv.
+r_p_richard_woolnough_candidate_supplement_1	p_richard_woolnough	profile_source	Richard Woolnough	Bond Vigilantes / M&G	active	https://www.bondvigilantes.com/profile/richardwoolnough/	Backfilled from candidate_source_supplements.tsv.
+r_p_pe_orlando_bravo_candidate_supplement_1	p_pe_orlando_bravo	official_profile	Orlando Bravo	Thoma Bravo	active	https://www.thomabravo.com/team/orlando-bravo	Backfilled from candidate_source_supplements.tsv.
+r_p_pe_robert_smith_candidate_supplement_1	p_pe_robert_smith	official_profile	Robert F. Smith	Vista Equity Partners	active	https://www.vistaequitypartners.com/about/team/robert-f-smith/	Backfilled from candidate_source_supplements.tsv.
+r_p_pe_marc_rowan_candidate_supplement_1	p_pe_marc_rowan	official_profile	Marc Rowan	Apollo	active	https://www.apollo.com/about-apollo/our-people/marc-rowan	Backfilled from candidate_source_supplements.tsv.
+r_p_pe_josh_harris_candidate_supplement_1	p_pe_josh_harris	official_profile	Josh Harris	Harris Blitzer Sports & Entertainment	active	https://hbse.com/leadership/josh-harris/	Backfilled from candidate_source_supplements.tsv.
+r_p_pe_jon_gray_candidate_supplement_1	p_pe_jon_gray	official_profile	Jon Gray	Blackstone	active	https://www.blackstone.com/people/jonathan-gray/	Backfilled from candidate_source_supplements.tsv.
+r_p_hf_michael_platt_candidate_supplement_1	p_hf_michael_platt	encyclopedia_profile	BlueCrest Capital Management	Wikipedia	active	https://en.wikipedia.org/wiki/BlueCrest_Capital_Management	Backfilled from candidate_source_supplements.tsv.
+r_p_hf_arminio_fraga_candidate_supplement_1	p_hf_arminio_fraga	profile_source	Arminio Fraga	Bretton Woods Committee	active	https://brettonwoods.org/arminio-fraga/	Backfilled from candidate_source_supplements.tsv.
+r_p_venture_vinod_khosla_candidate_supplement_1	p_venture_vinod_khosla	official_profile	Vinod Khosla	Khosla Ventures	active	https://www.khoslaventures.com/team/vinod-khosla/	Backfilled from candidate_source_supplements.tsv.
+r_p_venture_reid_hoffman_candidate_supplement_1	p_venture_reid_hoffman	official_website	Reid Hoffman	Reid Hoffman	active	https://www.reidhoffman.org/	Backfilled from candidate_source_supplements.tsv.
+r_p_fund_brian_rogers_candidate_supplement_1	p_fund_brian_rogers	official_filing	Brian Rogers	T. Rowe Price / SEC	active	https://www.sec.gov/Archives/edgar/data/1113169/000111316916000061/brianrogersretirementpre.htm	Backfilled from candidate_source_supplements.tsv.
+r_p_fund_henry_singleton_candidate_supplement_1	p_fund_henry_singleton	official_heritage	Henry Singleton	Teledyne	active	https://www.teledyne.com/who-we-are/heritage	Backfilled from candidate_source_supplements.tsv.
+r_p_fund_leon_cooperman_candidate_supplement_1	p_fund_leon_cooperman	interview_transcript	Leon Cooperman	CNBC	active	https://www.cnbc.com/2023/10/12/cnbc-transcript-omega-advisors-ceo-chairman-leon-cooperman-speaks-with-cnbcs-becky-quick-during-cnbcs-financial-advisor-summit-today-.html	Backfilled from candidate_source_supplements.tsv.
+r_p_hugh_young_candidate_supplement_1	p_hugh_young	profile_source	Hugh Young	Aberdeen Investments	active	https://www.aberdeeninvestments.com/en-gb/trusts/insights/aas-team-ethos-key-as-hugh-young-retires-december-2023	Backfilled from candidate_source_supplements.tsv.
+r_p_angus_tulloch_candidate_supplement_1	p_angus_tulloch	official_pdf	Angus Tulloch	Scottish Oriental / Stewart Investors	active	https://www.scottishoriental.com/content/dam/scottish-oriental/pdf/scottish-oriental-smaller-companies-trust-annual-report-2013.pdf	Backfilled from candidate_source_supplements.tsv.
+r_p_david_gait_candidate_supplement_1	p_david_gait	official_commentary	David Gait	Stewart Investors	active	https://www.stewartinvestors.com/sg/en/retail/insights/asia-pacific-leaders-thoughts.html	Backfilled from candidate_source_supplements.tsv.
+r_p_john_hempton_candidate_supplement_1	p_john_hempton	official_profile	John Hempton	Bronte Capital	active	https://www.brontecapital.com/team	Backfilled from candidate_source_supplements.tsv.
+r_p_chris_mackay_candidate_supplement_1	p_chris_mackay	official_report	Chris Mackay	MFF Capital	active	https://www.mffcapital.com.au/results-reports/annual-reports/mff-2024-annual-report/	Backfilled from candidate_source_supplements.tsv.
+r_p_sanjay_bakshi_candidate_supplement_1	p_sanjay_bakshi	resource_hub	Sanjay Bakshi	Safal Niveshak	active	https://www.safalniveshak.com/fundoo-professor-sanjay-bakshi/	Backfilled from candidate_source_supplements.tsv.
+r_p_ashish_dhawan_candidate_supplement_1	p_ashish_dhawan	official_history	Ashish Dhawan	ChrysCapital	active	https://chryscapital.com/about-us/	Backfilled from candidate_source_supplements.tsv.
+r_p_trader_krieger_candidate_supplement_1	p_trader_krieger	official_profile	Andy Krieger	Andy Krieger Newsletter	active	https://newsletter.andy-krieger.com/about-andy-krieger/	Backfilled from candidate_source_supplements.tsv.
+r_p_trader_marcus_candidate_supplement_1	p_trader_marcus	profile_source	Michael Marcus	TurtleTrader	active	https://www.turtletrader.com/trader-marcus/	Backfilled from candidate_source_supplements.tsv.
+r_p_trader_victor_sperandeo_candidate_supplement_1	p_trader_victor_sperandeo	official_website	Victor Sperandeo	Trader Vic	active	https://www.victorsperandeo.com/	Backfilled from candidate_source_supplements.tsv.
+r_p_trader_blair_hull_candidate_supplement_1	p_trader_blair_hull	official_profile	Blair Hull	Hull Tactical	active	https://www.hulltactical.com/our-team/	Backfilled from candidate_source_supplements.tsv.
+r_p_hf_nassim_taleb_candidate_supplement_1	p_hf_nassim_taleb	official_cv	Nassim Nicholas Taleb	Fooled by Randomness	active	https://www.fooledbyrandomness.com/CV.htm	Backfilled from candidate_source_supplements.tsv.
+r_p_venture_mike_volpi_candidate_supplement_1	p_venture_mike_volpi	official_profile	Mike Volpi	Index Ventures	active	https://www.indexventures.com/team/mike-volpi/	Backfilled from candidate_source_supplements.tsv.
+r_p_venture_sonali_de_rycker_candidate_supplement_1	p_venture_sonali_de_rycker	official_profile	Sonali De Rycker	Accel	active	https://www.accel.com/team/sonali-de-rycker	Backfilled from candidate_source_supplements.tsv.
+r_p_venture_mamoon_hamid_candidate_supplement_1	p_venture_mamoon_hamid	official_profile	Mamoon Hamid	Kleiner Perkins	active	https://www.kleinerperkins.com/people/mamoon-hamid/	Backfilled from candidate_source_supplements.tsv.
+r_p_venture_pat_grady_candidate_supplement_1	p_venture_pat_grady	news_profile	Pat Grady	Axios	active	https://www.axios.com/2025/11/04/sequoia-capital-roelof-botha-pat-grady-alfred-lin	Backfilled from candidate_source_supplements.tsv.
+r_p_venture_hemant_taneja_candidate_supplement_1	p_venture_hemant_taneja	official_profile	Hemant Taneja	General Catalyst	active	https://www.generalcatalyst.com/team/hemant-taneja	Backfilled from candidate_source_supplements.tsv.
+r_p_venture_duane_kuang_candidate_supplement_1	p_venture_duane_kuang	official_profile	Duane Kuang	Qiming Venture Partners	active	https://www.qimingvc.com/en/team/duane-kuang	Backfilled from candidate_source_supplements.tsv.
+r_p_venture_gary_rieschel_candidate_supplement_1	p_venture_gary_rieschel	official_profile	Gary Rieschel	Qiming Venture Partners	active	https://www.qimingvc.com/en/team/gary-rieschel	Backfilled from candidate_source_supplements.tsv.
+r_p_venture_nisa_leung_candidate_supplement_1	p_venture_nisa_leung	official_notice	Nisa Leung	Qiming Venture Partners	active	https://www.qimingvc.com/en/news/qiming-venture-partners-announces-departure-managing-partner-nisa-leung	Backfilled from candidate_source_supplements.tsv.
+r_p_venture_lei_jun_candidate_supplement_1	p_venture_lei_jun	official_profile	Lei Jun	Xiaomi	active	https://xiaomi.gcs-web.com/corporate-information/board-of-directors	Backfilled from candidate_source_supplements.tsv.
+r_p_personal_david_ryan_candidate_supplement_1	p_personal_david_ryan	profile_source	David Ryan	TurtleTrader	active	https://www.turtletrader.com/trader-ryan/	Backfilled from candidate_source_supplements.tsv.
+r_p_personal_larry_williams_candidate_supplement_1	p_personal_larry_williams	official_website	Larry Williams	I Really Trade	active	https://www.ireallytrade.com/	Backfilled from candidate_source_supplements.tsv.
+r_p_personal_monroe_trout_candidate_supplement_1	p_personal_monroe_trout	profile_source	Monroe Trout	TurtleTrader	active	https://www.turtletrader.com/trader-trout/	Backfilled from candidate_source_supplements.tsv.
+r_p_shailendra_singh_candidate_supplement_1	p_shailendra_singh	official_profile	Shailendra Singh	Peak XV	active	https://www.peakxv.com/people/shailendra-singh/	Backfilled from candidate_source_supplements.tsv.
+r_p_sanjeev_bikhchandani_candidate_supplement_1	p_sanjeev_bikhchandani	official_profile	Sanjeev Bikhchandani	Info Edge	active	https://www.infoedge.in/About/ManagementTeam	Backfilled from candidate_source_supplements.tsv.
+r_p_anne_carolyn_dinning_candidate_supplement_1	p_anne_carolyn_dinning	official_profile	Anne Carolyn Dinning	D. E. Shaw	active	https://www.deshaw.com/who-we-are?source=campus	Backfilled from candidate_source_supplements.tsv.
+r_p_fahmi_quadir_candidate_supplement_1	p_fahmi_quadir	interview_profile	Fahmi Quadir	Square Mile	active	https://squaremile.com/features/fahmi-quadir-dirty-money-interview/	Backfilled from candidate_source_supplements.tsv.
+r_p_frank_brosens_candidate_supplement_1	p_frank_brosens	official_profile	Frank Brosens	Taconic Capital	active	https://taconiccap.com/our-team/frank-brosens/	Backfilled from candidate_source_supplements.tsv.
+r_p_keith_meister_candidate_supplement_1	p_keith_meister	official_profile	Keith Meister	Corvex Management	active	https://corvexmanagementlp.com/keith-meister/	Backfilled from candidate_source_supplements.tsv.
+r_p_matt_halbower_candidate_supplement_1	p_matt_halbower	profile_source	Matt Halbower	FinNotes	active	https://www.finnotes.org/people/matt-halbower	Backfilled from candidate_source_supplements.tsv.
+r_p_patrick_o_shaughnessy_candidate_supplement_1	p_patrick_o_shaughnessy	official_profile	Patrick O'Shaughnessy	Franklin Templeton / OSAM	active	https://www.franklintempleton.com/about-us/osam	Backfilled from candidate_source_supplements.tsv.
+r_p_paul_glazer_candidate_supplement_1	p_paul_glazer	official_profile	Paul Glazer	Glazer Capital	active	https://www.glazercapital.com/people/	Backfilled from candidate_source_supplements.tsv.
+r_p_robert_gibbins_candidate_supplement_1	p_robert_gibbins	ranking	Robert Gibbins	Forbes	active	https://www.forbes.com/sites/nathanvardi/2019/05/29/robert-gibbins-autonomy-capital/	Backfilled from candidate_source_supplements.tsv.
+r_p_samire_arora_candidate_supplement_1	p_samire_arora	official_profile	Samir Arora	Helios Capital	active	https://helioscapital.in/team/	Backfilled from candidate_source_supplements.tsv.
+r_p_trader_toby_crabel_candidate_supplement_2	p_trader_toby_crabel	official_profile	Toby Crabel	Crabel Capital Management	active	https://crabel.com/who-we-are/	Backfilled from candidate_source_supplements.tsv.
+r_p_trader_jeff_yass_candidate_supplement_1	p_trader_jeff_yass	profile_source	Jeff Yass	Carnegie Council	active	https://carnegiecouncil.org/people/jeff-yass	Backfilled from candidate_source_supplements.tsv.
+r_p_hf_bill_dunn_candidate_supplement_2	p_hf_bill_dunn	profile_source	Bill Dunn	Dunn Foundation	active	https://www.dunnfoundation.org/about.htm	Backfilled from candidate_source_supplements.tsv.
+r_p_hf_jerry_parker_candidate_supplement_2	p_hf_jerry_parker	official_profile	Jerry Parker	Chesapeake Capital	active	https://chesapeakecapital.com/about/team/jerry-parker/	Backfilled from candidate_source_supplements.tsv.
+r_p_global_macro_felix_zulauf_candidate_supplement_1	p_global_macro_felix_zulauf	official_profile	Felix Zulauf	Zulauf Consulting	active	https://www.felixzulauf.com/about-us/	Backfilled from candidate_source_supplements.tsv.
+r_p_fund_christopher_davis_candidate_supplement_1	p_fund_christopher_davis	official_profile	Christopher Davis	Davis Funds	active	https://davisfunds.com/	Backfilled from candidate_source_supplements.tsv.
+r_p_david_webb_candidate_supplement_1	p_david_webb	encyclopedia_profile	David Webb	Wikipedia	active	https://en.wikipedia.org/wiki/David_Webb_(Hong_Kong_activist)	Backfilled from candidate_source_supplements.tsv.
+r_p_madhu_kela_candidate_supplement_1	p_madhu_kela	official_filing	Madhu Kela	MK Ventures / BSE	active	https://bsmedia.business-standard.com/_media/bs/data/announcements/bse/29082024/63e7ff3b-5912-4a43-876b-c53d50040ccc.pdf	Backfilled from candidate_source_supplements.tsv.
+r_p_sunil_singhania_candidate_supplement_1	p_sunil_singhania	official_profile	Sunil Singhania	Abakkus Asset Manager	active	https://abakkusinvest.com/en/about	Backfilled from candidate_source_supplements.tsv.
+r_p_mick_mcguire_candidate_supplement_1	p_mick_mcguire	news_profile	Mick McGuire	CNBC	active	https://www.cnbc.com/2019/12/23/activist-hedge-fund-marcato-capital-to-shut-down-after-drop-in-assets.html	Backfilled from candidate_source_supplements.tsv.
+r_p_zhao_jun_candidate_supplement_1	p_zhao_jun	profile_source	Zhao Jun	AMAC	active	https://www.amac.org.cn/hdjl/zgsmjjhyfhjbrlt/2018zgsmzqtzjjbrlt/hysc/202005/P020231126411650926954.pdf	Backfilled from candidate_source_supplements.tsv.
+r_p_cao_mingchang_candidate_supplement_1	p_cao_mingchang	news_profile	Cao Mingchang	China Securities Journal	active	https://www.cs.com.cn/tzjj/jjdt/202103/t20210329_6151289.html	Backfilled from candidate_source_supplements.tsv.
+r_p_zhou_yingbo_candidate_supplement_1	p_zhou_yingbo	news_profile	Zhou Yingbo	STCN	active	https://www.stcn.com/article/detail/959022.html	Backfilled from candidate_source_supplements.tsv.
+r_p_liu_yanchun_candidate_supplement_1	p_liu_yanchun	manager_profile	Liu Yanchun	Sina Finance	active	https://stock.finance.sina.com.cn/manager/view/mInfo.php?mid=30042957	Backfilled from candidate_source_supplements.tsv.
+r_p_ge_lan_candidate_supplement_1	p_ge_lan	news_profile	Ge Lan	STCN	active	https://www.stcn.com/article/detail/3869641.html	Backfilled from candidate_source_supplements.tsv.
+r_p_xiao_nan_candidate_supplement_1	p_xiao_nan	news_profile	Xiao Nan	Sina Finance	active	https://finance.sina.cn/fund/jjyj/2023-03-09/detail-imykfyyy9946006.d.html	Backfilled from candidate_source_supplements.tsv.
+r_p_kenneth_andrade_candidate_supplement_1	p_kenneth_andrade	interview_profile	Kenneth Andrade	Mint	active	https://www.livemint.com/money/india-has-robust-financials-is-on-every-investor-s-radar-kenneth-andrade-founder-old-bridge-capital-11705547852890.html	Backfilled from candidate_source_supplements.tsv.
+r_p_hf_mark_baum_candidate_supplement_1	p_hf_mark_baum	news_profile	Steve Eisman	CNBC	active	https://www.cnbc.com/2020/04/23/big-short-steve-eisman-likes-the-big-us-banks-after-coronavirus-sell-off.html	Backfilled from candidate_source_supplements.tsv.
+r_p_venture_fang_fenglei_candidate_supplement_1	p_venture_fang_fenglei	event_profile	Fang Fenglei	Milken Institute	active	https://milkeninstitute.org/events/asia-summit-2024/speakers/fenglei-fang	Backfilled from candidate_source_supplements.tsv.
+r_p_pe_john_zhao_candidate_supplement_1	p_pe_john_zhao	official_profile	John Zhao	Hony Capital	active	https://honycapital.com/team_en/index.aspx?nodeid=2019	Backfilled from candidate_source_supplements.tsv.
+r_p_adam_frej_candidate_supplement_1	p_adam_frej	profile_source	Adam Frej	SignalHire	active	https://www.signalhire.com/profiles/adam-frej%27s-email/205133512	Backfilled from candidate_source_supplements.tsv.
+r_p_yizhong_chan_candidate_supplement_1	p_yizhong_chan	official_profile	Yizhong Chan	Andaz Private Investments	active	https://www.andazprivate.com/about	Backfilled from candidate_source_supplements.tsv.
+r_p_venture_matt_cohler_candidate_supplement_2	p_venture_matt_cohler	news_profile	Matt Cohler	TechCrunch	active	https://techcrunch.com/2008/06/19/facebook-loses-another-exec-matt-cohler-joins-benchmark/	Backfilled from candidate_source_supplements.tsv.
+r_p_lin_lijun_candidate_supplement_1	p_lin_lijun	profile_source	Lin Lijun	CNVerify	active	https://www.cnverify.com/company/Shanghai-Shengge-Investment-Management-Co-Ltd	Backfilled from candidate_source_supplements.tsv.
+r_p_galen_hall_candidate_supplement_1	p_galen_hall	official_report	Galen Hall	WSOP	active	https://www.wsop.com/pdfs/reports/16462-final-report.pdf	Backfilled from candidate_source_supplements.tsv.
+r_p_roderick_hugo_campbell_candidate_supplement_1	p_roderick_hugo_campbell	official_filing	Roderick Hugo Campbell	Companies House	active	https://find-and-update.company-information.service.gov.uk/officers/kiUONZ43r5rLDjNHGCtGpkzmkUY/appointments	Backfilled from candidate_source_supplements.tsv.
+r_p_don_valentine_source_1	p_don_valentine	encyclopedia_profile	Don Valentine	Wikipedia	active	https://en.wikipedia.org/wiki/Don_Valentine	Backfilled from investors.source_urls.
+r_p_don_valentine_source_2	p_don_valentine	profile_source	Don Valentine	Source URL	active	https://www.sequoiacap.com/	Backfilled from investors.source_urls.
+r_p_georges_doriot_source_1	p_georges_doriot	encyclopedia_profile	Georges Doriot	Wikipedia	active	https://en.wikipedia.org/wiki/Georges_Doriot	Backfilled from investors.source_urls.
+r_p_arthur_rock_source_1	p_arthur_rock	encyclopedia_profile	Arthur Rock	Wikipedia	active	https://en.wikipedia.org/wiki/Arthur_Rock	Backfilled from investors.source_urls.
+r_p_andre_kostolany_source_1	p_andre_kostolany	encyclopedia_profile	André Kostolany	Wikipedia	active	https://en.wikipedia.org/wiki/Andr%C3%A9_Kostolany	Backfilled from investors.source_urls.
+r_p_li_ka_shing_source_1	p_li_ka_shing	encyclopedia_profile	Li Ka-shing	Wikipedia	active	https://en.wikipedia.org/wiki/Li_Ka-shing	Backfilled from investors.source_urls.
+r_p_nelson_peltz_source_1	p_nelson_peltz	encyclopedia_profile	Nelson Peltz	Wikipedia	active	https://en.wikipedia.org/wiki/Nelson_Peltz	Backfilled from investors.source_urls.
+r_p_bill_ruane_source_1	p_bill_ruane	encyclopedia_profile	Bill Ruane	Wikipedia	active	https://en.wikipedia.org/wiki/Bill_Ruane	Backfilled from investors.source_urls.
+r_p_bernard_baruch_source_1	p_bernard_baruch	encyclopedia_profile	Bernard Baruch	Wikipedia	active	https://en.wikipedia.org/wiki/Bernard_Baruch	Backfilled from investors.source_urls.
+r_p_michael_price_source_1	p_michael_price	encyclopedia_profile	Michael Price	Wikipedia	active	https://en.wikipedia.org/wiki/Michael_Price_(financier)	Backfilled from investors.source_urls.
+r_p_eddie_lampert_source_1	p_eddie_lampert	encyclopedia_profile	Eddie Lampert	Wikipedia	active	https://en.wikipedia.org/wiki/Eddie_Lampert	Backfilled from investors.source_urls.
+r_p_korekawa_ginzo_source_1	p_korekawa_ginzo	encyclopedia_profile	Ginzō Korekawa	Wikipedia	active	https://en.wikipedia.org/wiki/Ginz%C5%8D_Korekawa	Backfilled from investors.source_urls.
+r_p_yoshiaki_murakami_source_1	p_yoshiaki_murakami	encyclopedia_profile	Yoshiaki Murakami	Wikipedia	active	https://en.wikipedia.org/wiki/Yoshiaki_Murakami	Backfilled from investors.source_urls.
+r_p_cheah_cheng_hye_source_1	p_cheah_cheng_hye	encyclopedia_profile	Cheah Cheng Hye	Wikipedia	active	https://en.wikipedia.org/wiki/Cheah_Cheng_Hye	Backfilled from investors.source_urls.
+r_p_hetty_green_source_1	p_hetty_green	encyclopedia_profile	Hetty Green	Wikipedia	active	https://en.wikipedia.org/wiki/Hetty_Green	Backfilled from investors.source_urls.
+r_p_whitney_tilson_source_1	p_whitney_tilson	encyclopedia_profile	Whitney Tilson	Wikipedia	active	https://en.wikipedia.org/wiki/Whitney_Tilson	Backfilled from investors.source_urls.
+r_buffett_perf_13f	p_warren_buffett	filing	Berkshire Hathaway 13F-HR holdings filings	SEC EDGAR	active	https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001067983&type=13F&dateb=&owner=include&count=40	Primary quarterly equity-holdings record (CIK 0001067983).
+r_munger_perf_13f	p_charlie_munger	filing	Daily Journal Corp 13F-HR holdings filings	SEC EDGAR	active	https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000783412&type=13F&dateb=&owner=include&count=40	Munger-chaired Daily Journal equity portfolio (CIK 0000783412).
+r_soros_perf_13f	p_george_soros	filing	Soros Fund Management 13F-HR holdings filings	SEC EDGAR	active	https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001029160&type=13F&dateb=&owner=include&count=40	Soros Fund Management quarterly holdings (CIK 0001029160).
+r_druckenmiller_perf_13f	p_stanley_druckenmiller	filing	Duquesne Family Office 13F-HR holdings filings	SEC EDGAR	active	https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001536411&type=13F&dateb=&owner=include&count=40	Druckenmiller family office quarterly holdings (CIK 0001536411).
+r_simons_perf_13f	p_jim_simons	filing	Renaissance Technologies 13F-HR holdings filings	SEC EDGAR	active	https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001037389&type=13F&dateb=&owner=include&count=40	Renaissance Technologies quarterly holdings (CIK 0001037389).
+r_marks_perf_13f	p_howard_marks	filing	Oaktree Capital Management 13F-HR holdings filings	SEC EDGAR	active	https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000949509&type=13F&dateb=&owner=include&count=40	Oaktree quarterly holdings (CIK 0000949509).
+r_marks_official	p_howard_marks	official_website	Oaktree Capital — Insights & Memos	Oaktree Capital	active	https://www.oaktreecapital.com/insights	Official firm insights hub hosting Howard Marks memos.
+r_marks_podcast	p_howard_marks	podcast	The Memo by Howard Marks	Oaktree Capital	active	https://podcasts.apple.com/us/podcast/the-memo-by-howard-marks/id1521551570	Official podcast narrating Marks's memos.
+r_klarman_perf_13f	p_seth_klarman	filing	Baupost Group 13F-HR holdings filings	SEC EDGAR	active	https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001061768&type=13F&dateb=&owner=include&count=40	Baupost Group quarterly holdings (CIK 0001061768).
+r_klarman_official	p_seth_klarman	official_website	The Baupost Group	Baupost Group	active	https://www.baupost.com/	Official firm site.
+r_greenblatt_perf_13f	p_joel_greenblatt	filing	Gotham Asset Management 13F-HR holdings filings	SEC EDGAR	active	https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001279148&type=13F&dateb=&owner=include&count=40	Gotham Asset Management quarterly holdings (CIK 0001279148).
+r_greenblatt_official	p_joel_greenblatt	official_website	Gotham Funds	Gotham Asset Management	active	https://www.gothamfunds.com/	Official fund family site.
+r_burry_perf_13f	p_michael_burry	filing	Scion Asset Management 13F-HR holdings filings	SEC EDGAR	active	https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001649339&type=13F&dateb=&owner=include&count=40	Scion Asset Management quarterly holdings (CIK 0001649339).
+r_icahn_perf_13f	p_carl_icahn	filing	Carl C. Icahn 13F-HR holdings filings	SEC EDGAR	active	https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000921669&type=13F&dateb=&owner=include&count=40	Icahn Capital quarterly holdings (CIK 0000921669).
+r_ptj_perf_13f	p_paul_tudor_jones	filing	Tudor Investment Corp 13F-HR holdings filings	SEC EDGAR	active	https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000923093&type=13F&dateb=&owner=include&count=40	Tudor Investment Corp quarterly holdings (CIK 0000923093).
+r_robertson_perf_13f	p_julian_robertson	filing	Tiger Management 13F-HR holdings filings	SEC EDGAR	active	https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001027451&type=13F&dateb=&owner=include&count=40	Tiger Management quarterly holdings (CIK 0001027451).
+r_wood_perf_13f	p_cathie_wood	filing	ARK Investment Management 13F-HR holdings filings	SEC EDGAR	active	https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001697748&type=13F&dateb=&owner=include&count=40	ARK Investment Management quarterly holdings (CIK 0001697748).
+r_wood_official	p_cathie_wood	official_website	ARK Invest Research Center	ARK Investment Management	active	https://www.ark-invest.com/research-center	Official research and disclosures.
+r_dalio_perf_13f	p_ray_dalio	filing	Bridgewater Associates 13F-HR holdings filings	SEC EDGAR	active	https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001350694&type=13F&dateb=&owner=include&count=40	Bridgewater Associates quarterly holdings (CIK 0001350694).
+r_pabrai_perf_13f	p_mohnish_pabrai	filing	Dalal Street LLC (Pabrai Funds) 13F-HR holdings filings	SEC EDGAR	active	https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001549575&type=13F&dateb=&owner=include&count=40	Pabrai Investment Funds quarterly holdings via Dalal Street LLC (CIK 0001549575).
+r_lilu_perf_13f	p_li_lu	filing	Himalaya Capital Management 13F-HR holdings filings	SEC EDGAR	active	https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001709323&type=13F&dateb=&owner=include&count=40	Himalaya Capital quarterly holdings (CIK 0001709323).
+r_swensen_perf_data	p_david_swensen	data	The Yale Endowment annual reports	Yale Investments Office	active	https://investments.yale.edu/the-endowment	Annual endowment returns and asset-allocation data.
+r_swensen_official	p_david_swensen	official_website	Yale Investments Office	Yale University	active	https://investments.yale.edu/	Official endowment management office.
+r_templeton_perf_fund	p_john_templeton	fund_profile	Templeton Growth Fund, Inc. (TEPLX)	Franklin Templeton	active	https://www.franklintempleton.com/tools-and-resources/lit-preview/105/A/templeton-growth-fund-inc	Flagship Templeton global fund (opened 1954) long-term record.
+r_templeton_official	p_john_templeton	official_website	Franklin Templeton	Franklin Templeton	active	https://www.franklintempleton.com/	Official manager of the Templeton funds.
+r_bogle_perf_fund	p_john_bogle	fund_profile	Vanguard 500 Index Fund (VFIAX)	Vanguard	active	https://investor.vanguard.com/investment-products/mutual-funds/profile/vfiax	First index fund for individual investors (launched 1976) long-term record.
+r_bogle_official	p_john_bogle	official_bio	John C. Bogle — Biography	johncbogle.com	active	https://johncbogle.com/wordpress/about/	Official Bogle biography site.
+r_bogle_blog	p_john_bogle	blog	The Bogle eBlog	johncbogle.com	active	https://johncbogle.com/wordpress/	Bogle's official writings and commentary.
+r_akre_perf_13f	p_chuck_akre	filing	Akre Capital Management 13F-HR holdings filings	SEC EDGAR	active	https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001112520&type=13F&dateb=&owner=include&count=40	Akre Capital Management quarterly holdings (CIK 0001112520).
+r_akre_official	p_chuck_akre	official_website	Akre Capital Management	Akre Capital Management	active	https://www.akrecapital.com/	Official firm site.
+r_simons_official	p_jim_simons	official_website	Renaissance Technologies	Renaissance Technologies	active	https://www.rentec.com/	Official firm site.
+r_whitman_perf_13f	p_martin_whitman	filing	Third Avenue Management 13F-HR holdings filings	SEC EDGAR	active	https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001002858&type=13F&dateb=&owner=include&count=40	Third Avenue Management quarterly holdings (CIK 0001002858).
+r_whitman_official	p_martin_whitman	official_website	Third Avenue Management	Third Avenue Management	active	https://www.thirdave.com/	Official firm site.
+r_browne_perf_13f	p_christopher_browne	filing	Tweedy, Browne Company 13F-HR holdings filings	SEC EDGAR	active	https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000732905&type=13F&dateb=&owner=include&count=40	Tweedy, Browne quarterly holdings (CIK 0000732905).
+r_browne_official	p_christopher_browne	official_website	Tweedy, Browne Funds	Tweedy, Browne Company	active	https://www.tweedyfunds.com/	Official firm site.
+r_greenberg_perf_13f	p_glenn_greenberg	filing	Brave Warrior Advisors 13F-HR holdings filings	SEC EDGAR	active	https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001553733&type=13F&dateb=&owner=include&count=40	Brave Warrior Advisors quarterly holdings (CIK 0001553733).
+r_brandes_perf_13f	p_charles_brandes	filing	Brandes Investment Partners 13F-HR holdings filings	SEC EDGAR	active	https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001015079&type=13F&dateb=&owner=include&count=40	Brandes Investment Partners quarterly holdings (CIK 0001015079).
+r_brandes_official	p_charles_brandes	official_website	Brandes Investment Partners	Brandes Investment Partners	active	https://www.brandes.com/	Official firm site.
+r_rodriguez_perf_13f	p_robert_rodriguez	filing	First Pacific Advisors 13F-HR holdings filings	SEC EDGAR	active	https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001377581&type=13F&dateb=&owner=include&count=40	First Pacific Advisors quarterly holdings (CIK 0001377581).
+r_rodriguez_official	p_robert_rodriguez	official_website	First Pacific Advisors (FPA)	First Pacific Advisors	active	https://fpa.com/	Official firm site.
+r_royce_perf_13f	p_chuck_royce	filing	Royce & Associates 13F-HR holdings filings	SEC EDGAR	active	https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000906304&type=13F&dateb=&owner=include&count=40	Royce & Associates quarterly holdings (CIK 0000906304).
+r_royce_official	p_chuck_royce	official_website	Royce Investment Partners	Royce & Associates	active	https://www.royceinvest.com/	Official firm site.
+r_heebner_perf_13f	p_kenneth_heebner	filing	Capital Growth Management 13F-HR holdings filings	SEC EDGAR	active	https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000868491&type=13F&dateb=&owner=include&count=40	Capital Growth Management quarterly holdings (CIK 0000868491).
+r_heebner_official	p_kenneth_heebner	official_website	CGM Funds	Capital Growth Management	active	https://www.cgmfunds.com/	Official firm site.
+r_weitz_perf_13f	p_wallace_weitz	filing	Weitz Investment Management 13F-HR holdings filings	SEC EDGAR	active	https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000883965&type=13F&dateb=&owner=include&count=40	Weitz Investment Management quarterly holdings (CIK 0000883965).
+r_weitz_official	p_wallace_weitz	official_website	Weitz Investments	Weitz Investment Management	active	https://weitzinvestments.com/	Official firm site.
+r_pickens_perf_13f	p_boone_pickens	filing	BP Capital Management 13F-HR holdings filings	SEC EDGAR	active	https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001218269&type=13F&dateb=&owner=include&count=40	BP Capital Management energy holdings (CIK 0001218269).
+r_perkins_official	p_tom_perkins	official_website	Kleiner Perkins	Kleiner Perkins	active	https://www.kleinerperkins.com/	Official venture firm site.
+r_kohlberg_official	p_jerome_kohlberg	official_website	KKR	Kohlberg Kravis Roberts	active	https://www.kkr.com/	Official firm site of the firm he co-founded.
+r_peterson_official	p_pete_peterson	official_website	Blackstone	The Blackstone Group	active	https://www.blackstone.com/	Official firm site of the firm he co-founded.
+r_carret_official	p_philip_carret	official_website	Carret Asset Management	Carret & Company	active	https://www.carret.com/	Successor firm to Carret & Company.
+r_p_martin_whitman_source_1	p_martin_whitman	encyclopedia_profile	Martin Whitman	Wikipedia	active	https://en.wikipedia.org/wiki/Martin_J._Whitman	Backfilled from investors.source_urls.
+r_p_christopher_browne_source_1	p_christopher_browne	encyclopedia_profile	Christopher Browne	Wikipedia	active	https://en.wikipedia.org/wiki/Christopher_Browne	Backfilled from investors.source_urls.
+r_p_glenn_greenberg_source_1	p_glenn_greenberg	encyclopedia_profile	Glenn Greenberg	Wikipedia	active	https://en.wikipedia.org/wiki/Glenn_Greenberg	Backfilled from investors.source_urls.
+r_p_glenn_greenberg_source_2	p_glenn_greenberg	profile_source	Glenn Greenberg	Source URL	active	https://www.bravewarrioradvisors.com/	Backfilled from investors.source_urls.
+r_p_charles_brandes_source_1	p_charles_brandes	encyclopedia_profile	Charles Brandes	Wikipedia	active	https://en.wikipedia.org/wiki/Charles_Brandes	Backfilled from investors.source_urls.
+r_p_robert_rodriguez_source_1	p_robert_rodriguez	encyclopedia_profile	Robert Rodriguez	Wikipedia	active	https://en.wikipedia.org/wiki/Robert_L._Rodriguez	Backfilled from investors.source_urls.
+r_p_chuck_royce_source_1	p_chuck_royce	encyclopedia_profile	Chuck Royce	Wikipedia	active	https://en.wikipedia.org/wiki/Chuck_Royce	Backfilled from investors.source_urls.
+r_p_kenneth_heebner_source_1	p_kenneth_heebner	encyclopedia_profile	Kenneth Heebner	Wikipedia	active	https://en.wikipedia.org/wiki/Ken_Heebner	Backfilled from investors.source_urls.
+r_p_wallace_weitz_source_1	p_wallace_weitz	encyclopedia_profile	Wallace Weitz	Wikipedia	active	https://en.wikipedia.org/wiki/Wallace_Weitz	Backfilled from investors.source_urls.
+r_p_boone_pickens_source_1	p_boone_pickens	encyclopedia_profile	T. Boone Pickens	Wikipedia	active	https://en.wikipedia.org/wiki/T._Boone_Pickens	Backfilled from investors.source_urls.
+r_p_boone_pickens_source_2	p_boone_pickens	profile_source	T. Boone Pickens	Source URL	active	https://www.boonepickens.com/	Backfilled from investors.source_urls.
+r_p_tom_perkins_source_1	p_tom_perkins	encyclopedia_profile	Tom Perkins	Wikipedia	active	https://en.wikipedia.org/wiki/Tom_Perkins_(businessman)	Backfilled from investors.source_urls.
+r_p_jerome_kohlberg_source_1	p_jerome_kohlberg	encyclopedia_profile	Jerome Kohlberg Jr.	Wikipedia	active	https://en.wikipedia.org/wiki/Jerome_Kohlberg_Jr.	Backfilled from investors.source_urls.
+r_p_pete_peterson_source_1	p_pete_peterson	encyclopedia_profile	Pete Peterson	Wikipedia	active	https://en.wikipedia.org/wiki/Peter_G._Peterson	Backfilled from investors.source_urls.
+r_p_kirk_kerkorian_source_1	p_kirk_kerkorian	encyclopedia_profile	Kirk Kerkorian	Wikipedia	active	https://en.wikipedia.org/wiki/Kirk_Kerkorian	Backfilled from investors.source_urls.
+r_p_james_goldsmith_source_1	p_james_goldsmith	encyclopedia_profile	James Goldsmith	Wikipedia	active	https://en.wikipedia.org/wiki/James_Goldsmith	Backfilled from investors.source_urls.
+r_p_robert_wilson_source_1	p_robert_wilson	encyclopedia_profile	Robert W. Wilson	Wikipedia	active	https://en.wikipedia.org/wiki/Robert_Wilson_(financier)	Backfilled from investors.source_urls.
+r_p_john_w_henry_source_1	p_john_w_henry	encyclopedia_profile	John W. Henry	Wikipedia	active	https://en.wikipedia.org/wiki/John_W._Henry	Backfilled from investors.source_urls.
+r_p_philip_carret_source_1	p_philip_carret	encyclopedia_profile	Philip Carret	Wikipedia	active	https://en.wikipedia.org/wiki/Philip_Carret	Backfilled from investors.source_urls.
+r_p_ralph_wanger_source_1	p_ralph_wanger	encyclopedia_profile	Ralph Wanger	Wikipedia	active	https://en.wikipedia.org/wiki/Ralph_Wanger	Backfilled from investors.source_urls.
+r_p_shelby_davis_source_1	p_shelby_davis	encyclopedia_profile	Shelby Cullom Davis	Wikipedia	active	https://en.wikipedia.org/wiki/Shelby_Cullom_Davis	Backfilled from investors.source_urls.
+r_p_richard_donchian_source_1	p_richard_donchian	encyclopedia_profile	Richard Donchian	Wikipedia	active	https://en.wikipedia.org/wiki/Richard_Donchian	Backfilled from investors.source_urls.
+r_darwall_official	p_alexander_darwall	official_website	Devon Equity Management	Devon Equity Management	active	https://www.devonem.com/	Official firm site.
+r_miura_ko_official	p_ann_miura_ko	official_website	Floodgate	Floodgate Fund	active	https://www.floodgate.com/	Official venture firm site.
+r_lipschutz_official	p_bill_lipschutz	official_website	Hathersage Capital Management	Hathersage Capital	active	https://www.hathersage.com/	Official firm site.
+r_geoff_wilson_official	p_geoff_wilson	official_website	Wilson Asset Management	Wilson Asset Management	active	https://www.wilsonassetmanagement.com.au/	Official firm site.
+r_douglass_official	p_hamish_douglass	official_website	Magellan Financial Group	Magellan Financial Group	active	https://www.magellangroup.com.au/	Official firm site.
+r_mark_slater_official	p_mark_slater	official_website	Slater Investments	Slater Investments	active	https://www.slaterinvestments.com/	Official firm site.
+r_eckhardt_official	p_william_eckhardt	official_website	Eckhardt Trading Company	Eckhardt Trading Company	active	https://www.eckhardttrading.com/	Official firm site.
+r_basso_official	p_tom_basso	official_website	Enjoy the Ride (Tom Basso)	Tom Basso	active	https://enjoytheride.world/	Official personal site.
+r_neilson_official	p_kerr_neilson	official_website	Platinum Asset Management	Platinum Asset Management	active	https://www.platinum.com.au/	Official firm site.
+r_oleary_official	p_kevin_oleary	official_website	O'Leary Ventures	O'Leary Ventures	active	https://www.olearyventures.com/	Official firm site.
+r_wbrowne_official	p_william_browne	official_website	Tweedy, Browne Funds	Tweedy, Browne Company	active	https://www.tweedyfunds.com/	Official firm site.
+r_mackay_official	p_chris_mackay	official_website	MFF Capital Investments	MFF Capital Investments	active	https://www.mffcapital.com.au/	Official listed-investment-company site.
+r_chamath_official	p_chamath_palihapitiya	official_website	Social Capital	Social Capital	active	https://www.socialcapital.com/	Official firm site.
+r_minerd_official	p_scott_minerd	official_website	Guggenheim Investments	Guggenheim Partners	active	https://www.guggenheiminvestments.com/	Official firm site.
+r_leone_official	p_douglas_leone	official_website	Sequoia Capital	Sequoia Capital	active	https://www.sequoiacap.com/	Official firm site.
+r_feld_official	p_brad_feld	official_website	Foundry Group	Foundry Group	active	https://www.foundry.vc/	Official venture firm site.
+r_feld_blog	p_brad_feld	blog	Brad Feld blog	Brad Feld	active	https://feld.com/	Long-running VC blog.
+r_cowan_official	p_david_cowan	official_website	Bessemer Venture Partners	Bessemer Venture Partners	active	https://www.bvp.com/	Official firm site.
+r_wenger_official	p_albert_wenger	official_website	Union Square Ventures	Union Square Ventures	active	https://www.usv.com/	Official firm site.
+r_wenger_blog	p_albert_wenger	blog	Continuations	Albert Wenger	active	https://continuations.com/	Personal blog on networks and capital.
+r_levine_official	p_peter_levine	official_website	Andreessen Horowitz	Andreessen Horowitz	active	https://a16z.com/	Official firm site.
+r_hornik_official	p_david_hornik	official_website	Lobby Capital	Lobby Capital	active	https://www.lobby.vc/	Official firm site.
+r_sonja_official	p_sonja_hoel_perkins	official_website	Broadway Angels	Broadway Angels	active	https://www.broadwayangels.com/	Women-investor angel group she co-founded.
+r_baskett_official	p_forest_baskett	official_website	New Enterprise Associates	New Enterprise Associates	active	https://www.nea.com/	Official firm site.
+r_freada_official	p_freada_kapor_klein	official_website	Kapor Capital	Kapor Capital	active	https://www.kaporcapital.com/	Official firm site.
+r_rappaport_official	p_andrew_s_rappaport	official_website	August Capital	August Capital	active	https://www.augustcap.com/	Official firm site.
+r_brosens_official	p_frank_brosens	official_website	Taconic Capital Advisors	Taconic Capital Advisors	active	https://www.taconiccap.com/	Official firm site.
+r_corcoran_official	p_barbara_corcoran	official_website	Barbara Corcoran	Barbara Corcoran	active	https://barbaracorcoran.com/	Official personal site.
+r_nemish_official	p_nemish_shah	official_website	ENAM	ENAM	active	https://www.enam.com/	Official firm site.
+r_bonderman_official	p_pe_david_bonderman	official_website	TPG	TPG	active	https://www.tpg.com/	Official firm site.
+r_coulter_official	p_pe_jim_coulter	official_website	TPG	TPG	active	https://www.tpg.com/	Official firm site.
+r_rowan_official	p_pe_marc_rowan	official_website	Apollo Global Management	Apollo Global Management	active	https://www.apollo.com/	Official firm site.
+r_josh_harris_official	p_pe_josh_harris	official_website	26North	26North Partners	active	https://www.26north.com/	Official firm site.
+r_jon_gray_official	p_pe_jon_gray	official_website	Blackstone	Blackstone	active	https://www.blackstone.com/	Official firm site.
+r_bravo_official	p_pe_orlando_bravo	official_website	Thoma Bravo	Thoma Bravo	active	https://www.thomabravo.com/	Official firm site.
+r_robert_smith_official	p_pe_robert_smith	official_website	Vista Equity Partners	Vista Equity Partners	active	https://www.vistaequitypartners.com/	Official firm site.
+r_gundlach_official	p_jeffrey_gundlach	official_website	DoubleLine Capital	DoubleLine	active	https://www.doubleline.com/	Official firm site.
+r_alan_howard_official	p_hf_alan_howard	official_website	Brevan Howard	Brevan Howard	active	https://www.brevanhoward.com/	Official firm site.
+r_weinstein_official	p_hf_boaz_weinstein	official_website	Saba Capital Management	Saba Capital	active	https://www.sabacapital.com/	Official firm site.
+r_hohn_official	p_chris_hohn	official_website	TCI Fund Management	TCI Fund Management	active	https://www.tcifund.com/	Official firm site.
+r_platt_official	p_hf_michael_platt	official_website	BlueCrest Capital Management	BlueCrest Capital	active	https://www.bluecrestcapital.com/	Official firm site.
+r_braga_official	p_hf_leda_braga	official_website	Systematica Investments	Systematica Investments	active	https://www.systematica.com/	Official firm site.
+r_bass_official	p_hf_kyle_bass	official_website	Hayman Capital Management	Hayman Capital	active	https://www.haymancapitalmanagement.com/	Official firm site.
+r_ivascyn_official	p_daniel_iversen	official_website	PIMCO	PIMCO	active	https://www.pimco.com/	Official firm site.
+r_dubin_official	p_glenn_dubin	official_website	Highbridge Capital Management	Highbridge Capital	active	https://www.highbridge.com/	Official firm site.
+r_khosla_official	p_venture_vinod_khosla	official_website	Khosla Ventures	Khosla Ventures	active	https://www.khoslaventures.com/	Official firm site.
+r_p_john_bogle_source_3	p_john_bogle	profile_source	John Bogle	Source URL	active	http://www.johncbogle.com/	Backfilled from investors.source_urls.
+r_p_john_bogle_source_4	p_john_bogle	encyclopedia_profile	John Bogle	Wikipedia	active	https://en.wikipedia.org/wiki/John_C._Bogle	Backfilled from investors.source_urls.
+r_p_john_bogle_source_5	p_john_bogle	wikidata_profile	John Bogle	Wikidata	active	https://www.wikidata.org/wiki/Q504824	Backfilled from investors.source_urls.
+r_p_daniel_loeb_source_2	p_daniel_loeb	wikidata_profile	Daniel Loeb	Wikidata	active	https://www.wikidata.org/wiki/Q5218659	Backfilled from investors.source_urls.
+r_p_chase_coleman_source_2	p_chase_coleman	wikidata_profile	Chase Coleman	Wikidata	active	https://www.wikidata.org/wiki/Q20979231	Backfilled from investors.source_urls.

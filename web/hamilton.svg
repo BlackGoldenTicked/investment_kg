@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Alexander Hamilton line art avatar">
+  <defs>
+    <style>
+      .line{fill:none;stroke:#E8E8E8;stroke-width:7;stroke-linecap:round;stroke-linejoin:round}
+      .thin{fill:none;stroke:#E8E8E8;stroke-width:4;stroke-linecap:round;stroke-linejoin:round;opacity:.85}
+      .soft{fill:none;stroke:#E8E8E8;stroke-width:3;stroke-linecap:round;stroke-linejoin:round;opacity:.45}
+      .dot{fill:#E8E8E8;opacity:.8}
+    </style>
+  </defs>
+
+  <!-- circular frame -->
+  <path class="thin" d="M101 423C45 358 34 263 75 186S205 62 292 83c80 19 139 89 145 171"/>
+  <path class="soft" d="M74 332C54 253 88 165 157 118c76-51 181-40 245 27"/>
+  <path class="soft" d="M406 177c38 72 18 166-45 221-65 57-164 62-235 14"/>
+  <circle class="dot" cx="407" cy="148" r="5"/>
+  <circle class="dot" cx="89" cy="208" r="4"/>
+  <circle class="dot" cx="153" cy="426" r="4"/>
+
+  <!-- Hamilton side-profile portrait, original stylized line art -->
+  <!-- hair mass -->
+  <path class="line" d="M156 306c-13-58-5-119 35-155 34-31 84-41 129-25"/>
+  <path class="line" d="M205 118c-27 12-52 37-61 72-11 43 5 88 22 119"/>
+  <path class="thin" d="M184 154c34-22 82-29 124-14"/>
+  <path class="thin" d="M172 178c38-23 89-28 128-9"/>
+  <path class="thin" d="M164 204c33-22 79-29 116-15"/>
+  <path class="thin" d="M162 230c28-18 67-23 99-11"/>
+  <path class="thin" d="M172 259c20-15 48-20 72-13"/>
+
+  <!-- tied queue / curls -->
+  <path class="line" d="M143 271c-33 4-53-13-46-36 4-13 20-20 38-15"/>
+  <path class="line" d="M134 232c-35-8-51-38-26-61 15-14 39-11 55 5"/>
+  <path class="thin" d="M108 247c24-9 42-7 55 10"/>
+  <path class="thin" d="M111 185c20 7 33 21 39 42"/>
+  <path class="line" d="M109 285c-25 20-44 38-51 61"/>
+  <path class="thin" d="M120 291c-7 23-22 43-45 58"/>
+
+  <!-- face profile -->
+  <path class="line" d="M299 133c16 21 25 46 24 75 0 14 3 25 12 35l24 28c6 7 3 18-6 22l-30 12"/>
+  <path class="line" d="M319 306c-4 28-18 48-42 61-28 15-65 9-91-10"/>
+  <path class="thin" d="M284 217c15-7 29-6 43 2"/>
+  <path class="thin" d="M294 238c10 3 19 2 27-4"/>
+  <path class="thin" d="M310 266c7 4 16 5 26 2"/>
+  <path class="thin" d="M286 325c17 9 36 8 51-2"/>
+
+  <!-- neck and clothing -->
+  <path class="line" d="M206 357l-18 60"/>
+  <path class="line" d="M276 368c-1 24 6 45 22 63"/>
+  <path class="line" d="M187 417l-75 50"/>
+  <path class="line" d="M299 431l61 39"/>
+  <path class="line" d="M158 393l74 48 42-46"/>
+  <path class="thin" d="M204 386l52 34"/>
+
+  <!-- cravat -->
+  <path class="line" d="M243 368c-7 19-6 39 6 58"/>
+  <path class="thin" d="M224 379c20 9 43 9 63 0"/>
+  <path class="thin" d="M248 426c-8 14-18 24-31 31"/>
+  <path class="thin" d="M256 427c11 12 24 20 39 24"/>
+
+  <!-- subtle topographic motif to match site aesthetic -->
+  <path class="soft" d="M367 198c31 39 34 92 7 133"/>
+  <path class="soft" d="M386 188c40 51 40 123 1 174"/>
+  <path class="soft" d="M405 184c49 65 42 154-16 205"/>
+</svg>

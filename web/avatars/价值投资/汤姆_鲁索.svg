@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="汤姆·鲁索 line art avatar">
+  <defs>
+    <style>
+      .line{fill:none;stroke:#E8E8E8;stroke-width:7;stroke-linecap:round;stroke-linejoin:round}
+      .thin{fill:none;stroke:#E8E8E8;stroke-width:4;stroke-linecap:round;stroke-linejoin:round;opacity:.85}
+      .soft{fill:none;stroke:#E8E8E8;stroke-width:3;stroke-linecap:round;stroke-linejoin:round;opacity:.45}
+      .dot{fill:#E8E8E8;opacity:.8}
+      .hair{fill:none;stroke:#E8E8E8;stroke-width:5;stroke-linecap:round;stroke-linejoin:round}
+      .detail{fill:none;stroke:#E8E8E8;stroke-width:3;stroke-linecap:round;stroke-linejoin:round;opacity:.7}
+      .feature{fill:none;stroke:#E8E8E8;stroke-width:4;stroke-linecap:round;stroke-linejoin:round;opacity:.9}
+    </style>
+  </defs>
+  <!-- circular frame -->
+  <path class="thin" d="M468 256 A213 213 0 0 1 70 335"/>
+  <path class="soft" d="M451 167 A205 205 0 0 1 92 354"/>
+  <path class="soft" d="M156 414 A210 210 0 0 1 108 81"/>
+  <circle class="dot" cx="189" cy="421" r="3"/>
+  <circle class="dot" cx="72" cy="133" r="3"/>
+  <circle class="dot" cx="130" cy="407" r="6"/>
+  <circle class="dot" cx="66" cy="126" r="2"/>
+  <path class="soft" d="M71 303 Q29 209 52 162 Q76 116 117 91 Q158 65 200 34 Q241 3 291 17 Q341 32 376 67 Q411 101 431 144 L451 186"/>
+  <path class="soft" d="M104 158 Q149 92 184 65 Q220 39 266 39 Q312 38 346 68 Q380 99 406 133 Q432 167 438 210 Q444 254 428 295 L413 337"/>
+  <path class="soft" d="M176 359 Q130 306 105 275 Q81 243 91 204 Q100 164 127 137 Q154 109 186 90 Q219 71 258 69 Q296 66 338 77 L379 88"/>
+  <path class="soft" d="M147 384 Q97 313 85 273 Q72 232 84 192 Q96 151 117 111 Q138 72 180 50 Q221 28 268 35 Q315 41 353 66 L392 91"/>
+  <!-- hair -->
+  <path class="hair" d="M216.4984937063599 189.13785661037397 Q256 183.85047548049863 295.5015062936401 189.13785661037397"/>
+  <!-- face outline -->
+  <path class="line" d="M307 184 C312 196 315 225 280 255 C270 286 256 291 256 291"/>
+  <path class="line" d="M203 184 C197 196 195 225 231 255 C242 286 256 291 256 291"/>
+  <path class="thin" d="M203 184 Q256 179 307 184"/>
+  <!-- ears -->
+  <path class="detail" d="M197 218 Q190 224 197 232"/>
+  <path class="soft" d="M197 223 Q193 223 197 227"/>
+  <path class="detail" d="M315 218 Q322 224 315 232"/>
+  <path class="soft" d="M315 223 Q319 223 315 227"/>
+  <!-- eyes -->
+  <path class="feature" d="M216 222 Q235.86760141456384 212 256 222"/>
+  <path class="detail" d="M218 223 Q235.86760141456384 228 254 223"/>
+  <circle class="dot" cx="236" cy="222" r="7"/>
+  <path class="feature" d="M256 226 Q276.1323985854362 217 296 226"/>
+  <path class="detail" d="M258 227 Q276.1323985854362 232 294 227"/>
+  <circle class="dot" cx="276" cy="226" r="7"/>
+  <!-- eyebrows -->
+  <path class="feature" d="M226 211 Q236 207 248 212" stroke-width="4.4"/>
+  <path class="feature" d="M264 210 Q276 205 291 211" stroke-width="3.5"/>
+  <!-- nose -->
+  <path class="detail" d="M253 230 Q252 233 259 244"/>
+  <path class="detail" d="M249 248 Q259 249 263 248"/>
+  <!-- mouth -->
+  <path class="feature" d="M242 268 Q256 269 270 268"/>
+  <path class="detail" d="M245 269 Q256 271 267 269"/>
+  <path class="thin" d="M242 268 Q256 271 270 268"/>
+  <!-- expression lines -->
+  <path class="soft" d="M227.78463836168564 199.13785661037397 Q256 197.13785661037397 284.21536163831433 199.13785661037397"/>
+  <path class="soft" d="M227.78463836168564 207.13785661037397 Q256 205.13785661037397 284.21536163831433 207.13785661037397"/>
+  <path class="soft" d="M205.21234905103415 221.8467300640665 l-8 -6.267156045842089"/>
+  <path class="soft" d="M205.21234905103415 226.8467300640665 l-8 0.927629262759792"/>
+  <path class="soft" d="M306.78765094896585 221.8467300640665 l8 -4.320652040239843"/>
+  <path class="soft" d="M306.78765094896585 226.8467300640665 l8 3.6167095700139065"/>
+  <path class="soft" d="M242.45662641360911 235 Q235.68493962041367 266.0537308095429 244.71385534467424 276.0537308095429"/>
+  <path class="soft" d="M269.5433735863909 235 Q276.3150603795863 266.0537308095429 267.28614465532576 276.0537308095429"/>
+  <!-- neck & shoulders -->
+  <path class="line" d="M230.17383806216606 291.14952451950137 L227.17383806216606 327.2380414047459"/>
+  <path class="line" d="M281.82616193783394 291.14952451950137 L284.82616193783394 327.2380414047459"/>
+  <path class="line" d="M227.17383806216606 327.2380414047459 Q181.16130949021877 335.01838877069275 106.32261898043754 360.01838877069275"/>
+  <path class="line" d="M284.82616193783394 327.2380414047459 Q330.83869050978126 335.01838877069275 405.67738101956246 360.01838877069275"/>
+  <path class="thin" d="M225.17383806216606 327.2380414047459 Q256 342.2380414047459 286.82616193783394 327.2380414047459"/>
+  <!-- peak motif -->
+  <path class="soft" d="M180 485 L220 471.5 L256 462.5 L292 473.75 L332 485"/>
+  <path class="soft" d="M195 485 L235 476.0 L265 469.25 L305 478.25 L320 485"/>
+</svg>

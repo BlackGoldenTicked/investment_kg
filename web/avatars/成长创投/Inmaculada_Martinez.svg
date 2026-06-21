@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Inmaculada Martinez line art avatar">
+  <defs>
+    <style>
+      .line{fill:none;stroke:#E8E8E8;stroke-width:7;stroke-linecap:round;stroke-linejoin:round}
+      .thin{fill:none;stroke:#E8E8E8;stroke-width:4;stroke-linecap:round;stroke-linejoin:round;opacity:.85}
+      .soft{fill:none;stroke:#E8E8E8;stroke-width:3;stroke-linecap:round;stroke-linejoin:round;opacity:.45}
+      .dot{fill:#E8E8E8;opacity:.8}
+      .hair{fill:none;stroke:#E8E8E8;stroke-width:5;stroke-linecap:round;stroke-linejoin:round}
+      .detail{fill:none;stroke:#E8E8E8;stroke-width:3;stroke-linecap:round;stroke-linejoin:round;opacity:.7}
+      .feature{fill:none;stroke:#E8E8E8;stroke-width:4;stroke-linecap:round;stroke-linejoin:round;opacity:.9}
+    </style>
+  </defs>
+  <!-- circular frame -->
+  <path class="soft" d="M223 28 A205 205 0 0 1 365 403"/>
+  <path class="thin" d="M389 88 A195 195 0 0 1 330 410"/>
+  <path class="thin" d="M283 443 A215 215 0 0 1 73 117"/>
+  <circle class="dot" cx="103" cy="351" r="7"/>
+  <circle class="dot" cx="239" cy="37" r="3"/>
+  <path class="soft" d="M302 408 Q218 401 174 392 Q129 383 104 345 Q80 307 71 262 Q62 218 90 183 Q119 149 140 116 Q162 82 200 61 L238 41"/>
+  <path class="soft" d="M378 146 Q442 205 436 248 Q430 291 403 323 Q375 355 341 377 Q307 400 267 395 Q227 390 192 375 Q158 359 131 331 L104 303"/>
+  <path class="soft" d="M456 221 Q440 313 405 343 Q371 373 333 394 Q294 414 250 415 Q205 416 149 413 Q92 410 77 356 Q62 303 55 255 L47 207"/>
+  <!-- hair -->
+  <!-- face outline -->
+  <path class="line" d="M299 173 C303 188 305 224 288 261 C267 299 256 306 256 306"/>
+  <path class="line" d="M214 173 C209 188 207 224 224 261 C245 299 256 306 256 306"/>
+  <path class="thin" d="M214 173 Q256 168 299 173"/>
+  <!-- ears -->
+  <path class="detail" d="M207 215 Q194 221 207 230"/>
+  <path class="soft" d="M207 220 Q199 220 207 225"/>
+  <path class="detail" d="M305 215 Q318 221 305 230"/>
+  <path class="soft" d="M305 220 Q313 220 305 225"/>
+  <!-- eyes -->
+  <path class="feature" d="M223 225 Q237.23334150976987 220 251 225"/>
+  <path class="detail" d="M225 226 Q237.23334150976987 229 250 226"/>
+  <circle class="dot" cx="237" cy="225" r="5"/>
+  <path class="feature" d="M261 220 Q274.76665849023016 215 289 220"/>
+  <path class="detail" d="M262 221 Q274.76665849023016 224 287 221"/>
+  <circle class="dot" cx="275" cy="220" r="5"/>
+  <!-- eyebrows -->
+  <path class="feature" d="M230 209 Q237 207 247 209" stroke-width="2.0"/>
+  <path class="feature" d="M268 206 Q275 194 283 208" stroke-width="2.7"/>
+  <!-- nose -->
+  <path class="detail" d="M261 228 Q260 235 260 250"/>
+  <path class="detail" d="M248 254 Q260 255 264 254"/>
+  <!-- mouth -->
+  <path class="feature" d="M248 279 Q256 277 264 278"/>
+  <path class="detail" d="M251 280 Q256 283 261 279"/>
+  <path class="thin" d="M248 279 Q256 281 264 278"/>
+  <!-- expression lines -->
+  <path class="soft" d="M244.64652389179682 235 Q238.96978583769524 279.21123281191035 246.53876990983068 289.21123281191035"/>
+  <path class="soft" d="M267.35347610820315 235 Q273.0302141623048 279.21123281191035 265.4612300901693 289.21123281191035"/>
+  <!-- neck & shoulders -->
+  <path class="line" d="M237.2275046844878 305.50316306753854 L234.2275046844878 335.1236003932207"/>
+  <path class="line" d="M274.7724953155122 305.50316306753854 L277.7724953155122 335.1236003932207"/>
+  <path class="line" d="M234.2275046844878 335.1236003932207 Q214.26405634049598 331.8535902944755 172.52811268099197 356.8535902944755"/>
+  <path class="line" d="M277.7724953155122 335.1236003932207 Q297.735943659504 331.8535902944755 339.47188731900803 356.8535902944755"/>
+  <path class="thin" d="M232.2275046844878 335.1236003932207 Q256 350.1236003932207 279.7724953155122 335.1236003932207"/>
+  <!-- peak motif -->
+  <path class="soft" d="M180 485 L220 472.25 L256 463.75 L292 474.375 L332 485"/>
+  <path class="soft" d="M195 485 L235 476.5 L265 470.125 L305 478.625 L320 485"/>
+</svg>

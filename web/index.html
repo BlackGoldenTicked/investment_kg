@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1.0">
+  <title>投资群山 · 近百年投资人知识图谱</title>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@200;300;400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div id="bg-grid"></div>
+
+  <div id="title" role="button" tabindex="0" title="返回概览">
+    <img id="brand-logo" src="hamilton.svg" alt="投资群山 Logo" width="46" height="46">
+    <div class="title-text">
+      <h1>投资群山</h1>
+      <p>近百年 · 国内外投资人知识图谱 · 518 位投资人</p>
+    </div>
+  </div>
+
+  <div id="controls">
+    <div class="seg" id="view-switch">
+      <button data-view="terrain" class="active">群山</button>
+      <button data-view="dashboard">看板</button>
+      <button data-view="search">检索</button>
+    </div>
+    <div id="search"><input id="q" placeholder="搜索投资人 ⌕"></div>
+  </div>
+
+  <!-- 主视图：群山地形图 -->
+  <svg id="map"></svg>
+
+  <!-- 概览左侧栏：投资风格山峰列表 + 影响力色阶 -->
+  <aside id="sidebar">
+    <div class="side-section">
+      <div class="side-title">投资风格 · 点击进入</div>
+      <div id="peak-list"></div>
+    </div>
+    <div class="side-section">
+      <div class="side-title">影响力色阶</div>
+      <div id="weight-legend">
+        <div class="legend-row"><span class="sw" style="background:#fbbf24"></span>顶级 <em>≥55</em></div>
+        <div class="legend-row"><span class="sw" style="background:#f6c453"></span>很高 <em>45–55</em></div>
+        <div class="legend-row"><span class="sw" style="background:#e9d8a6"></span>较高 <em>35–45</em></div>
+        <div class="legend-row"><span class="sw" style="background:#aebccb"></span>中等 <em>25–35</em></div>
+        <div class="legend-row"><span class="sw" style="background:#788393"></span>一般 <em>&lt;25</em></div>
+      </div>
+    </div>
+  </aside>
+
+  <!-- 单山视图：面包屑 + 右侧人物榜 -->
+  <div id="peak-bar">
+    <button id="peak-back">← 概览</button>
+    <span class="crumb">群山 / <b id="peak-name"></b></span>
+    <span class="crumb-sub" id="peak-count"></span>
+  </div>
+  <aside id="peak-rank">
+    <div class="side-title">门派人物 · 按影响力</div>
+    <div id="peak-rank-list"></div>
+  </aside>
+
+  <div id="hint">点击山峰下钻 · 点击标记看关系 · 滚轮缩放 · 点击空白复位</div>
+
+  <!-- 投资人详情面板 -->
+  <div id="panel">
+    <svg id="p-bg" aria-hidden="true"></svg>
+    <button class="close" id="p-close">✕</button>
+    <div id="p-body">
+      <div class="p-head">
+        <div class="row">
+          <h2 id="p-cn"></h2>
+          <span class="en" id="p-en"></span>
+          <span class="tag" id="p-tag"></span>
+          <a class="wiki-link" id="p-wiki" target="_blank" rel="noopener" style="display:none">维基百科 ↗</a>
+          <a class="wiki-link yt" id="p-youtube" target="_blank" rel="noopener">YouTube ↗</a>
+          <a class="wiki-link bili" id="p-bili" target="_blank" rel="noopener">B 站 ↗</a>
+          <span class="meta" id="p-meta"></span>
+        </div>
+      </div>
+      <div class="quote" id="p-quote" style="display:none"></div>
+      <div class="quote-cn" id="p-quote-cn" style="display:none"></div>
+      <div class="desc" id="p-desc"></div>
+      <div class="desc-cn" id="p-desc-cn" style="display:none"></div>
+      <div id="p-sections"></div>
+    </div>
+    <div id="p-graph">
+      <div class="side-title">关系网络</div>
+      <svg id="p-graph-svg"></svg>
+    </div>
+  </div>
+
+  <!-- 数据质量看板 -->
+  <section class="view" id="view-dashboard">
+    <div class="view-inner">
+      <h2 class="view-title">数据质量看板</h2>
+      <p class="view-sub">覆盖度、类别分布、完备度与跟进任务概览</p>
+      <div class="totals" id="dash-totals"></div>
+      <div class="chart-grid" id="dash-charts"></div>
+    </div>
+  </section>
+
+  <!-- 理念 / 业绩检索 -->
+  <section class="view" id="view-search">
+    <div class="view-inner">
+      <h2 class="view-title">理念 · 业绩检索</h2>
+      <p class="view-sub">在投资理念与业绩主张中按关键字与类型过滤</p>
+      <div class="search-bar">
+        <div class="seg" id="search-source">
+          <button data-source="principles" class="active">投资理念</button>
+          <button data-source="claims">业绩主张</button>
+        </div>
+        <input id="search-q" placeholder="关键字（中英文）⌕">
+        <select id="search-type" class="seg" style="background:var(--line-08);color:var(--text);border:1px solid var(--line-1a);padding:8px 12px;border-radius:2px;font-family:inherit;font-size:12px;letter-spacing:1px;outline:none"></select>
+        <span class="result-count" id="search-count"></span>
+      </div>
+      <div class="cardlist" id="search-results"></div>
+    </div>
+  </section>
+
+  <script src="vendor/d3.min.js"></script>
+  <script src="data.js"></script>
+  <script src="translations.js"></script>
+  <script src="js/panel.js"></script>
+  <script src="js/peakview.js"></script>
+  <script src="js/terrain.js"></script>
+  <script src="js/overview.js"></script>
+  <script src="js/dashboard.js"></script>
+  <script src="js/search.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

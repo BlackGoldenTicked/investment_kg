@@ -1,0 +1,17 @@
+file_name	artifact_type	row_count	primary_key	description
+investors.tsv	formal_table	518	id	Formal investor/person master table.
+resources.tsv	formal_table	981	id	Formal resources attached to investors.
+edges.tsv	formal_table	664		Formal relationship table.
+investor_profile_completeness.tsv	audit_table	518	person_id	Investor profile completeness audit.
+investor_followup_tasks.tsv	task_table	515	person_id	Investor follow-up task ledger.
+investor_performance_claims.tsv	derived_table	518	id	Structured performance/case claims.
+investor_principles.tsv	derived_table	357	id	Structured non-pending principles.
+performance_periods.tsv	derived_table	81	id	Structured performance period/case rows.
+kg_nodes.tsv	graph_export	3473	id	Unified graph node export.
+kg_edges.tsv	graph_export	3116	id	Unified graph edge export.
+delivery_manifest.tsv	audit_table	16	file_name	Delivery artifact manifest.
+data_quality_report.tsv	audit_table	22	check_id	Delivery quality checks and metrics.
+extraction_runs.tsv	audit_table	56	run_id	Extraction and transformation run ledger.
+schema.sql	schema			SQLite schema.
+investment_kg.sqlite	database			Local SQLite database generated from TSV files.
+README.md	documentation			Human-readable package notes.

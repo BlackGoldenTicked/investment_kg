@@ -1,0 +1,43 @@
+source_id	relation	target_id	target_label	start_year	end_year	evidence_url	note
+p_martin_whitman	FOUNDED	org_third_avenue	Third Avenue Management	1986		https://www.thirdave.com/	Founded the deep-value manager.
+p_martin_whitman	MANAGED	fund_third_ave_value	Third Avenue Value Fund	1990	2012	https://en.wikipedia.org/wiki/Martin_J._Whitman	Flagship fund, ~11% annualized.
+p_christopher_browne	LED	org_tweedy_browne	Tweedy, Browne Company	1969		https://www.tweedyfunds.com/	Managing director of the Graham-tradition value firm.
+p_christopher_browne	MANAGED	fund_tweedy_global_value	Tweedy, Browne Global Value Fund	1993		https://www.tweedyfunds.com/	Global value flagship.
+p_glenn_greenberg	COFOUNDED	org_chieftain_capital	Chieftain Capital Management	1984	2009	https://en.wikipedia.org/wiki/Glenn_Greenberg	Co-founded with John Shapiro.
+p_glenn_greenberg	FOUNDED	org_brave_warrior	Brave Warrior Advisors	2010		https://www.bravewarrioradvisors.com/	Renamed firm after the 2009 split.
+p_charles_brandes	FOUNDED	org_brandes	Brandes Investment Partners	1974		https://www.brandes.com/	Founded the global value firm.
+p_charles_brandes	MENTORED_BY	p_benjamin_graham	Benjamin Graham			https://en.wikipedia.org/wiki/Charles_Brandes	Personally influenced by Graham.
+p_robert_rodriguez	LED	org_fpa	First Pacific Advisors	1983		https://fpa.com/	Led FPA equity and fixed income.
+p_robert_rodriguez	MANAGED	fund_fpa_capital	FPA Capital Fund	1984	2010	https://en.wikipedia.org/wiki/Robert_L._Rodriguez	Long-term value equity record.
+p_chuck_royce	FOUNDED	org_royce	Royce & Associates	1972		https://www.royceinvest.com/	Built the small-cap specialist.
+p_chuck_royce	MANAGED	fund_royce_penn_mutual	Royce Pennsylvania Mutual Fund	1972		https://www.royceinvest.com/	Flagship small-cap fund.
+p_kenneth_heebner	COFOUNDED	org_cgm	Capital Growth Management	1990		https://www.cgmfunds.com/	Co-founded the firm.
+p_kenneth_heebner	MANAGED	fund_cgm_focus	CGM Focus Fund	1997		https://en.wikipedia.org/wiki/Ken_Heebner	Top-performing 2000s equity fund.
+p_wallace_weitz	FOUNDED	org_weitz	Weitz Investment Management	1983		https://weitzinvestments.com/	Founded the Omaha value firm.
+p_wallace_weitz	MANAGED	fund_weitz_value	Weitz Value Fund	1986		https://weitzinvestments.com/	Flagship value fund.
+p_boone_pickens	FOUNDED	org_mesa_petroleum	Mesa Petroleum	1956		https://en.wikipedia.org/wiki/T._Boone_Pickens	Built the independent oil producer.
+p_boone_pickens	FOUNDED	org_bp_capital	BP Capital Management	1996		https://www.boonepickens.com/	Energy-focused hedge fund.
+p_boone_pickens	INVESTED_IN	asset_gulf_oil	Gulf Oil	1984		https://en.wikipedia.org/wiki/T._Boone_Pickens	Landmark 1980s takeover battle.
+p_tom_perkins	COFOUNDED	org_kleiner_perkins	Kleiner Perkins	1972		https://www.kleinerperkins.com/	Co-founded modern VC firm.
+p_tom_perkins	PARTNERED_WITH	p_eugene_kleiner	Eugene Kleiner	1972		https://en.wikipedia.org/wiki/Tom_Perkins_(businessman)	Founding partnership.
+p_tom_perkins	INVESTED_IN	asset_genentech	Genentech	1976		https://en.wikipedia.org/wiki/Genentech	Landmark biotech backing.
+p_jerome_kohlberg	COFOUNDED	org_kkr	Kohlberg Kravis Roberts	1976		https://www.kkr.com/	Co-founded the LBO pioneer.
+p_jerome_kohlberg	PARTNERED_WITH	p_henry_kravis	Henry Kravis	1976	1987	https://en.wikipedia.org/wiki/Jerome_Kohlberg_Jr.	The K of KKR; mentor to Kravis and Roberts.
+p_jerome_kohlberg	FOUNDED	org_kohlberg_co	Kohlberg & Company	1987		https://en.wikipedia.org/wiki/Jerome_Kohlberg_Jr.	Founded after leaving KKR.
+p_pete_peterson	COFOUNDED	org_blackstone	Blackstone Group	1985		https://www.blackstone.com/	Co-founded the alternatives giant.
+p_pete_peterson	PARTNERED_WITH	p_stephen_schwarzman	Stephen Schwarzman	1985		https://en.wikipedia.org/wiki/Peter_G._Peterson	Blackstone founding partnership.
+p_kirk_kerkorian	FOUNDED	org_tracinda	Tracinda Corporation	1976		https://en.wikipedia.org/wiki/Kirk_Kerkorian	Personal holding company.
+p_kirk_kerkorian	INVESTED_IN	asset_mgm	MGM	1969		https://en.wikipedia.org/wiki/Kirk_Kerkorian	Built and rebuilt MGM Grand.
+p_kirk_kerkorian	INVESTED_IN	asset_chrysler	Chrysler	1990		https://en.wikipedia.org/wiki/Kirk_Kerkorian	Major automaker stake and buyout bid.
+p_james_goldsmith	FOUNDED	org_general_oriental	General Oriental Investments			https://en.wikipedia.org/wiki/James_Goldsmith	Personal investment vehicle.
+p_james_goldsmith	INVESTED_IN	asset_crown_zellerbach	Crown Zellerbach	1985		https://en.wikipedia.org/wiki/James_Goldsmith	Landmark 1980s takeover.
+p_robert_wilson	FOUNDED	org_wilson_associates	Wilson & Associates	1969	1986	https://en.wikipedia.org/wiki/Robert_Wilson_(financier)	Solo long-short hedge fund.
+p_john_w_henry	FOUNDED	org_jwh	John W. Henry & Company	1981	2012	https://en.wikipedia.org/wiki/John_W._Henry	Trend-following managed futures.
+p_john_w_henry	FOUNDED	org_fenway_sports	Fenway Sports Group	2001		https://en.wikipedia.org/wiki/John_W._Henry	Sports holding company.
+p_philip_carret	FOUNDED	org_pioneer_fund	Pioneer Fund	1928		https://en.wikipedia.org/wiki/Philip_Carret	One of the first U.S. mutual funds.
+p_philip_carret	FOUNDED	org_carret_co	Carret & Company	1963		https://www.carret.com/	Investment advisory firm.
+p_ralph_wanger	FOUNDED	org_wanger_asset	Wanger Asset Management	1992		https://en.wikipedia.org/wiki/Ralph_Wanger	Founded the firm.
+p_ralph_wanger	MANAGED	fund_acorn	Acorn Fund	1970	2003	https://en.wikipedia.org/wiki/Ralph_Wanger	Small-cap growth flagship.
+p_shelby_davis	FOUNDED	org_davis_co	Shelby Cullom Davis & Company	1947		https://en.wikipedia.org/wiki/Shelby_Cullom_Davis	Insurance-stock investing firm.
+p_richard_donchian	FOUNDED	org_futures_inc	Futures, Inc.	1949		https://en.wikipedia.org/wiki/Richard_Donchian	First publicly held managed-futures fund.
+p_richard_donchian	WORKED_AT	org_merrill_lynch	Merrill Lynch			https://en.wikipedia.org/wiki/Richard_Donchian	Developed trend-following research.

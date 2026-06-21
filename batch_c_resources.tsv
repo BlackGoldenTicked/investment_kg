@@ -1,0 +1,21 @@
+id	person_id	type	title	publisher_or_platform	year_or_status	url	note
+r_whitman_perf_13f	p_martin_whitman	filing	Third Avenue Management 13F-HR holdings filings	SEC EDGAR	active	https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001002858&type=13F&dateb=&owner=include&count=40	Third Avenue Management quarterly holdings (CIK 0001002858).
+r_whitman_official	p_martin_whitman	official_website	Third Avenue Management	Third Avenue Management	active	https://www.thirdave.com/	Official firm site.
+r_browne_perf_13f	p_christopher_browne	filing	Tweedy, Browne Company 13F-HR holdings filings	SEC EDGAR	active	https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000732905&type=13F&dateb=&owner=include&count=40	Tweedy, Browne quarterly holdings (CIK 0000732905).
+r_browne_official	p_christopher_browne	official_website	Tweedy, Browne Funds	Tweedy, Browne Company	active	https://www.tweedyfunds.com/	Official firm site.
+r_greenberg_perf_13f	p_glenn_greenberg	filing	Brave Warrior Advisors 13F-HR holdings filings	SEC EDGAR	active	https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001553733&type=13F&dateb=&owner=include&count=40	Brave Warrior Advisors quarterly holdings (CIK 0001553733).
+r_brandes_perf_13f	p_charles_brandes	filing	Brandes Investment Partners 13F-HR holdings filings	SEC EDGAR	active	https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001015079&type=13F&dateb=&owner=include&count=40	Brandes Investment Partners quarterly holdings (CIK 0001015079).
+r_brandes_official	p_charles_brandes	official_website	Brandes Investment Partners	Brandes Investment Partners	active	https://www.brandes.com/	Official firm site.
+r_rodriguez_perf_13f	p_robert_rodriguez	filing	First Pacific Advisors 13F-HR holdings filings	SEC EDGAR	active	https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001377581&type=13F&dateb=&owner=include&count=40	First Pacific Advisors quarterly holdings (CIK 0001377581).
+r_rodriguez_official	p_robert_rodriguez	official_website	First Pacific Advisors (FPA)	First Pacific Advisors	active	https://fpa.com/	Official firm site.
+r_royce_perf_13f	p_chuck_royce	filing	Royce & Associates 13F-HR holdings filings	SEC EDGAR	active	https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000906304&type=13F&dateb=&owner=include&count=40	Royce & Associates quarterly holdings (CIK 0000906304).
+r_royce_official	p_chuck_royce	official_website	Royce Investment Partners	Royce & Associates	active	https://www.royceinvest.com/	Official firm site.
+r_heebner_perf_13f	p_kenneth_heebner	filing	Capital Growth Management 13F-HR holdings filings	SEC EDGAR	active	https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000868491&type=13F&dateb=&owner=include&count=40	Capital Growth Management quarterly holdings (CIK 0000868491).
+r_heebner_official	p_kenneth_heebner	official_website	CGM Funds	Capital Growth Management	active	https://www.cgmfunds.com/	Official firm site.
+r_weitz_perf_13f	p_wallace_weitz	filing	Weitz Investment Management 13F-HR holdings filings	SEC EDGAR	active	https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000883965&type=13F&dateb=&owner=include&count=40	Weitz Investment Management quarterly holdings (CIK 0000883965).
+r_weitz_official	p_wallace_weitz	official_website	Weitz Investments	Weitz Investment Management	active	https://weitzinvestments.com/	Official firm site.
+r_pickens_perf_13f	p_boone_pickens	filing	BP Capital Management 13F-HR holdings filings	SEC EDGAR	active	https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001218269&type=13F&dateb=&owner=include&count=40	BP Capital Management energy holdings (CIK 0001218269).
+r_perkins_official	p_tom_perkins	official_website	Kleiner Perkins	Kleiner Perkins	active	https://www.kleinerperkins.com/	Official venture firm site.
+r_kohlberg_official	p_jerome_kohlberg	official_website	KKR	Kohlberg Kravis Roberts	active	https://www.kkr.com/	Official firm site of the firm he co-founded.
+r_peterson_official	p_pete_peterson	official_website	Blackstone	The Blackstone Group	active	https://www.blackstone.com/	Official firm site of the firm he co-founded.
+r_carret_official	p_philip_carret	official_website	Carret Asset Management	Carret & Company	active	https://www.carret.com/	Successor firm to Carret & Company.

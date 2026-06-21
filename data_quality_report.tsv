@@ -1,0 +1,23 @@
+check_id	check_name	status	observed_value	expected_value	severity	notes
+Q001	formal investors expanded beyond seed	pass	518	>=197	major	Main graph has grown beyond the initial small seed.
+Q005	investor completeness covers formal investors	pass	518	518	critical	Every formal investor must have a completeness row.
+Q006	investor follow-up tasks reference valid investors	pass	515 tasks / 0 orphans	<=518 tasks, 0 orphans	critical	Follow-up tasks must reference real investors; fully completed profiles legitimately have no task.
+Q007	performance claims cover formal investors	pass	518	518	critical	Every formal investor must have a performance/case claim.
+Q008	unique investor ids	pass	0	0	critical	No duplicate investor ids.
+Q010	unique resource ids	pass	0	0	critical	No duplicate formal resource ids.
+Q011	unique performance period ids	pass	0	0	critical	No duplicate performance period ids.
+Q012	unique kg node ids	pass	0	0	critical	No duplicate graph node ids.
+Q013	unique kg edge ids	pass	0	0	critical	No duplicate graph edge ids.
+Q014	kg edge sources resolve	pass	0	0	critical	No dangling graph edge source.
+Q015	kg edge targets resolve	pass	0	0	critical	No dangling graph edge target.
+Q016	all investor rows exported as graph nodes	pass	0	0	critical	Every formal investor should have an Investor node.
+Q022	formal resources count	info	981	>=0	info	Formal resources attached to promoted investors.
+Q023	formal relationship edges count	info	664	>=0	info	Formal relationship edges.
+Q025	kg nodes count	info	3473	>=0	info	Unified graph node export size.
+Q026	kg edges count	info	3116	>=0	info	Unified graph edge export size.
+Q030	investor thin profiles	warning	142	0 ideal	major	Thin formal profiles need biography, resources, relationships, or performance detail.
+Q031	investor usable profiles	info	366	>=0	info	Profiles with enough basic coverage for graph use.
+Q032	investor performance verification tasks	warning	457	0 ideal	major	Most formal profiles still need primary performance verification.
+Q033	investor principles extracted	info	357	>=0	info	Non-pending principles or quote-like records extracted.
+Q034	performance periods extracted	info	81	>=0	info	Period/case rows extracted from claims with year or metric hints.
+Q040	investor strong profiles	info	10	>=0	info	Profiles with rich biography, sources, relationships and performance evidence.

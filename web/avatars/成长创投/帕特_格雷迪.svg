@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="帕特·格雷迪 line art avatar">
+  <defs>
+    <style>
+      .line{fill:none;stroke:#E8E8E8;stroke-width:7;stroke-linecap:round;stroke-linejoin:round}
+      .thin{fill:none;stroke:#E8E8E8;stroke-width:4;stroke-linecap:round;stroke-linejoin:round;opacity:.85}
+      .soft{fill:none;stroke:#E8E8E8;stroke-width:3;stroke-linecap:round;stroke-linejoin:round;opacity:.45}
+      .dot{fill:#E8E8E8;opacity:.8}
+      .hair{fill:none;stroke:#E8E8E8;stroke-width:5;stroke-linecap:round;stroke-linejoin:round}
+      .detail{fill:none;stroke:#E8E8E8;stroke-width:3;stroke-linecap:round;stroke-linejoin:round;opacity:.7}
+      .feature{fill:none;stroke:#E8E8E8;stroke-width:4;stroke-linecap:round;stroke-linejoin:round;opacity:.9}
+    </style>
+  </defs>
+  <!-- circular frame -->
+  <path class="soft" d="M94 350 A202 202 0 0 1 282 30"/>
+  <path class="thin" d="M430 340 A206 206 0 0 1 99 364"/>
+  <path class="thin" d="M455 270 A203 203 0 0 1 92 350"/>
+  <circle class="dot" cx="136" cy="404" r="3"/>
+  <circle class="dot" cx="318" cy="414" r="4"/>
+  <circle class="dot" cx="442" cy="151" r="3"/>
+  <path class="soft" d="M393 336 Q338 403 294 419 Q250 435 210 412 Q169 389 139 360 Q110 330 85 293 Q60 256 77 214 Q94 172 102 125 L111 77"/>
+  <path class="soft" d="M206 448 Q106 409 86 360 Q66 310 50 262 Q33 214 54 168 Q75 121 104 76 Q132 32 184 10 Q235 -12 288 3 L342 18"/>
+  <!-- hair -->
+  <path class="hair" d="M216.29877185840735 178.65387252264276 Q256 169.87183003019032 295.70122814159265 178.65387252264276"/>
+  <!-- face outline -->
+  <path class="line" d="M307 174 C313 189 315 224 305 261 C270 299 256 305 256 305"/>
+  <path class="line" d="M205 174 C200 189 198 224 208 261 C242 299 256 305 256 305"/>
+  <path class="thin" d="M205 174 Q256 169 307 174"/>
+  <!-- ears -->
+  <path class="detail" d="M197 215 Q187 222 197 232"/>
+  <path class="soft" d="M197 220 Q191 221 197 227"/>
+  <path class="detail" d="M315 215 Q325 222 315 232"/>
+  <path class="soft" d="M315 220 Q321 221 315 227"/>
+  <!-- eyes -->
+  <path class="feature" d="M220 227 Q235.34275612519207 221 251 227"/>
+  <path class="detail" d="M221 228 Q235.34275612519207 231 249 228"/>
+  <circle class="dot" cx="235" cy="227" r="5"/>
+  <path class="feature" d="M261 221 Q276.65724387480793 215 292 221"/>
+  <path class="detail" d="M263 222 Q276.65724387480793 225 291 222"/>
+  <circle class="dot" cx="277" cy="221" r="5"/>
+  <!-- eyebrows -->
+  <path class="feature" d="M226 214 Q235 206 247 215" stroke-width="4.5"/>
+  <path class="feature" d="M267 211 Q277 204 288 212" stroke-width="2.0"/>
+  <!-- nose -->
+  <path class="detail" d="M257 228 Q258 234 257 248"/>
+  <path class="detail" d="M251 252 Q257 253 261 252"/>
+  <!-- mouth -->
+  <path class="feature" d="M237 280 Q256 283 275 282"/>
+  <path class="detail" d="M240 281 Q256 283 272 283"/>
+  <path class="thin" d="M237 280 Q256 284 275 282"/>
+  <!-- expression lines -->
+  <path class="soft" d="M242.38815035145396 235 Q235.58222552718092 278.8674891389922 244.65679195954496 288.8674891389922"/>
+  <path class="soft" d="M269.61184964854607 235 Q276.4177744728191 278.8674891389922 267.34320804045507 288.8674891389922"/>
+  <!-- neck & shoulders -->
+  <path class="line" d="M226.43960592995563 305.1281699698097 L223.43960592995563 344.0914945833307"/>
+  <path class="line" d="M285.56039407004437 305.1281699698097 L288.56039407004437 344.0914945833307"/>
+  <path class="line" d="M223.43960592995563 344.0914945833307 Q185.90383570497102 343.1372488151946 115.80767140994203 368.1372488151946"/>
+  <path class="line" d="M288.56039407004437 344.0914945833307 Q326.096164295029 343.1372488151946 396.19232859005797 368.1372488151946"/>
+  <path class="thin" d="M221.43960592995563 344.0914945833307 Q256 359.0914945833307 290.56039407004437 344.0914945833307"/>
+  <!-- peak motif -->
+  <path class="soft" d="M180 485 L220 472.25 L256 463.75 L292 474.375 L332 485"/>
+  <path class="soft" d="M195 485 L235 476.5 L265 470.125 L305 478.625 L320 485"/>
+</svg>

@@ -1,0 +1,665 @@
+source_id	relation	target_id	target_label	start_year	end_year	evidence_url	note
+p_warren_buffett	FOUNDED	org_buffett_partnership	Buffett Partnership	1956	1969	https://www.berkshirehathaway.com/letters/letters.html	Early partnership period.
+p_warren_buffett	LED	org_berkshire	Berkshire Hathaway	1965		https://www.berkshirehathaway.com/	Berkshire capital allocator.
+p_warren_buffett	MENTORED_BY	p_benjamin_graham	Benjamin Graham			https://en.wikipedia.org/wiki/Benjamin_Graham	Columbia and Graham-Newman influence.
+p_warren_buffett	PARTNERED_WITH	p_charlie_munger	Charlie Munger	1978	2023	https://www.berkshirehathaway.com/letters/letters.html	Berkshire partnership.
+p_warren_buffett	INVESTED_IN	asset_coca_cola	Coca-Cola	1988		https://www.berkshirehathaway.com/letters/letters.html	Representative holding.
+p_warren_buffett	INVESTED_IN	asset_apple	Apple	2016		https://www.berkshirehathaway.com/letters/letters.html	Representative holding.
+p_charlie_munger	LED	org_wesco	Wesco Financial			https://en.wikipedia.org/wiki/Charlie_Munger	Wesco chair.
+p_charlie_munger	PARTNERED_WITH	p_warren_buffett	Warren Buffett	1978	2023	https://www.berkshirehathaway.com/letters/letters.html	Berkshire partnership.
+p_charlie_munger	INFLUENCED	p_li_lu	Li Lu			https://en.wikipedia.org/wiki/Li_Lu	Publicly known relationship.
+p_benjamin_graham	AUTHORED	book_security_analysis	Security Analysis	1934		https://en.wikipedia.org/wiki/Security_Analysis_(book)	With David Dodd.
+p_benjamin_graham	AUTHORED	book_intelligent_investor	The Intelligent Investor	1949		https://en.wikipedia.org/wiki/The_Intelligent_Investor	Value investing classic.
+p_philip_fisher	AUTHORED	book_common_stocks	Common Stocks and Uncommon Profits	1958		https://en.wikipedia.org/wiki/Common_Stocks_and_Uncommon_Profits	Growth classic.
+p_john_templeton	FOUNDED	org_templeton_growth	Templeton Growth Fund	1954		https://www.templeton.org/news/the-purpose-of-the-john-templeton-foundation	Global mutual fund.
+p_peter_lynch	MANAGED	fund_magellan	Fidelity Magellan Fund	1977	1990	https://fundresearch.fidelity.com/mutual-funds/performance-and-risk/316184100	Best-known fund.
+p_peter_lynch	AUTHORED	book_one_up	One Up on Wall Street	1989		https://en.wikipedia.org/wiki/One_Up_on_Wall_Street	Popular book.
+p_george_soros	FOUNDED	org_soros_fund	Soros Fund Management	1970		https://www.opensocietyfoundations.org/george-soros	Fund management.
+p_george_soros	FOUNDED	org_open_society	Open Society Foundations	1979		https://www.opensocietyfoundations.org/who-we-are/our-history	Philanthropy.
+p_george_soros	PARTNERED_WITH	p_stanley_druckenmiller	Stanley Druckenmiller			https://en.wikipedia.org/wiki/Stanley_Druckenmiller	Quantum period.
+p_george_soros	AUTHORED	book_alchemy	The Alchemy of Finance	1987		https://en.wikipedia.org/wiki/The_Alchemy_of_Finance	Reflexivity.
+p_stanley_druckenmiller	LED	org_duquesne	Duquesne Capital	1981	2010	https://en.wikipedia.org/wiki/Stanley_Druckenmiller	Founder and manager.
+p_stanley_druckenmiller	WORKED_WITH	p_george_soros	George Soros			https://en.wikipedia.org/wiki/Stanley_Druckenmiller	Quantum Fund.
+p_ray_dalio	FOUNDED	org_bridgewater	Bridgewater Associates	1975		https://www.bridgewater.com/our-founder	Founder.
+p_ray_dalio	AUTHORED	book_principles	Principles	2017		https://www.bridgewater.com/_document/principles-excerpt?id=00000174-ffa8-d25e-a9ff-ffeabe9d0000	Book.
+p_jim_simons	FOUNDED	org_renaissance	Renaissance Technologies	1982		https://en.wikipedia.org/wiki/Renaissance_Technologies	Quant firm.
+p_jim_simons	MANAGED	fund_medallion	Medallion Fund	1988		https://www.cornell-capital.com/uploads/papers/medallion-fund.pdf	Performance source is secondary.
+p_edward_thorp	FOUNDED	org_princeton_newport	Princeton Newport Partners			https://en.wikipedia.org/wiki/Edward_O._Thorp	Quant partnership.
+p_edward_thorp	AUTHORED	book_beat_dealer	Beat the Dealer	1962		https://en.wikipedia.org/wiki/Beat_the_Dealer	Probability classic.
+p_howard_marks	FOUNDED	org_oaktree	Oaktree Capital	1995		https://www.oaktreecapital.com/	Co-founder.
+p_howard_marks	AUTHORED	book_most_important	The Most Important Thing	2011		https://cup.columbia.edu/book/the-most-important-thing/9780231527095/	Book.
+p_seth_klarman	LED	org_baupost	Baupost Group	1982		https://www.baupost.com/Team/Seth-A-Klarman	CEO and PM.
+p_seth_klarman	AUTHORED	book_margin_safety	Margin of Safety	1991		https://books.google.com/books/about/Margin_of_Safety.html?id=l2GEzwEACAAJ	Book.
+p_joel_greenblatt	FOUNDED	org_gotham	Gotham Capital	1985		https://en.wikipedia.org/wiki/Joel_Greenblatt	Firm.
+p_michael_burry	FOUNDED	org_scion	Scion Capital / Scion Asset Management	2000		https://en.wikipedia.org/wiki/Michael_Burry	Subprime investor.
+p_bill_gross	FOUNDED	org_pimco	PIMCO	1971		https://www.pimco.com/us/en/about-us	Co-founder.
+p_bill_gross	MANAGED	fund_pimco_total_return	PIMCO Total Return Fund	1987	2014	https://www.pimco.com/us/en/documents/9f9eb2387611ff684c81dbd73d8f6204c964fcfc3c311ff90af148de4405d97b8e9f4d533df52437400635e9607e831b?app=dot	Manager history needs deeper source.
+p_john_bogle	FOUNDED	org_vanguard	Vanguard	1974		https://corporate.vanguard.com/content/corporatesite/us/en/corp/why-vanguard/who-we-are/our-history.html	Founder.
+p_john_bogle	FOUNDED	fund_vanguard_500	Vanguard 500 Index Fund precursor	1976		https://corporate.vanguard.com/content/corporatesite/us/en/corp/articles/50-years-50-facts-indexing-since-1976.html	First retail index fund precursor.
+p_david_swensen	LED	org_yale_investments	Yale Investments Office	1985	2021	https://en.wikipedia.org/wiki/David_F._Swensen	Yale CIO.
+p_carl_icahn	LED	org_icahn	Icahn Enterprises			https://www.ielp.com/	Activist platform.
+p_paul_tudor_jones	FOUNDED	org_tudor	Tudor Investment Corporation	1980		https://en.wikipedia.org/wiki/Paul_Tudor_Jones	Macro firm.
+p_julian_robertson	FOUNDED	org_tiger	Tiger Management	1980	2000	https://en.wikipedia.org/wiki/Julian_Robertson	Hedge fund.
+p_julian_robertson	MENTORED_NETWORK	org_tiger_cubs	Tiger Cubs			https://en.wikipedia.org/wiki/Julian_Robertson	Manager network.
+p_bruce_berkowitz	FOUNDED	org_fairholme	Fairholme Capital	1997		https://newsroom.morningstar.com/newsroom/news-archive/press-release-details/2010/Morningstar-Names-Bruce-Berkowitz-David-Herro-and-Bill-Gross-Fund-Managers-of-the-Decade/default.aspx	Decade award.
+p_david_herro	MANAGED	fund_oakmark_international	Oakmark International			https://newsroom.morningstar.com/newsroom/news-archive/press-release-details/2010/Morningstar-Names-Bruce-Berkowitz-David-Herro-and-Bill-Gross-Fund-Managers-of-the-Decade/default.aspx	Decade award.
+p_rajiv_jain	FOUNDED	org_gqg	GQG Partners	2016		https://en.wikipedia.org/wiki/GQG_Partners	Firm.
+p_cathie_wood	FOUNDED	org_ark	ARK Invest	2014		https://en.wikipedia.org/wiki/Ark_Invest	Thematic ETF manager.
+p_terry_smith	FOUNDED	org_fundsmith	Fundsmith	2010		https://www.fundsmith.com/	Firm.
+p_nick_train	FOUNDED	org_lindsell_train	Lindsell Train	2000		https://www.lindselltrain.com/about-us/our-business/	With Michael Lindsell.
+p_francisco_parames	MANAGED	fund_bestinver	Bestinver Internacional			https://newsroom.morningstar.com/newsroom/news-archive/press-release-details/2010/Morningstar-Inc-Announces-Pan-Europe-Fund-Manager-of-the-Year-Award-Winners/default.aspx	Morningstar award.
+p_edouard_carmignac	FOUNDED	org_carmignac	Carmignac Gestion	1989		https://newsroom.morningstar.com/newsroom/news-archive/press-release-details/2010/Morningstar-Inc-Announces-Pan-Europe-Fund-Manager-of-the-Year-Award-Winners/default.aspx	European manager.
+p_li_lu	FOUNDED	org_himalaya	Himalaya Capital	1997		https://asiasociety.org/files/uploads/467files/Li%20Lu%20bio%20012115.pdf	Founder.
+p_li_lu	INVESTED_IN	asset_byd	BYD			https://en.wikipedia.org/wiki/Li_Lu	Representative case; verify with filings.
+p_zhang_lei	FOUNDED	org_hillhouse	Hillhouse Investment	2005		https://en.wikipedia.org/wiki/Hillhouse_Investment	Founder.
+p_zhang_lei	MENTORED_BY	p_david_swensen	David Swensen			https://en.wikipedia.org/wiki/Hillhouse_Investment	Yale seed capital link.
+p_duan_yongping	INVESTED_IN	asset_netease	NetEase	2002	2004	https://en.wikipedia.org/wiki/Duan_Yongping	Publicly cited case.
+p_duan_yongping	INVESTED_IN	asset_pdd	PDD			https://www.scmp.com/tech/big-tech/article/3293630/pdds-chinese-american-billionaire-investor-duan-yongping-heaps-praise-temu	Public profile case.
+p_rakesh_jhunjhunwala	FOUNDED	org_rare	Rare Enterprises			https://www.forbesindia.com/article/news/rakesh-jhunjhunwala-the-billionaireinvestor-who-lived-on-his-own-terms-and-never-gave-up/78971/1	Firm.
+p_rakesh_jhunjhunwala	INVESTED_IN	asset_titan	Titan Company			https://www.forbesindia.com/article/news/rakesh-jhunjhunwala-the-billionaireinvestor-who-lived-on-his-own-terms-and-never-gave-up/78971/1	Representative holding.
+p_mohnish_pabrai	FOUNDED	org_pabrai	Pabrai Investment Funds	1999		https://en.wikipedia.org/wiki/Mohnish_Pabrai	Firm.
+p_mohnish_pabrai	PARTNERED_WITH	p_guy_spier	Guy Spier			https://en.wikipedia.org/wiki/Guy_Spier	Buffett lunch and friendship.
+p_guy_spier	FOUNDED	org_aquamarine	Aquamarine Capital			https://en.wikipedia.org/wiki/Guy_Spier	Firm.
+p_william_oneil	FOUNDED	org_ibd	Investor's Business Daily	1984		https://en.wikipedia.org/wiki/William_O%27Neil_(businessman)	Research/media platform.
+p_nicolas_darvas	AUTHORED	book_darvas	How I Made $2,000,000 in the Stock Market	1960		https://en.wikipedia.org/wiki/Nicolas_Darvas	Darvas Box.
+p_jesse_livermore	HAS_RESOURCE	book_reminiscences	Reminiscences of a Stock Operator	1923		https://en.wikipedia.org/wiki/Reminiscences_of_a_Stock_Operator	Biography novel.
+p_lin_yuan	LED	org_linyuan	林园投资			https://zh.wikipedia.org/wiki/%E6%9E%97%E5%9B%AD_(%E6%8A%95%E8%B5%84%E4%BA%BA)	Needs primary verification.
+p_dan_bin	FOUNDED	org_oriental_harbor	东方港湾			https://zh.wikipedia.org/wiki/%E4%BD%86%E6%96%8C	Needs primary verification.
+p_feng_liu	WORKED_AT	org_gaoyi	高毅资产			https://zh.wikipedia.org/wiki/%E5%86%AF%E6%9F%B3	Needs primary verification.
+p_walter_schloss	MENTORED_BY	p_benjamin_graham	Benjamin Graham			https://en.wikipedia.org/wiki/Walter_Schloss	Graham-Newman background.
+p_walter_schloss	LED	org_schloss	Walter & Edwin Schloss Associates			https://en.wikipedia.org/wiki/Walter_Schloss	Deep value partnership.
+p_irving_kahn	MENTORED_BY	p_benjamin_graham	Benjamin Graham			https://en.wikipedia.org/wiki/Irving_Kahn	Early Graham assistant/student.
+p_irving_kahn	FOUNDED	org_kahn_brothers	Kahn Brothers			https://en.wikipedia.org/wiki/Irving_Kahn	Family investment firm.
+p_lou_simpson	WORKED_AT	org_geico	GEICO			https://en.wikipedia.org/wiki/Lou_Simpson	GEICO portfolio manager.
+p_lou_simpson	INFLUENCED_BY	p_warren_buffett	Warren Buffett			https://en.wikipedia.org/wiki/Lou_Simpson	Berkshire/GEICO context.
+p_tom_russo	LED	org_gardner_russo	Gardner Russo & Quinn			https://en.wikipedia.org/wiki/Tom_Russo_(investor)	Global value manager.
+p_chuck_akre	FOUNDED	org_akre	Akre Capital Management	1989		https://en.wikipedia.org/wiki/Chuck_Akre	Quality compounding firm.
+p_tom_gayner	LED	org_markel	Markel			https://en.wikipedia.org/wiki/Tom_Gayner	Insurance capital allocator.
+p_prem_watsa	FOUNDED	org_fairfax	Fairfax Financial	1985		https://en.wikipedia.org/wiki/Prem_Watsa	Insurance holding company.
+p_peter_cundill	MANAGED	fund_cundill_value	Cundill Value Fund			https://en.wikipedia.org/wiki/Peter_Cundill	Global value fund.
+p_francis_chou	FOUNDED	org_chou	Chou Associates Management			https://en.wikipedia.org/wiki/Francis_Chou	Canadian value firm.
+p_jean_marie_eveillard	MANAGED	fund_first_eagle_global	First Eagle Global Fund			https://en.wikipedia.org/wiki/Jean-Marie_Eveillard	Global value strategy.
+p_marty_whitman	FOUNDED	org_third_avenue	Third Avenue Management	1986		https://en.wikipedia.org/wiki/Martin_J._Whitman	Safe-and-cheap value firm.
+p_bill_nygren	WORKED_AT	org_oakmark	Oakmark / Harris Associates			https://www.oakmark.com/our-team/bill-nygren/	Oakmark portfolio manager.
+p_mason_hawkins	FOUNDED	org_southeastern	Southeastern Asset Management	1975		https://en.wikipedia.org/wiki/Mason_Hawkins	Longleaf Partners.
+p_donald_yacktman	FOUNDED	org_yacktman	Yacktman Asset Management	1992		https://en.wikipedia.org/wiki/Donald_Yacktman	Value manager.
+p_ron_baron	FOUNDED	org_baron	Baron Capital	1982		https://en.wikipedia.org/wiki/Ron_Baron	Growth manager.
+p_ken_fisher	FOUNDED	org_fisher_investments	Fisher Investments	1979		https://en.wikipedia.org/wiki/Kenneth_Fisher	Investment adviser.
+p_mario_gabelli	FOUNDED	org_gamco	GAMCO Investors	1977		https://en.wikipedia.org/wiki/Mario_Gabelli	PMV/catalyst value.
+p_bill_miller	MANAGED	fund_legg_mason_value	Legg Mason Value Trust			https://en.wikipedia.org/wiki/Bill_Miller_(investor)	15-year S&P streak source.
+p_will_danoff	MANAGED	fund_fidelity_contrafund	Fidelity Contrafund	1990		https://en.wikipedia.org/wiki/Will_Danoff	Longtime manager.
+p_joel_tillinghast	MANAGED	fund_fidelity_low_priced	Fidelity Low-Priced Stock Fund	1989		https://newsroom.morningstar.com/newsroom/news-archive/press-release-details/2003/Morningstar-Announces-Fund-Managers-of-the-Year-for-2002---Fund-Leaders-Prove-Their-Worth-in-Bear-Market/default.aspx	Morningstar 2002 award.
+p_anthony_bolton	MANAGED	fund_fidelity_special_situations	Fidelity Special Situations			https://en.wikipedia.org/wiki/Anthony_Bolton	UK fund manager.
+p_neil_woodford	MANAGED	fund_woodford_equity_income	Woodford Equity Income Fund	2014	2019	https://en.wikipedia.org/wiki/Neil_Woodford	Risk case.
+p_mark_mobius	WORKED_AT	org_templeton	Templeton Emerging Markets			https://en.wikipedia.org/wiki/Mark_Mobius	Emerging markets pioneer.
+p_allan_gray	FOUNDED	org_allan_gray	Allan Gray	1973		https://en.wikipedia.org/wiki/Allan_Gray_(businessman)	South African asset manager.
+p_allan_gray	FOUNDED	org_orbis	Orbis Investment Management	1989		https://en.wikipedia.org/wiki/Allan_Gray_(businessman)	Global value firm.
+p_alvaro_guzman	PARTNERED_WITH	p_francisco_parames	Francisco Garcia Parames			https://newsroom.morningstar.com/newsroom/news-archive/press-release-details/2010/Morningstar-Inc-Announces-Pan-Europe-Fund-Manager-of-the-Year-Award-Winners/default.aspx	Bestinver team.
+p_fernando_bernad	PARTNERED_WITH	p_francisco_parames	Francisco Garcia Parames			https://newsroom.morningstar.com/newsroom/news-archive/press-release-details/2010/Morningstar-Inc-Announces-Pan-Europe-Fund-Manager-of-the-Year-Award-Winners/default.aspx	Bestinver team.
+p_luis_stuhlberger	FOUNDED	org_verde	Verde Asset Management			https://en.wikipedia.org/wiki/Luis_Stuhlberger	Brazil macro fund.
+p_jorge_paulo_lemann	FOUNDED	org_3g	3G Capital	2004		https://en.wikipedia.org/wiki/Jorge_Paulo_Lemann	With Telles and Sicupira.
+p_nicolai_tangen	FOUNDED	org_ako	AKO Capital	2005		https://www.nbim.no/en/about-us/leader-group/leadergroup-persons/nicolai-tangen/	Before NBIM.
+p_nicolai_tangen	LED	org_nbim	Norges Bank Investment Management	2020		https://www.nbim.no/en/about-us/leader-group/leadergroup-persons/nicolai-tangen/	CEO.
+p_yngve_slyngstad	LED	org_nbim	Norges Bank Investment Management	2008	2020	https://en.wikipedia.org/wiki/Yngve_Slyngstad	Former CEO.
+p_jeremy_grantham	FOUNDED	org_gmo	GMO	1977		https://en.wikipedia.org/wiki/Jeremy_Grantham	Asset allocation/value firm.
+p_mohamed_el_erian	WORKED_AT	org_pimco	PIMCO			https://en.wikipedia.org/wiki/Mohamed_A._El-Erian	PIMCO CEO/co-CIO.
+p_bruce_kovner	FOUNDED	org_caxton	Caxton Associates	1983		https://en.wikipedia.org/wiki/Bruce_Kovner	Macro fund.
+p_louis_bacon	FOUNDED	org_moore	Moore Capital Management	1989		https://en.wikipedia.org/wiki/Louis_Bacon	Macro fund.
+p_michael_steinhardt	FOUNDED	org_steinhardt	Steinhardt Partners	1967	1995	https://en.wikipedia.org/wiki/Michael_Steinhardt	Early hedge fund.
+p_kenneth_griffin	FOUNDED	org_citadel	Citadel	1990		https://en.wikipedia.org/wiki/Kenneth_C._Griffin	Multi-strategy hedge fund.
+p_steven_cohen	FOUNDED	org_sac	SAC Capital	1992	2016	https://en.wikipedia.org/wiki/Steven_A._Cohen	Predecessor to Point72.
+p_steven_cohen	FOUNDED	org_point72	Point72	2014		https://en.wikipedia.org/wiki/Steven_A._Cohen	Family office/asset manager.
+p_david_tepper	FOUNDED	org_appaloosa	Appaloosa Management	1993		https://en.wikipedia.org/wiki/David_Tepper	Distressed/macro.
+p_john_paulson	FOUNDED	org_paulson	Paulson & Co.	1994		https://en.wikipedia.org/wiki/John_Paulson	Event-driven hedge fund.
+p_daniel_loeb	FOUNDED	org_third_point	Third Point	1995		https://en.wikipedia.org/wiki/Daniel_S._Loeb	Activist/event-driven.
+p_bill_ackman	FOUNDED	org_pershing_square	Pershing Square Capital Management	2004		https://en.wikipedia.org/wiki/Bill_Ackman	Activist fund.
+p_bill_ackman	ADVERSARY_OF	p_carl_icahn	Carl Icahn			https://en.wikipedia.org/wiki/Bill_Ackman	Herbalife public dispute.
+p_david_einhorn	FOUNDED	org_greenlight	Greenlight Capital	1996		https://en.wikipedia.org/wiki/David_Einhorn_(hedge_fund_manager)	Long-short value.
+p_chase_coleman	MENTORED_BY	p_julian_robertson	Julian Robertson			https://en.wikipedia.org/wiki/Chase_Coleman_III	Tiger Cub.
+p_chase_coleman	FOUNDED	org_tiger_global	Tiger Global Management	2001		https://en.wikipedia.org/wiki/Chase_Coleman_III	Growth investor.
+p_lee_ainslie	MENTORED_BY	p_julian_robertson	Julian Robertson			https://en.wikipedia.org/wiki/Lee_Ainslie	Tiger Cub.
+p_lee_ainslie	FOUNDED	org_maverick	Maverick Capital	1993		https://en.wikipedia.org/wiki/Lee_Ainslie	Long-short equity.
+p_andreas_halvorsen	MENTORED_BY	p_julian_robertson	Julian Robertson			https://en.wikipedia.org/wiki/Andreas_Halvorsen	Tiger Cub.
+p_andreas_halvorsen	FOUNDED	org_viking	Viking Global Investors	1999		https://en.wikipedia.org/wiki/Andreas_Halvorsen	Long-short equity.
+p_stephen_mandel	MENTORED_BY	p_julian_robertson	Julian Robertson			https://en.wikipedia.org/wiki/Stephen_Mandel	Tiger Cub.
+p_stephen_mandel	FOUNDED	org_lone_pine	Lone Pine Capital	1997		https://en.wikipedia.org/wiki/Stephen_Mandel	Long-short growth.
+p_philippe_laffont	MENTORED_BY	p_julian_robertson	Julian Robertson			https://en.wikipedia.org/wiki/Philippe_Laffont	Tiger Cub.
+p_philippe_laffont	FOUNDED	org_coatue	Coatue Management	1999		https://en.wikipedia.org/wiki/Philippe_Laffont	Tech investment firm.
+p_israel_englander	FOUNDED	org_millennium	Millennium Management	1989		https://en.wikipedia.org/wiki/Israel_Englander	Multi-manager platform.
+p_cliff_asness	FOUNDED	org_aqr	AQR Capital Management	1998		https://en.wikipedia.org/wiki/Cliff_Asness	Quant/factor firm.
+p_cliff_asness	INFLUENCED_BY	p_eugene_fama	Eugene Fama			https://en.wikipedia.org/wiki/Cliff_Asness	Academic factor background.
+p_david_shaw	FOUNDED	org_deshaw	D. E. Shaw & Co.	1988		https://en.wikipedia.org/wiki/David_E._Shaw	Quant firm.
+p_peter_brown	LED	org_renaissance	Renaissance Technologies	2010		https://en.wikipedia.org/wiki/Peter_Brown_(businessman)	Co-CEO/CEO role.
+p_robert_mercer	LED	org_renaissance	Renaissance Technologies			https://en.wikipedia.org/wiki/Robert_Mercer	Former co-CEO.
+p_peter_brown	WORKED_WITH	p_robert_mercer	Robert Mercer			https://en.wikipedia.org/wiki/Peter_Brown_(businessman)	IBM/Renaissance connection.
+p_john_overdeck	FOUNDED	org_two_sigma	Two Sigma	2001		https://en.wikipedia.org/wiki/John_Overdeck	Quant firm.
+p_david_siegel_twosigma	FOUNDED	org_two_sigma	Two Sigma	2001		https://en.wikipedia.org/wiki/David_Siegel_(computer_scientist)	Quant firm.
+p_richard_dennis	PARTNERED_WITH	p_william_eckhardt	William Eckhardt			https://en.wikipedia.org/wiki/Richard_Dennis	Turtle Traders experiment.
+p_richard_dennis	MENTORED_NETWORK	org_turtle_traders	Turtle Traders	1983		https://en.wikipedia.org/wiki/Turtle_trading	Trend-following network.
+p_ed_seykota	HAS_RESOURCE	book_market_wizards	Market Wizards			https://en.wikipedia.org/wiki/Ed_Seykota	Interviewee.
+p_larry_hite	FOUNDED	org_mint	Mint Investment Management	1981		https://en.wikipedia.org/wiki/Larry_Hite	Systematic trend following.
+p_linda_raschke	HAS_RESOURCE	book_new_market_wizards	The New Market Wizards			https://en.wikipedia.org/wiki/Linda_Bradford_Raschke	Interviewee.
+p_mark_minervini	HAS_RESOURCE	book_stock_market_wizards	Stock Market Wizards			https://en.wikipedia.org/wiki/Mark_Minervini	Interviewee.
+p_rakesh_damani	FOUNDED	org_dmart	DMart / Avenue Supermarts	2002		https://en.wikipedia.org/wiki/Radhakishan_Damani	Entrepreneur/investor.
+p_raamdeo_agrawal	FOUNDED	org_motilal	Motilal Oswal Financial Services	1987		https://en.wikipedia.org/wiki/Raamdeo_Agrawal	Co-founder.
+p_saurabh_mukherjea	FOUNDED	org_marcellus	Marcellus Investment Managers	2018		https://en.wikipedia.org/wiki/Saurabh_Mukherjea	Indian quality investing.
+p_prashant_jain	FOUNDED	org_3p	3P Investment Managers	2022		https://en.wikipedia.org/wiki/Prashant_Jain	After HDFC AMC.
+p_sankaran_naren	WORKED_AT	org_icici_pru	ICICI Prudential AMC			https://www.icicipruamc.com/about-us/leadership/s-naren	CIO.
+p_masayoshi_son	FOUNDED	org_softbank	SoftBank Group	1981		https://en.wikipedia.org/wiki/Masayoshi_Son	Technology investor.
+p_masayoshi_son	INVESTED_IN	asset_alibaba	Alibaba	2000		https://en.wikipedia.org/wiki/Masayoshi_Son	Representative investment.
+p_neil_shen	FOUNDED	org_hongshan	HongShan / Sequoia China	2005		https://www.forbes.com/lists/midas/	China VC.
+p_neil_shen	INVESTED_IN	asset_meituan	Meituan			https://www.forbes.com/lists/midas/	Representative Midas portfolio.
+p_anna_fang	LED	org_zhenfund	ZhenFund			https://www.forbes.com/midas/	Seed investor.
+p_xu_xiaoping	FOUNDED	org_zhenfund	ZhenFund	2011		https://en.wikipedia.org/wiki/Xu_Xiaoping	Angel fund.
+p_zhu_xiaohu	WORKED_AT	org_gsr	GSR Ventures			https://en.wikipedia.org/wiki/Zhu_Xiaohu	China VC.
+p_kathy_xu	FOUNDED	org_capital_today	Capital Today	2005		https://en.wikipedia.org/wiki/Kathy_Xu	China VC.
+p_alfred_lin	WORKED_AT	org_sequoia	Sequoia Capital			https://www.forbes.com/lists/midas/	VC.
+p_michael_moritz	WORKED_AT	org_sequoia	Sequoia Capital			https://en.wikipedia.org/wiki/Michael_Moritz	VC.
+p_doug_leone	WORKED_AT	org_sequoia	Sequoia Capital			https://forbes.es/listas/721540/lista-forbes-los-principales-inversores-de-capital-riesgo-del-mundo-en-2025/	VC.
+p_roelof_botha	WORKED_AT	org_sequoia	Sequoia Capital			https://forbes.es/listas/721540/lista-forbes-los-principales-inversores-de-capital-riesgo-del-mundo-en-2025/	VC.
+p_john_doerr	WORKED_AT	org_kleiner	Kleiner Perkins			https://en.wikipedia.org/wiki/John_Doerr	VC.
+p_bill_gurley	WORKED_AT	org_benchmark	Benchmark			https://en.wikipedia.org/wiki/Bill_Gurley	VC.
+p_peter_fenton	WORKED_AT	org_benchmark	Benchmark			https://www.forbes.com/midas/	VC.
+p_marc_andreessen	FOUNDED	org_a16z	Andreessen Horowitz	2009		https://en.wikipedia.org/wiki/Marc_Andreessen	VC firm.
+p_ben_horowitz	FOUNDED	org_a16z	Andreessen Horowitz	2009		https://en.wikipedia.org/wiki/Ben_Horowitz	VC firm.
+p_peter_thiel	FOUNDED	org_founders_fund	Founders Fund	2005		https://en.wikipedia.org/wiki/Peter_Thiel	VC firm.
+p_mary_meeker	FOUNDED	org_bond	BOND	2018		https://forbes.es/listas/721540/lista-forbes-los-principales-inversores-de-capital-riesgo-del-mundo-en-2025/	Growth VC.
+p_fred_wilson	FOUNDED	org_usv	Union Square Ventures	2003		https://en.wikipedia.org/wiki/Fred_Wilson_(financier)	Network thesis VC.
+p_jim_goetz	WORKED_AT	org_sequoia	Sequoia Capital			https://en.wikipedia.org/wiki/Jim_Goetz	WhatsApp investor.
+p_chris_sacca	FOUNDED	org_lowercase	Lowercase Capital	2010		https://en.wikipedia.org/wiki/Chris_Sacca	Early Twitter/Uber investor.
+p_yuri_milner	FOUNDED	org_dst	DST Global	2009		https://en.wikipedia.org/wiki/Yuri_Milner	Late-stage internet investor.
+p_lee_fixel	FOUNDED	org_addition	Addition	2020		https://www.forbes.com/midas/	Growth equity.
+p_kirsten_green	FOUNDED	org_forerunner	Forerunner Ventures	2010		https://www.forbes.com/midas/	Consumer VC.
+p_aileen_lee	FOUNDED	org_cowboy	Cowboy Ventures	2012		https://en.wikipedia.org/wiki/Aileen_Lee	Seed VC.
+p_kai_fu_lee	FOUNDED	org_sinovation	Sinovation Ventures	2009		https://en.wikipedia.org/wiki/Kai-Fu_Lee	AI/China VC.
+p_wang_yawei	FOUNDED	org_qianhe	千合资本			https://zh.wikipedia.org/wiki/%E7%8E%8B%E4%BA%9A%E4%BC%9F	China private fund.
+p_qiu_guolu	FOUNDED	org_gaoyi	高毅资产	2013		https://baike.baidu.com/item/%E9%82%B1%E5%9B%BD%E9%B9%AD	China private fund platform.
+p_qiu_guolu	WORKED_WITH	p_feng_liu	冯柳			https://baike.baidu.com/item/%E9%82%B1%E5%9B%BD%E9%B9%AD	Gao Yi network.
+p_qiu_guolu	WORKED_WITH	p_deng_xiaofeng	邓晓峰			https://baike.baidu.com/item/%E9%82%B1%E5%9B%BD%E9%B9%AD	Gao Yi network.
+p_deng_xiaofeng	WORKED_AT	org_gaoyi	高毅资产			https://baike.baidu.com/item/%E9%82%93%E6%99%93%E5%B3%B0	China private fund.
+p_zhang_kun	WORKED_AT	org_efund	易方达基金			https://baike.baidu.com/item/%E5%BC%A0%E5%9D%A4/22645932	Chinese mutual-fund manager.
+p_zhu_shaoxing	WORKED_AT	org_fullgoal	富国基金			https://baike.baidu.com/item/%E6%9C%B1%E5%B0%91%E9%86%92	Long-tenured China mutual-fund manager.
+p_xie_zhiyu	WORKED_AT	org_aegon_industrial	兴证全球基金			https://baike.baidu.com/item/%E8%B0%A2%E6%B2%BB%E5%AE%87	China mutual-fund manager.
+p_fu_pengbo	FOUNDED	org_ruiyuan	睿远基金	2018		https://baike.baidu.com/item/%E5%82%85%E9%B9%8F%E5%8D%9A	Co-founder/manager.
+p_chen_guangming	FOUNDED	org_ruiyuan	睿远基金	2018		https://baike.baidu.com/item/%E9%99%88%E5%85%89%E6%98%8E/6085887	Founder.
+p_dong_chengfei	WORKED_AT	org_xingquan	兴证全球基金			https://baike.baidu.com/item/%E8%91%A3%E6%89%BF%E9%9D%9E	Former star manager.
+p_wang_guobin	FOUNDED	org_quanguo	泉果基金			https://baike.baidu.com/item/%E7%8E%8B%E5%9B%BD%E6%96%8C/23036622	Chinese asset-management founder.
+p_zhao_danyang	FOUNDED	org_pureheart	赤子之心资本			https://zh.wikipedia.org/wiki/%E8%B5%B5%E4%B8%B9%E9%98%B3	Chinese private-fund pioneer.
+p_qiu_guogen	FOUNDED	org_chongyang	重阳投资			https://baike.baidu.com/item/%E8%A3%98%E5%9B%BD%E6%A0%B9	Chinese private fund.
+p_ge_weidong	FOUNDED	org_chaos	混沌投资			https://baike.baidu.com/item/%E8%91%9B%E5%8D%AB%E4%B8%9C	Chinese futures/private investing.
+p_shan_weijian	LED	org_pag	PAG			https://en.wikipedia.org/wiki/Shan_Weijian	Asia PE.
+p_henry_kravis	FOUNDED	org_kkr	KKR	1976		https://en.wikipedia.org/wiki/Henry_Kravis	Private equity.
+p_kkr_george_roberts	FOUNDED	org_kkr	KKR	1976		https://en.wikipedia.org/wiki/George_R._Roberts	Private equity.
+p_stephen_schwarzman	FOUNDED	org_blackstone	Blackstone	1985		https://en.wikipedia.org/wiki/Stephen_A._Schwarzman	Alternatives.
+p_david_rubenstein	FOUNDED	org_carlyle	Carlyle Group	1987		https://en.wikipedia.org/wiki/David_Rubenstein	Private equity.
+p_leon_black	FOUNDED	org_apollo	Apollo Global Management	1990		https://en.wikipedia.org/wiki/Leon_Black	Private equity/credit.
+p_larry_fink	FOUNDED	org_blackrock	BlackRock	1988		https://en.wikipedia.org/wiki/Larry_Fink	Asset management.
+p_abigail_johnson	LED	org_fidelity	Fidelity Investments	2014		https://en.wikipedia.org/wiki/Abigail_Johnson	Asset management leader.
+p_tobias_carlisle	FOUNDED	org_acquirers	Acquirers Funds			https://en.wikipedia.org/wiki/Tobias_Carlisle	Quantitative deep value.
+p_michael_mauboussin	HAS_RESOURCE	book_expectations_investing	Expectations Investing			https://en.wikipedia.org/wiki/Michael_Mauboussin	Investment research.
+p_aswath_damodaran	HAS_RESOURCE	dataset_damodaran	Damodaran valuation datasets			https://en.wikipedia.org/wiki/Aswath_Damodaran	Valuation education.
+p_john_neff	MANAGED	fund_windsor	Vanguard Windsor Fund			https://en.wikipedia.org/wiki/John_Neff	Value fund.
+p_richard_chandler	PARTNERED_WITH	p_christopher_chandler	Christopher Chandler			https://en.wikipedia.org/wiki/Richard_Chandler_(businessman)	Sovereign Global.
+p_christopher_chandler	PARTNERED_WITH	p_richard_chandler	Richard Chandler			https://en.wikipedia.org/wiki/Christopher_Chandler	Sovereign Global.
+p_wilbur_ross	FOUNDED	org_wl_ross	WL Ross & Co.	2000		https://en.wikipedia.org/wiki/Wilbur_Ross	Distressed investing.
+p_sam_zell	FOUNDED	org_egi	Equity Group Investments	1968		https://en.wikipedia.org/wiki/Sam_Zell	Real estate/distress.
+p_joe_lonsdale	FOUNDED	org_8vc	8VC	2015		https://8vc.com/team/joe-lonsdale	Venture firm; verify exact founding chronology for graph finalization.
+p_joe_lonsdale	FOUNDED	org_formation_8	Formation 8	2011		https://8vc.com/team/joe-lonsdale	Prior venture firm.
+p_joe_lonsdale	COFOUNDED	asset_palantir	Palantir Technologies	2003		https://8vc.com/team/joe-lonsdale	Representative company-building case.
+p_joe_lonsdale	COFOUNDED	asset_addepar	Addepar	2009		https://8vc.com/team/joe-lonsdale	Representative fintech company.
+p_joe_lonsdale	COFOUNDED	asset_opengov	OpenGov	2012		https://8vc.com/team/joe-lonsdale	Representative govtech company.
+p_paul_graham	FOUNDED	org_ycombinator	Y Combinator	2005		https://www.paulgraham.com/bio.html?viewfullsite=1	Seed accelerator and capital platform.
+p_paul_graham	COFOUNDED	asset_viaweb	Viaweb	1995	1998	https://www.paulgraham.com/bio.html?viewfullsite=1	Startup later sold to Yahoo.
+p_paul_graham	AUTHORED	resource_paul_graham_essays	Paul Graham Essays			https://www.paulgraham.com/articles.html	Investment/startup writing corpus.
+p_paul_graham	ASSOCIATED_WITH	asset_airbnb	Airbnb			https://www.paulgraham.com/bio.html?viewfullsite=1	YC representative company.
+p_paul_graham	ASSOCIATED_WITH	asset_dropbox	Dropbox			https://www.paulgraham.com/bio.html?viewfullsite=1	YC representative company.
+p_paul_graham	ASSOCIATED_WITH	asset_stripe	Stripe			https://www.paulgraham.com/bio.html?viewfullsite=1	YC representative company.
+p_paul_graham	ASSOCIATED_WITH	asset_reddit	Reddit			https://www.paulgraham.com/bio.html?viewfullsite=1	YC representative company.
+p_alfred_winslow_jones	FOUNDED	org_aw_jones	A. W. Jones & Co.	1949		https://en.wikipedia.org/wiki/Alfred_Winslow_Jones	First modern hedge fund structure.
+p_alfred_winslow_jones	HAS_RESOURCE	resource_hedge_fund_history	Hedge fund history			https://www.fa-mag.com/news/hedge-fund-history--the-golden-age-of-hedge-funds-6346.html	Historical source.
+p_chris_rokos	FOUNDED	org_rokos_capital	Rokos Capital Management	2015		https://www.chathamhouse.org/about-us/our-people/chris-rokos	Founder and CIO.
+p_chris_rokos	WORKED_AT	org_brevan_howard	Brevan Howard Asset Management			https://www.chathamhouse.org/about-us/our-people/chris-rokos	Former founding partner.
+p_larry_robbins	FOUNDED	org_glenview	Glenview Capital Management	2000		https://www.forbes.com/profile/larry-robbins/	Founder and CEO.
+p_nancy_zimmerman	FOUNDED	org_bracebridge	Bracebridge Capital	1994		https://en.wikipedia.org/wiki/Nancy_Zimmerman	Co-founder.
+p_ann_lamont	FOUNDED	org_oak_hcft	Oak HC/FT	2014		https://www.oakhcft.com/team-members/annie-lamont	Co-founder and managing partner.
+p_ann_lamont	WORKED_AT	org_oak_investment	Oak Investment Partners	1982	2014	https://www.mckinsey.com/industries/healthcare/our-insights/the-shift-to-virtual-and-home-care-an-interview-with-annie-lamont	Prior venture platform.
+p_eugene_kleiner	FOUNDED	org_kleiner_perkins	Kleiner Perkins	1972		https://www.kleinerperkins.com/our-history	Co-founder.
+p_eugene_kleiner	FOUNDED	org_fairchild	Fairchild Semiconductor	1957		https://en.wikipedia.org/wiki/Eugene_Kleiner	Traitorous Eight company.
+p_garry_tan	LED	org_ycombinator	Y Combinator	2023		https://www.ycombinator.com/people/garry-tan	CEO and president.
+p_garry_tan	FOUNDED	org_initialized	Initialized Capital	2012		https://techcrunch.com/2022/08/29/garry-tan-is-the-next-president-and-ceo-of-y-combinator/	Co-founder.
+p_garry_tan	COFOUNDED	asset_posterous	Posterous	2008	2012	https://www.ycombinator.com/people/garry-tan	Startup acquired by Twitter.
+p_paul_singer	FOUNDED	org_elliott_management	Elliott Management	1977		https://www.elliottmgmt.com/who-we-are/paul-singer/	Founder.
+p_paul_singer	LED	org_elliott_management	Elliott Management			https://www.elliottmgmt.com/who-we-are/paul-singer/	President, co-CEO and co-CIO.
+p_barry_rosenstein	FOUNDED	org_jana_partners	JANA Partners	2001		https://www.janapartners.com/leadership/Barry%20Rosenstein	Founder.
+p_barry_rosenstein	LED	org_jana_partners	JANA Partners			https://www.janapartners.com/leadership/Barry%20Rosenstein	Managing partner.
+p_nir_bar_dea	LED	org_bridgewater	Bridgewater Associates			https://www.bridgewater.com/people/nir-bar-dea	CEO.
+p_nir_bar_dea	HAS_RESOURCE	r_nir_bar_dea_bloomberg	CEO Nir Bar Dea Bloomberg Invest interview			https://www.bridgewater.com/in-the-news/ceo-nir-bar-dea-joins-bloomberg-invest-to-discuss-global-paradigm-shifts-and-bridgewaters-playbook	Interview/event source.
+p_jim_breyer	FOUNDED	org_breyer_capital	Breyer Capital	2006		https://breyercapital.com/jim-breyer/	Founder and CEO.
+p_jim_breyer	WORKED_AT	org_accel	Accel Partners			https://en.wikipedia.org/wiki/Jim_Breyer	Former Accel partner.
+p_jim_breyer	INVESTED_IN	asset_facebook	Facebook			https://en.wikipedia.org/wiki/Jim_Breyer	Representative venture investment.
+p_alexis_ohanian	FOUNDED	org_seven_seven_six	Seven Seven Six	2020		https://sevensevensix.com/team/1	Founder.
+p_alexis_ohanian	COFOUNDED	asset_reddit	Reddit	2005		https://en.wikipedia.org/wiki/Alexis_Ohanian	Co-founder.
+p_alexis_ohanian	COFOUNDED	org_initialized	Initialized Capital	2011		https://sevensevensix.com/team/1	Co-founder.
+p_andrew_hall	FOUNDED	org_astenbeck	Astenbeck Capital Management	2008	2017	https://en.wikipedia.org/wiki/Andrew_Hall_(hedge_fund_manager)	Founded/led Astenbeck; main fund later closed.
+p_andrew_hall	WORKED_AT	org_phibro	Phibro	1982		https://en.wikipedia.org/wiki/Andrew_Hall_(hedge_fund_manager)	Commodities leadership.
+p_greg_coffey	FOUNDED	org_kirkoswald	Kirkoswald Capital Partners			https://www.kirkoswald.com/who-we-are	Founder/CIO context.
+p_greg_coffey	WORKED_AT	org_glg_partners	GLG Partners			https://en.wikipedia.org/wiki/Greg_Coffey	Former GLG trader.
+p_greg_coffey	WORKED_AT	org_moore_capital	Moore Capital Management	2008	2012	https://en.wikipedia.org/wiki/Greg_Coffey	Former Moore Europe co-CIO.
+p_nicola_horlick	FOUNDED	org_moneyandco	Money&Co			https://www.nicolahorlick.co.uk/	Founder/CEO context.
+p_nicola_horlick	FOUNDED	org_bramdean	Bramdean Asset Management	2005		https://en.wikipedia.org/wiki/Nicola_Horlick	Founder.
+p_nicola_horlick	WORKED_AT	org_morgan_grenfell	Morgan Grenfell Asset Management	1991	1997	https://en.wikipedia.org/wiki/Nicola_Horlick	Managing director of UK investment business.
+p_tao_li	FOUNDED	org_teng_yue	Teng Yue Partners	2011		https://tengyuepartners.com/tao-li/	Founder/managing partner.
+p_tao_li	LED	org_teng_yue	Teng Yue Partners			https://tengyuepartners.com/about-us/	Asia equity investment firm.
+p_daniel_zwirn	FOUNDED	org_arena_investors	Arena Investors	2015		https://www.arenaco.com/team/daniel-zwirn/	Co-founder.
+p_daniel_zwirn	LED	org_arena_investors	Arena Investors			https://www.arenaco.com/newsroom/	CEO/CIO investment commentary source.
+p_bryan_rosenblatt	WORKED_AT	org_craft_ventures	Craft Ventures			https://www.craftventures.com/team/bryan-rosenblatt	Venture partner.
+p_bryan_rosenblatt	FOUNDED	org_riverside_ventures	Riverside Ventures	2017		https://www.craftventures.com/team/bryan-rosenblatt	Founded Riverside Ventures.
+p_joanne_wilson	FOUNDED	org_gotham_gal_ventures	Gotham Gal Ventures			https://gothamgal.com/about-gothamgal/	Angel-investing platform.
+p_joanne_wilson	INVESTED_IN	asset_food52	Food52			https://gothamgal.com/about-gothamgal/	Representative portfolio company listed by official profile.
+p_jewel_burks_solomon	LED	org_collab_capital	Collab Capital			https://www.jewelmelanie.com/	Managing partner.
+p_jewel_burks_solomon	FOUNDED	asset_partpic	Partpic	2013	2016	https://www.jewelmelanie.com/	Founder/CEO; acquired by Amazon.
+p_sitar_teli	LED	org_connect_ventures	Connect Ventures			https://www.connectventures.co/team-members/sitar-teli	Managing partner.
+p_sitar_teli	INVESTED_IN	asset_soundcloud	SoundCloud			https://www.connectventures.co/team-members/sitar-teli	Led Series A while at Doughty Hanson Technology Ventures.
+p_wally_wang	FOUNDED	org_scale_asia_ventures	Scale Asia Ventures			https://www.sav.vc/team/wally-wang	Founding managing partner.
+p_wally_wang	WORKED_AT	org_fosun	Fosun International			https://www.sav.vc/team/wally-wang	Previously led U.S. tech investments.
+p_vikram_chachra	LED	org_8i_ventures	8i Ventures			https://www.8ivc.com/team	General Partner and CIO.
+p_vikram_chachra	INVESTED_IN	asset_slice	Slice			https://www.8ivc.com/	Representative 8i portfolio/company relationship.
+p_bruce_gibney	WORKED_AT	org_clarium	Clarium Capital	2002	2008	https://en.wikipedia.org/wiki/Bruce_Gibney	Worked for Peter Thiel's hedge fund.
+p_bruce_gibney	WORKED_AT	org_founders_fund	Founders Fund	2008	2012	https://techcrunch.com/2012/12/11/founders-fund-bruce-gibney/	Former partner.
+p_ethan_cho	LED	org_theventures	TheVentures			https://www.ventureoracle.kr/concepts/ai-native-vc	Chief Investment Officer.
+p_ethan_cho	AUTHORED	resource_ethan_cho_ai_native	AI Native VC			https://www.ventureoracle.kr/concepts/ai-native-vc	Investment process essay.
+p_ian_wace	FOUNDED	org_marshall_wace	Marshall Wace	1997		https://www.mwam.com/about-us/	Co-founder.
+p_ian_wace	LED	org_marshall_wace	Marshall Wace			https://en.wikipedia.org/wiki/Ian_Wace	CEO/chief risk officer.
+p_james_dinan	FOUNDED	org_york_capital	York Capital Management	1991		https://www.cnbc.com/2010/05/19/hedge-fund-ceo-were-safe-from-regulationfor-now.html	Founder/chairman/CEO.
+p_james_dinan	HAS_RESOURCE	r_james_dinan_cnbc_rules	3 investing rules CNBC interview			https://www.cnbc.com/2014/03/06/3-stocks-3-investing-rules-from-a-billionaire.html	Investment-style interview.
+p_jeffrey_w_ubben	FOUNDED	org_valueact	ValueAct Capital	2000		https://www.prnewswire.com/news-releases/valueact-capital-founder-jeff-ubben-to-retire-to-launch-inclusive-capital-partners-301082555.html	Founder.
+p_jeffrey_w_ubben	FOUNDED	org_inclusive_capital	Inclusive Capital Partners	2020		https://www.prnewswire.com/news-releases/valueact-capital-founder-jeff-ubben-to-retire-to-launch-inclusive-capital-partners-301082555.html	New venture after ValueAct.
+p_ole_andreas_halvorsen	FOUNDED	org_viking_global	Viking Global Investors	1999		https://en.wikipedia.org/wiki/Ole_Andreas_Halvorsen	Co-founder.
+p_ole_andreas_halvorsen	WORKED_AT	org_tiger_management	Tiger Management			https://en.wikipedia.org/wiki/Ole_Andreas_Halvorsen	Tiger Cub background.
+p_paul_marshall	FOUNDED	org_marshall_wace	Marshall Wace	1997		https://www.mwam.com/about-us/	Co-founder.
+p_paul_marshall	LED	org_marshall_wace	Marshall Wace			https://en.wikipedia.org/wiki/Marshall_Wace	Chairman/CIO.
+p_robert_citrone	FOUNDED	org_discovery_capital	Discovery Capital Management	1999		https://milkeninstitute.org/events/global-investors-symposium-mexico-city-2024/speakers/rob-citrone	Founder.
+p_robert_citrone	WORKED_AT	org_tiger_management	Tiger Management			https://en.wikipedia.org/wiki/Robert_Citrone	Tiger Management alumni context.
+p_ewan_kirk	FOUNDED	org_cantab_capital	Cantab Capital Partners	2006		https://en.wikipedia.org/wiki/Ewan_Kirk	Founder.
+p_ewan_kirk	WORKED_AT	org_gam_systematic	GAM Systematic	2016	2021	https://en.wikipedia.org/wiki/Ewan_Kirk	Cantab became part of GAM Systematic.
+p_bill_maris	FOUNDED	org_google_ventures	Google Ventures / GV	2009		https://www.s32.com/team/bill-maris	Founder/former CEO.
+p_bill_maris	FOUNDED	org_s32	S32	2017		https://www.s32.com/team/bill-maris	Founder.
+p_liang_wenfeng	FOUNDED	org_highflyer_quant	High-Flyer Quant	2015		https://www.highflyerquantum.com/	Co-founder.
+p_liang_wenfeng	FOUNDED	org_deepseek	DeepSeek	2023		https://www.forbes.com/profile/liang-wenfeng/	Founder/CEO.
+p_martin_s_schwartz	AUTHORED	book_pit_bull	Pit Bull	1998		https://www.harpercollins.com/products/pit-bull-martin-schwartz	Trading memoir.
+p_martin_s_schwartz	HAS_RESOURCE	r_martin_schwartz_pitbull	Pit Bull book page			https://www.harpercollins.com/products/pit-bull-martin-schwartz	Book source.
+p_adam_sender	FOUNDED	org_exis_capital	Exis Capital Management	1998	2014	https://en.wikipedia.org/wiki/Adam_Sender	Founder; firm later closed.
+p_adam_sender	WORKED_AT	org_sac_capital	SAC Capital Advisors			https://en.wikipedia.org/wiki/Adam_Sender	Prior hedge-fund role.
+p_hugh_sloane	FOUNDED	org_sloane_robinson	Sloane Robinson	1993		https://en.wikipedia.org/wiki/Hugh_Sloane	Co-founder.
+p_hugh_sloane	WORKED_AT	org_gt_management	GT Management	1979	1993	https://en.wikipedia.org/wiki/Hugh_Sloane	Prior career.
+p_john_armitage	FOUNDED	org_egerton_capital	Egerton Capital	1994		https://en.wikipedia.org/wiki/John_Armitage_(investor)	Co-founder/CIO.
+p_john_armitage	WORKED_AT	org_morgan_grenfell	Morgan Grenfell Asset Management	1981	1994	https://en.wikipedia.org/wiki/John_Armitage_(investor)	Prior fund-management career.
+p_jeffrey_talpins	FOUNDED	org_element_capital	Element Capital Management	2005		https://www.elementcapital.com/jeffrey-talpins	Founder.
+p_jeffrey_talpins	LED	org_element_capital	Element Capital Management			https://www.elementcapital.com/jeffrey-talpins	CEO/CIO.
+p_nathan_anderson	FOUNDED	org_hindenburg_research	Hindenburg Research	2017	2025	https://apnews.com/article/7b15103ccb72779aeb89ec66a5c0e4bc	Founder; shop closed in 2025.
+p_nathan_anderson	ASSOCIATED_WITH	asset_nikola_short_report	Nikola short report	2020		https://apnews.com/article/7b15103ccb72779aeb89ec66a5c0e4bc	Representative activist short case.
+p_nicholas_roditi	WORKED_AT	org_soros_fund_management	Soros Fund Management			https://en.wikipedia.org/wiki/Nicholas_Roditi	Soros-related hedge-fund manager.
+p_nicholas_roditi	MANAGED	fund_quota	Quota Fund			https://en.wikipedia.org/wiki/Nicholas_Roditi	Hedge-fund role requiring further source strengthening.
+p_remy_w_trafelet	FOUNDED	org_trafelet_capital	Trafelet Capital Management	1999		https://en.wikipedia.org/wiki/Remy_W._Trafelet	Founder.
+p_remy_w_trafelet	LED	org_trafelet_company	Trafelet & Company			https://www.sec.gov/Archives/edgar/data/1387672/000092963814000230/trafelet_cbanks-amend2.htm	Investment firm/filing context.
+p_russell_abrams	FOUNDED	org_titan_capital_group	Titan Capital Group			https://www.forbes.com/sites/nathanvardi/2010/12/08/russell-abrams-hedge-fund-accused-of-fraud-amid-losses-of-70/	Founder; risk context.
+p_russell_abrams	FOUNDED	org_russellcar	Russellcar			https://en.wikipedia.org/wiki/Russell_Abrams	Later entrepreneurial activity.
+p_harvey_mcgrath	LED	org_man_group	Man Group	1990	2007	https://en.wikipedia.org/wiki/Harvey_McGrath	CEO then chairman period.
+p_harvey_mcgrath	FOUNDED	org_revere_capital	Revere Capital Advisors	2008		https://en.wikipedia.org/wiki/Harvey_McGrath	Co-founder.
+p_heath_freeman	LED	org_alden_global	Alden Global Capital			https://en.wikipedia.org/wiki/Alden_Global_Capital	Managing director.
+p_heath_freeman	ASSOCIATED_WITH	org_digital_first_media	Digital First Media			https://en.wikipedia.org/wiki/Alden_Global_Capital	Media holding/ownership context.
+p_bernard_selz	FOUNDED	org_selz_capital	Selz Capital	2004		https://www.hedgefunddb.com/Home/FundDetails/801-73954/SELZ-CAPITAL-LLC	Founder/sole managing member context.
+p_bernard_selz	FOUNDED	org_furman_selz	Furman Selz	1973	1997	https://www.hedgefunddb.com/Home/FundDetails/801-73954/SELZ-CAPITAL-LLC	Co-founded Furman Selz.
+p_charles_murphy	WORKED_AT	org_fairfield_greenwich	Fairfield Greenwich Group			https://en.wikipedia.org/wiki/Charles_Murphy_(hedge_fund_manager)	Madoff feeder-fund context.
+p_charles_murphy	WORKED_AT	org_paulson_co	Paulson & Co.	2009	2017	https://en.wikipedia.org/wiki/Charles_Murphy_(hedge_fund_manager)	Later hedge-fund role.
+p_george_robinson	FOUNDED	org_sloane_robinson	Sloane Robinson	1993		https://en.wikipedia.org/wiki/George_Robinson_(hedge_fund_manager)	Co-founder.
+p_george_robinson	PARTNERED_WITH	p_hugh_sloane	Hugh Sloane	1993		https://en.wikipedia.org/wiki/George_Robinson_(hedge_fund_manager)	Sloane Robinson co-founder.
+p_james_matthews	FOUNDED	org_eden_rock_capital	Eden Rock Capital Management	2001		https://en.wikipedia.org/wiki/James_Matthews_(hedge_fund_manager)	Co-founder/CEO.
+p_james_matthews	WORKED_AT	org_nordic_options	Nordic Options	1997	2001	https://en.wikipedia.org/wiki/James_Matthews_(hedge_fund_manager)	Prior equity-options trading role.
+p_julien_balkany	FOUNDED	org_nanes_balkany	Nanes Balkany Partners	2008		https://www.carriedin.com/activist-investors/nanes-balkany-partners/	Co-founder/managing partner.
+p_julien_balkany	LED	org_panoro_energy	Panoro Energy			https://en.wikipedia.org/wiki/Julien_Balkany	Chairman context.
+p_oliver_marti	LED	org_cci_healthcare	CCI Healthcare	2001	2017	https://thehedgefundjournal.com/cci-healthcare-marks-15-years/	Portfolio manager/strategy lead.
+p_oliver_marti	FOUNDED	org_akera_capital	Akera Capital	2018		https://en.wikipedia.org/wiki/Oliver_Marti	Founder.
+p_patrick_degorce	FOUNDED	org_tci	The Children's Investment Fund Management	2003	2009	https://en.wikipedia.org/wiki/Patrick_Degorce	Co-founder.
+p_patrick_degorce	FOUNDED	org_theleme_partners	Theleme Partners	2009		https://fintool.com/app/research/funds/hedge-funds/theleme-partners-llp	Founder/CEO/CIO.
+p_paul_newey	FOUNDED	org_new_wave_ventures	New Wave Ventures	2010		https://nwventures.co.uk/the-team/	Co-founder/member.
+p_paul_newey	FOUNDED	org_ocean_finance	Ocean Finance	1991	2009	https://en.wikipedia.org/wiki/Paul_Newey	Co-founder/CEO.
+p_ryan_lee	LED	org_rodeo_acquisition	Rodeo Acquisition Partners			https://about.me/ryanlee	Managing director; low-confidence source.
+p_ryan_lee	HAS_RESOURCE	r_ryan_lee_about	Ryan Lee about.me profile			https://about.me/ryanlee	Low-confidence profile source.
+p_tim_tacchi	FOUNDED	org_tt_international	TT International	1988		https://thehedgefundjournal.com/interview-d1/	Founder.
+p_tim_tacchi	WORKED_AT	org_fidelity_international	Fidelity International			https://en.wikipedia.org/wiki/Tim_Tacchi	Prior investment director role.
+p_lawrence_goldfarb	FOUNDED	org_lrg_capital	LRG Capital Group			https://en.wikipedia.org/wiki/Lawrence_R._Goldfarb	Founder/CEO context.
+p_david_yong	LED	org_evergreen_group	Evergreen Group Holdings			https://davidyong.asia	Entrepreneur/investor context.
+p_gerald_glasauer	LED	org_falkenstein_forst	Falkenstein Forst			https://falkenstein-forst.de/	Private real-asset investment context.
+p_kristen_faulkner	WORKED_AT	org_threshold_ventures	Threshold Ventures			https://en.wikipedia.org/wiki/Kristen_Faulkner	Prior venture-capital career.
+p_mark_dubowitz	HAS_RESOURCE	r_mark_dubowitz_site	Mark Dubowitz personal site			http://markdubowitz.org//	Boundary source.
+p_moritz_baier_lentz	WORKED_AT	org_lightspeed	Lightspeed Venture Partners			https://gaming.lsvp.com	Gaming venture partner context.
+p_william_saito	FOUNDED	org_intecur	InTecur			https://saitohome.com/ja/	Technology entrepreneur/adviser context.
+p_ertan_enginalev	HAS_RESOURCE	r_ertan_enginalev_site	Ertan Enginalev personal site			https://www.ertan.me/	Low-confidence source.
+p_patrick_horsman	ASSOCIATED_WITH	org_blue_sand_securities	Blue Sand Securities			https://www.patrickhorsman.com	Affiliation from personal profile.
+p_ramon_verastegui	LED	org_kairos_ia	Kairos Investment Advisors			https://www.kairos-ia.com/	Investment firm context.
+p_brian_zhan	HAS_RESOURCE	r_brian_zhan_site	Brian Zhan personal site			https://brianzhan.com/	Low-confidence source.
+p_burak_arik	HAS_RESOURCE	r_burak_arik_site	Burak Arik personal site			https://burakarik.com	Low-confidence source.
+p_chalinda_abeykoon	ASSOCIATED_WITH	org_nventures	nVentures			https://nventures.sg/	Regional venture context.
+p_inmaculada_martinez	HAS_RESOURCE	r_inmaculada_martinez_site	Inmaculada Martinez personal site			http://www.inmaculadamartinez.com/	Boundary venture/advisory source.
+p_jakob_diepenbrock	WORKED_AT	org_discipulus	Discipulus Ventures			https://www.discipulusventures.com/team	Team profile.
+p_jesse_robbins	ASSOCIATED_WITH	org_heavybit	Heavybit			https://jesserobbins.com/	Operator/investor network.
+p_mark_everett_bonham	WORKED_AT	org_mayer_brown	Mayer Brown			https://www.mayerbrown.com/en/people/b/mark-bonham	Private-funds legal/advisory profile.
+p_oleg_mukhanov	WORKED_AT	org_enso_ventures	Enso Ventures	2014		https://en.wikipedia.org/wiki/Oleg_Mukhanov_(business_executive)	Venture role.
+p_peter_saddington	ASSOCIATED_WITH	org_staas_fund	STaaS Fund			https://staas.fund	Crypto/venture source.
+p_robert_tepper	HAS_RESOURCE	r_robert_tepper_blog	Robert Tepper blog			https://votetepper.wordpress.com/	Weak/boundary source.
+p_vitaly_soldatenko	ASSOCIATED_WITH	org_northline	Northline			https://northline.systems/	Private investment/operator source.
+p_james_altucher	FOUNDED	org_formula_capital	Formula Capital			https://en.wikipedia.org/wiki/James_Altucher	Hedge-fund/entrepreneur context.
+p_max_otte	MANAGED	fund_pi_global_value	PI Global Value Fund			https://en.wikipedia.org/wiki/Max_Otte	Fund-management context.
+p_florian_homm	LED	org_absolute_capital	Absolute Capital Management			https://en.wikipedia.org/wiki/Florian_Homm	Risk-case hedge-fund context.
+p_joi_ito	FOUNDED	org_neoteny_labs	Neoteny Labs			https://en.wikipedia.org/wiki/Joi_Ito	Venture/investment platform.
+p_bill_hwang	FOUNDED	org_archegos	Archegos Capital Management	2013	2021	https://en.wikipedia.org/wiki/Bill_Hwang	Family-office collapse risk case.
+p_himayani_puri	ASSOCIATED_WITH	org_first_manhattan	雷曼兄弟; First Manhattan			https://firstmanhattan.com/team/himayani-puri	Bulk source queue association; verify exact role later.
+p_alex_van_someren	ASSOCIATED_WITH	org_amadeus_capital_partners	艾康電腦; Amadeus Capital Partners			https://en.wikipedia.org/wiki/Alex_van_Someren	Bulk source queue association; verify exact role later.
+p_chamath_palihapitiya	ASSOCIATED_WITH	org_q355_social_capital	Q355; Social Capital			https://en.wikipedia.org/wiki/Chamath_Palihapitiya	Bulk source queue association; verify exact role later.
+p_chase_koch	ASSOCIATED_WITH	org_koch_agronomic_services_united_states_koch_disru	Koch Agronomic Services (United States); Koch Disruptive Technologies; Koch Fertilizer; Koch Equity Development			https://en.wikipedia.org/wiki/Chase_Koch	Bulk source queue association; verify exact role later.
+p_david_hornik	ASSOCIATED_WITH	org_august_capital	August Capital			https://en.wikipedia.org/wiki/David_Hornik	Bulk source queue association; verify exact role later.
+p_douglas_leone	ASSOCIATED_WITH	org_unknown	紅杉資本			https://en.wikipedia.org/wiki/Douglas_Leone	Bulk source queue association; verify exact role later.
+p_evelyn_berezin	ASSOCIATED_WITH	org_redactron_corporation_electronic_computer_corpor	巴勒斯; Redactron Corporation; Electronic Computer Corporation			https://en.wikipedia.org/wiki/Evelyn_Berezin	Bulk source queue association; verify exact role later.
+p_george_kurtz	ASSOCIATED_WITH	org_crowdstrike_yl_ventures	CrowdStrike; YL Ventures			https://en.wikipedia.org/wiki/George_Kurtz	Bulk source queue association; verify exact role later.
+p_marie_ekeland	ASSOCIATED_WITH	org_unknown	约翰·皮尔庞特·摩根			https://en.wikipedia.org/wiki/Marie_Ekeland	Bulk source queue association; verify exact role later.
+p_mike_solana	ASSOCIATED_WITH	org_unknown	企鹅出版集团; 创始人基金; 法勒、斯特勞斯和吉魯			https://en.wikipedia.org/wiki/Mike_Solana	Bulk source queue association; verify exact role later.
+p_peter_levine	ASSOCIATED_WITH	org_mit_netlify	麻省理工學院; MIT斯隆管理学院; 安德森霍洛維茨基金; Netlify			https://en.wikipedia.org/wiki/Peter_J._Levine	Bulk source queue association; verify exact role later.
+p_risto_siilasmaa	ASSOCIATED_WITH	org_f_secure_withsecure	F-Secure; WithSecure			https://en.wikipedia.org/wiki/Risto_Siilasmaa	Bulk source queue association; verify exact role later.
+p_s_somasegar	ASSOCIATED_WITH	org_madrona_venture_group	微軟; Madrona Venture Group			https://en.wikipedia.org/wiki/Sivaramakichenane_Somasegar	Bulk source queue association; verify exact role later.
+p_scott_hassan	ASSOCIATED_WITH	org_google_willow_garage_egroups_stanford_digital_li	Google; 亞歷山網路; Willow Garage; eGroups; Stanford Digital Library Project			https://en.wikipedia.org/wiki/Scott_Hassan	Bulk source queue association; verify exact role later.
+p_shaun_maguire	ASSOCIATED_WITH	org_ventures	紅杉資本; Ventures			https://en.wikipedia.org/wiki/Shaun_Maguire	Bulk source queue association; verify exact role later.
+p_shivon_zilis	ASSOCIATED_WITH	org_ibm_neuralink	IBM; 特斯拉公司; Neuralink			https://en.wikipedia.org/wiki/Shivon_Zilis	Bulk source queue association; verify exact role later.
+p_solina_chau	ASSOCIATED_WITH	org_tom	TOM在线; 長江企業控股			https://en.wikipedia.org/wiki/Solina_Chau	Bulk source queue association; verify exact role later.
+p_sonja_hoel_perkins	ASSOCIATED_WITH	org_menlo_ventures_ta_associates	Menlo Ventures; TA Associates			https://en.wikipedia.org/wiki/Sonja_Hoel_Perkins	Bulk source queue association; verify exact role later.
+p_sriram_krishnan	ASSOCIATED_WITH	org_meta_twitter_x	Meta; 微軟; Twitter公司; 安德森霍洛維茨基金; 白宫办公厅; X公司			https://en.wikipedia.org/wiki/Sriram_Krishnan	Bulk source queue association; verify exact role later.
+p_eileen_rominger	ASSOCIATED_WITH	org_unknown	高盛			https://en.wikipedia.org/wiki/Eileen_Rominger	Bulk source queue association; verify exact role later.
+p_paul_glazer	ASSOCIATED_WITH	org_glazer_capital	Glazer Capital			https://www.wikidata.org/wiki/Q128632255	Bulk source queue association; verify exact role later.
+p_philip_may	ASSOCIATED_WITH	org_unknown	德意志银行; 資本集團; 巴克萊資本			https://en.wikipedia.org/wiki/Philip_May	Bulk source queue association; verify exact role later.
+p_yizhong_chan	ASSOCIATED_WITH	org_andaz_private_investments	Andaz Private Investments			https://www.wikidata.org/wiki/Q41223765	Bulk source queue association; verify exact role later.
+p_bill_gates	ASSOCIATED_WITH	org_unknown	比尔及梅琳达·盖茨基金会			http://www.thegatesnotes.com/	Bulk source queue association; verify exact role later.
+p_carlos_slim	ASSOCIATED_WITH	org_unknown	美洲電信; 卡蘇集團; 墨西哥電信			http://www.carlosslim.com	Bulk source queue association; verify exact role later.
+p_dmitry_balyasny	ASSOCIATED_WITH	org_balyasny_asset_management	Balyasny Asset Management			https://www.bamfunds.com/about-us/leadership/dmitry-balyasny	Bulk source queue association; verify exact role later.
+p_fernando_de_leon	ASSOCIATED_WITH	org_leon_capital_group	Leon Capital Group			https://leoncapitalgroup.com/fernando-de-leon/	Bulk source queue association; verify exact role later.
+p_greg_brockman	ASSOCIATED_WITH	org_stripe	Stripe; 開放人工智能			https://gregbrockman.com/	Bulk source queue association; verify exact role later.
+p_greg_jensen	ASSOCIATED_WITH	org_unknown	橋水基金			https://www.bridgewater.com/people/greg-jensen	Bulk source queue association; verify exact role later.
+p_jacob_wohl	ASSOCIATED_WITH	org_the_gateway_pundit	The Gateway Pundit			https://jacobwohl.org/	Bulk source queue association; verify exact role later.
+p_konstantin_malofeyev	ASSOCIATED_WITH	org_marshall_capital_partners	Marshall Capital Partners			http://tsgg.ru	Bulk source queue association; verify exact role later.
+p_kristofer_madu	ASSOCIATED_WITH	org_unknown	德州太平洋集團			https://kristofermadu.com	Bulk source queue association; verify exact role later.
+p_bruce_flatt	ASSOCIATED_WITH	org_unknown	布魯克菲爾德資產管理			https://www.brookfield.com	Bulk source queue association; verify exact role later.
+p_chris_hohn	ASSOCIATED_WITH	org_unknown	安佰深集團			https://en.wikipedia.org/wiki/Chris_Hohn	Bulk source queue association; verify exact role later.
+p_ed_sim	ASSOCIATED_WITH	org_boldstart_ventures	Boldstart Ventures			https://edsim.net	Bulk source queue association; verify exact role later.
+p_katie_haun	ASSOCIATED_WITH	org_haun_ventures	Haun Ventures			https://www.haun.co/team/katie-haun	P1 boundary association; verify exact role later.
+p_mark_cuban	ASSOCIATED_WITH	org_private_investments_shark_tank	Private investments; Shark Tank			https://blogmaverick.com	P1 boundary association; verify exact role later.
+p_mark_warner	ASSOCIATED_WITH	org_columbia_capital	Columbia Capital			https://www.warner.senate.gov/public/	P1 boundary association; verify exact role later.
+p_ronald_cohen	ASSOCIATED_WITH	org_apax_partners_bridges_ventures	Apax Partners; Bridges Ventures			http://www.ronaldcohen.org/	P1 boundary association; verify exact role later.
+p_scott_hartley	ASSOCIATED_WITH	org_two_culture_capital	Two Culture Capital			http://www.hartleyglobal.com/	P1 boundary association; verify exact role later.
+p_simon_acland	ASSOCIATED_WITH	org_quester_green_angel_syndicate	Quester; Green Angel Syndicate			http://www.simonacland.com	P1 boundary association; verify exact role later.
+p_daniel_lacalle	ASSOCIATED_WITH	org_tressis_pimco_abn_amro	Tressis; PIMCO; ABN AMRO			https://dlacalle.com	P1 boundary association; verify exact role later.
+p_jacob_rees_mogg	ASSOCIATED_WITH	org_somerset_capital_management	Somerset Capital Management			http://www.jacobreesmogg.com/	P1 boundary association; verify exact role later.
+p_neil_barsky	ASSOCIATED_WITH	org_alson_capital_partners	Alson Capital Partners			https://en.wikipedia.org/wiki/Neil_Barsky	P1 boundary association; verify exact role later.
+p_stanley_fink_baron_fink	ASSOCIATED_WITH	org_man_group	Man Group			https://en.wikipedia.org/wiki/Stanley_Fink,_Baron_Fink	P1 boundary association; verify exact role later.
+p_avid_larizadeh_duggan	ASSOCIATED_WITH	org_gv_kobalt	GV; Kobalt			https://en.wikipedia.org/wiki/Avid_Larizadeh_Duggan	P1 boundary association; verify exact role later.
+p_blake_masters	ASSOCIATED_WITH	org_thiel_capital	Thiel Capital			https://en.wikipedia.org/wiki/Blake_Masters	P1 boundary association; verify exact role later.
+p_irene_aldridge	ASSOCIATED_WITH	org_able_alpha_trading	Able Alpha Trading			https://www.irenealdridge.com/	P1 boundary association; verify exact role later.
+p_george_noble	ASSOCIATED_WITH	org_fidelity_investments	Fidelity Investments				P1 boundary association; verify exact role later.
+p_jeffrey_gundlach	NEEDS_RESEARCH	topic_performance_cases_quotes	Performance, cases and quotes			https://en.wikipedia.org/wiki/Jeffrey_Gundlach	Seed priority promotion requires deeper verification.
+p_daniel_iversen	NEEDS_RESEARCH	topic_performance_cases_quotes	Performance, cases and quotes			https://www.pimco.com/us/en/experts/daniel-j-ivascyn	Seed priority promotion requires deeper verification.
+p_james_anderson	NEEDS_RESEARCH	topic_performance_cases_quotes	Performance, cases and quotes			https://en.wikipedia.org/wiki/James_Anderson_(fund_manager)	Seed priority promotion requires deeper verification.
+p_tom_slater	NEEDS_RESEARCH	topic_performance_cases_quotes	Performance, cases and quotes			https://www.bailliegifford.com/	Seed priority promotion requires deeper verification.
+p_samire_arora	NEEDS_RESEARCH	topic_performance_cases_quotes	Performance, cases and quotes			https://www.helioscapital.in/	Seed priority promotion requires deeper verification.
+p_trader_krieger	NEEDS_RESEARCH	topic_performance_cases_quotes	Performance, cases and quotes			https://en.wikipedia.org/wiki/Andy_Krieger	Seed priority promotion requires deeper verification.
+p_trader_marcus	NEEDS_RESEARCH	topic_performance_cases_quotes	Performance, cases and quotes			https://en.wikipedia.org/wiki/Michael_Marcus	Seed priority promotion requires deeper verification.
+p_trader_victor_sperandeo	NEEDS_RESEARCH	topic_performance_cases_quotes	Performance, cases and quotes			https://en.wikipedia.org/wiki/Victor_Sperandeo	Seed priority promotion requires deeper verification.
+p_trader_toby_crabel	NEEDS_RESEARCH	topic_performance_cases_quotes	Performance, cases and quotes			https://www.crabel.com/	Seed priority promotion requires deeper verification.
+p_trader_blair_hull	NEEDS_RESEARCH	topic_performance_cases_quotes	Performance, cases and quotes			https://en.wikipedia.org/wiki/Blair_Hull	Seed priority promotion requires deeper verification.
+p_trader_jeff_yass	NEEDS_RESEARCH	topic_performance_cases_quotes	Performance, cases and quotes			https://en.wikipedia.org/wiki/Jeff_Yass	Seed priority promotion requires deeper verification.
+p_pe_orlando_bravo	NEEDS_RESEARCH	topic_performance_cases_quotes	Performance, cases and quotes			https://en.wikipedia.org/wiki/Orlando_Bravo	Seed priority promotion requires deeper verification.
+p_pe_robert_smith	NEEDS_RESEARCH	topic_performance_cases_quotes	Performance, cases and quotes			https://en.wikipedia.org/wiki/Robert_F._Smith_(investor)	Seed priority promotion requires deeper verification.
+p_pe_marc_rowan	NEEDS_RESEARCH	topic_performance_cases_quotes	Performance, cases and quotes			https://en.wikipedia.org/wiki/Marc_Rowan	Seed priority promotion requires deeper verification.
+p_pe_josh_harris	NEEDS_RESEARCH	topic_performance_cases_quotes	Performance, cases and quotes			https://en.wikipedia.org/wiki/Josh_Harris_(businessman)	Seed priority promotion requires deeper verification.
+p_pe_joseph_bae	NEEDS_RESEARCH	topic_performance_cases_quotes	Performance, cases and quotes			https://www.kkr.com/	Seed priority promotion requires deeper verification.
+p_pe_scott_nuttall	NEEDS_RESEARCH	topic_performance_cases_quotes	Performance, cases and quotes			https://www.kkr.com/	Seed priority promotion requires deeper verification.
+p_pe_jon_gray	NEEDS_RESEARCH	topic_performance_cases_quotes	Performance, cases and quotes			https://en.wikipedia.org/wiki/Jon_Gray	Seed priority promotion requires deeper verification.
+p_pe_jim_coulter	NEEDS_RESEARCH	topic_performance_cases_quotes	Performance, cases and quotes			https://en.wikipedia.org/wiki/James_Coulter_(businessman)	Seed priority promotion requires deeper verification.
+p_pe_david_bonderman	NEEDS_RESEARCH	topic_performance_cases_quotes	Performance, cases and quotes			https://en.wikipedia.org/wiki/David_Bonderman	Seed priority promotion requires deeper verification.
+p_pe_egon_durban	NEEDS_RESEARCH	topic_performance_cases_quotes	Performance, cases and quotes			https://www.silverlake.com/	Seed priority promotion requires deeper verification.
+p_hf_boaz_weinstein	NEEDS_RESEARCH	topic_performance_cases_quotes	Performance, cases and quotes			https://en.wikipedia.org/wiki/Boaz_Weinstein	Seed priority promotion requires deeper verification.
+p_hf_mark_baum	NEEDS_RESEARCH	topic_performance_cases_quotes	Performance, cases and quotes			https://en.wikipedia.org/wiki/Steve_Eisman	Seed priority promotion requires deeper verification.
+p_hf_kyle_bass	NEEDS_RESEARCH	topic_performance_cases_quotes	Performance, cases and quotes			https://en.wikipedia.org/wiki/Kyle_Bass	Seed priority promotion requires deeper verification.
+p_hf_mark_spitznagel	NEEDS_RESEARCH	topic_performance_cases_quotes	Performance, cases and quotes			https://en.wikipedia.org/wiki/Mark_Spitznagel	Seed priority promotion requires deeper verification.
+p_hf_nassim_taleb	NEEDS_RESEARCH	topic_performance_cases_quotes	Performance, cases and quotes			https://en.wikipedia.org/wiki/Nassim_Nicholas_Taleb	Seed priority promotion requires deeper verification.
+p_hf_alan_howard	NEEDS_RESEARCH	topic_performance_cases_quotes	Performance, cases and quotes			https://en.wikipedia.org/wiki/Alan_Howard_(businessman)	Seed priority promotion requires deeper verification.
+p_hf_michael_platt	NEEDS_RESEARCH	topic_performance_cases_quotes	Performance, cases and quotes			https://en.wikipedia.org/wiki/Michael_Platt_(financier)	Seed priority promotion requires deeper verification.
+p_hf_leda_braga	NEEDS_RESEARCH	topic_performance_cases_quotes	Performance, cases and quotes			https://en.wikipedia.org/wiki/Leda_Braga	Seed priority promotion requires deeper verification.
+p_hf_david_harding	NEEDS_RESEARCH	topic_performance_cases_quotes	Performance, cases and quotes			https://en.wikipedia.org/wiki/David_Harding_(financier)	Seed priority promotion requires deeper verification.
+p_hf_bill_dunn	NEEDS_RESEARCH	topic_performance_cases_quotes	Performance, cases and quotes			https://www.dunncapital.com/	Seed priority promotion requires deeper verification.
+p_hf_jerry_parker	NEEDS_RESEARCH	topic_performance_cases_quotes	Performance, cases and quotes			https://www.chesapeakecapital.com/	Seed priority promotion requires deeper verification.
+p_hf_arminio_fraga	NEEDS_RESEARCH	topic_performance_cases_quotes	Performance, cases and quotes			https://en.wikipedia.org/wiki/Arminio_Fraga	Seed priority promotion requires deeper verification.
+p_venture_vinod_khosla	NEEDS_RESEARCH	topic_performance_cases_quotes	Performance, cases and quotes			https://en.wikipedia.org/wiki/Vinod_Khosla	Seed priority promotion requires deeper verification.
+p_venture_reid_hoffman	NEEDS_RESEARCH	topic_performance_cases_quotes	Performance, cases and quotes			https://en.wikipedia.org/wiki/Reid_Hoffman	Seed priority promotion requires deeper verification.
+p_venture_mike_volpi	NEEDS_RESEARCH	topic_performance_cases_quotes	Performance, cases and quotes			https://www.forbes.com/midas/	Seed priority promotion requires deeper verification.
+p_venture_sonali_de_rycker	NEEDS_RESEARCH	topic_performance_cases_quotes	Performance, cases and quotes			https://www.forbes.com/midas-europe/	Seed priority promotion requires deeper verification.
+p_venture_matt_cohler	NEEDS_RESEARCH	topic_performance_cases_quotes	Performance, cases and quotes			https://en.wikipedia.org/wiki/Matt_Cohler	Seed priority promotion requires deeper verification.
+p_venture_mamoon_hamid	NEEDS_RESEARCH	topic_performance_cases_quotes	Performance, cases and quotes			https://www.forbes.com/midas/	Seed priority promotion requires deeper verification.
+p_venture_pat_grady	NEEDS_RESEARCH	topic_performance_cases_quotes	Performance, cases and quotes			https://www.forbes.com/midas/	Seed priority promotion requires deeper verification.
+p_venture_hemant_taneja	NEEDS_RESEARCH	topic_performance_cases_quotes	Performance, cases and quotes			https://www.forbes.com/midas/	Seed priority promotion requires deeper verification.
+p_venture_duane_kuang	NEEDS_RESEARCH	topic_performance_cases_quotes	Performance, cases and quotes			https://www.forbes.com/midas/	Seed priority promotion requires deeper verification.
+p_venture_gary_rieschel	NEEDS_RESEARCH	topic_performance_cases_quotes	Performance, cases and quotes			https://en.wikipedia.org/wiki/Gary_Rieschel	Seed priority promotion requires deeper verification.
+p_venture_nisa_leung	NEEDS_RESEARCH	topic_performance_cases_quotes	Performance, cases and quotes			https://www.forbes.com/midas/	Seed priority promotion requires deeper verification.
+p_venture_lei_jun	NEEDS_RESEARCH	topic_performance_cases_quotes	Performance, cases and quotes			https://en.wikipedia.org/wiki/Lei_Jun	Seed priority promotion requires deeper verification.
+p_venture_fang_fenglei	NEEDS_RESEARCH	topic_performance_cases_quotes	Performance, cases and quotes			https://en.wikipedia.org/wiki/Fang_Fenglei	Seed priority promotion requires deeper verification.
+p_pe_john_zhao	NEEDS_RESEARCH	topic_performance_cases_quotes	Performance, cases and quotes			https://en.wikipedia.org/wiki/Hony_Capital	Seed priority promotion requires deeper verification.
+p_global_macro_felix_zulauf	NEEDS_RESEARCH	topic_performance_cases_quotes	Performance, cases and quotes			https://en.wikipedia.org/wiki/Felix_Zulauf	Seed priority promotion requires deeper verification.
+p_global_macro_jim_rogers	NEEDS_RESEARCH	topic_performance_cases_quotes	Performance, cases and quotes			https://en.wikipedia.org/wiki/Jim_Rogers	Seed priority promotion requires deeper verification.
+p_personal_david_ryan	NEEDS_RESEARCH	topic_performance_cases_quotes	Performance, cases and quotes			https://en.wikipedia.org/wiki/David_Ryan_(investor)	Seed priority promotion requires deeper verification.
+p_personal_larry_williams	NEEDS_RESEARCH	topic_performance_cases_quotes	Performance, cases and quotes			https://en.wikipedia.org/wiki/Larry_R._Williams	Seed priority promotion requires deeper verification.
+p_personal_monroe_trout	NEEDS_RESEARCH	topic_performance_cases_quotes	Performance, cases and quotes			https://en.wikipedia.org/wiki/Monroe_Trout	Seed priority promotion requires deeper verification.
+p_fund_christopher_davis	NEEDS_RESEARCH	topic_performance_cases_quotes	Performance, cases and quotes			https://davisadvisors.com/	Seed priority promotion requires deeper verification.
+p_fund_brian_rogers	NEEDS_RESEARCH	topic_performance_cases_quotes	Performance, cases and quotes			https://en.wikipedia.org/wiki/Brian_Rogers_(investor)	Seed priority promotion requires deeper verification.
+p_fund_thomas_rowe_price	NEEDS_RESEARCH	topic_performance_cases_quotes	Performance, cases and quotes			https://en.wikipedia.org/wiki/Thomas_Rowe_Price_Jr.	Seed priority promotion requires deeper verification.
+p_fund_henry_singleton	NEEDS_RESEARCH	topic_performance_cases_quotes	Performance, cases and quotes			https://en.wikipedia.org/wiki/Henry_Earl_Singleton	Seed priority promotion requires deeper verification.
+p_fund_leon_cooperman	NEEDS_RESEARCH	topic_performance_cases_quotes	Performance, cases and quotes			https://en.wikipedia.org/wiki/Leon_Cooperman	Seed priority promotion requires deeper verification.
+p_scott_minerd	NEEDS_RESEARCH	topic_performance_cases_quotes	Performance, cases and quotes			https://en.wikipedia.org/wiki/Scott_Minerd	P1 sourced seed promotion requires deeper verification.
+p_dan_fuss	NEEDS_RESEARCH	topic_performance_cases_quotes	Performance, cases and quotes			https://en.wikipedia.org/wiki/Dan_Fuss	P1 sourced seed promotion requires deeper verification.
+p_michael_hasenstab	NEEDS_RESEARCH	topic_performance_cases_quotes	Performance, cases and quotes			https://www.franklintempleton.com/	P1 sourced seed promotion requires deeper verification.
+p_hugh_young	NEEDS_RESEARCH	topic_performance_cases_quotes	Performance, cases and quotes			https://www.abrdn.com/	P1 sourced seed promotion requires deeper verification.
+p_angus_tulloch	NEEDS_RESEARCH	topic_performance_cases_quotes	Performance, cases and quotes			https://www.stewartinvestors.com/	P1 sourced seed promotion requires deeper verification.
+p_david_gait	NEEDS_RESEARCH	topic_performance_cases_quotes	Performance, cases and quotes			https://www.stewartinvestors.com/	P1 sourced seed promotion requires deeper verification.
+p_richard_woolnough	NEEDS_RESEARCH	topic_performance_cases_quotes	Performance, cases and quotes			https://www.mandg.com/	P1 sourced seed promotion requires deeper verification.
+p_john_hempton	NEEDS_RESEARCH	topic_performance_cases_quotes	Performance, cases and quotes			https://brontecapital.blogspot.com/	P1 sourced seed promotion requires deeper verification.
+p_chris_mackay	NEEDS_RESEARCH	topic_performance_cases_quotes	Performance, cases and quotes			https://mffcapital.com.au/	P1 sourced seed promotion requires deeper verification.
+p_david_webb	NEEDS_RESEARCH	topic_performance_cases_quotes	Performance, cases and quotes			https://webb-site.com/	P1 sourced seed promotion requires deeper verification.
+p_zhao_jun	NEEDS_RESEARCH	topic_performance_cases_quotes	Performance, cases and quotes			https://www.dsqfunds.com/	P1 sourced seed promotion requires deeper verification.
+p_cao_mingchang	NEEDS_RESEARCH	topic_performance_cases_quotes	Performance, cases and quotes			https://baike.baidu.com/item/%E6%9B%B9%E5%90%8D%E9%95%BF	P1 sourced seed promotion requires deeper verification.
+p_zhou_yingbo	NEEDS_RESEARCH	topic_performance_cases_quotes	Performance, cases and quotes			https://baike.baidu.com/item/%E5%91%A8%E5%BA%94%E6%B3%A2	P1 sourced seed promotion requires deeper verification.
+p_liu_yanchun	NEEDS_RESEARCH	topic_performance_cases_quotes	Performance, cases and quotes			https://www.igwfmc.com/	P1 sourced seed promotion requires deeper verification.
+p_ge_lan	NEEDS_RESEARCH	topic_performance_cases_quotes	Performance, cases and quotes			https://www.zofund.com/	P1 sourced seed promotion requires deeper verification.
+p_xiao_nan	NEEDS_RESEARCH	topic_performance_cases_quotes	Performance, cases and quotes			https://www.efunds.com.cn/	P1 sourced seed promotion requires deeper verification.
+p_lin_lijun	NEEDS_RESEARCH	topic_performance_cases_quotes	Performance, cases and quotes			https://www.amac.org.cn/	P1 sourced seed promotion requires deeper verification.
+p_sanjay_bakshi	NEEDS_RESEARCH	topic_performance_cases_quotes	Performance, cases and quotes			https://fundooprofessor.wordpress.com/	P1 sourced seed promotion requires deeper verification.
+p_madhu_kela	NEEDS_RESEARCH	topic_performance_cases_quotes	Performance, cases and quotes			https://en.wikipedia.org/wiki/Madhu_Kela	P1 sourced seed promotion requires deeper verification.
+p_sunil_singhania	NEEDS_RESEARCH	topic_performance_cases_quotes	Performance, cases and quotes			https://www.abakkusinvest.com/	P1 sourced seed promotion requires deeper verification.
+p_kenneth_andrade	NEEDS_RESEARCH	topic_performance_cases_quotes	Performance, cases and quotes			https://www.oldbridgecapital.com/	P1 sourced seed promotion requires deeper verification.
+p_ashish_dhawan	NEEDS_RESEARCH	topic_performance_cases_quotes	Performance, cases and quotes			https://en.wikipedia.org/wiki/Ashish_Dhawan	P1 sourced seed promotion requires deeper verification.
+p_shailendra_singh	NEEDS_RESEARCH	topic_performance_cases_quotes	Performance, cases and quotes			https://www.forbes.com/midas/	P1 sourced seed promotion requires deeper verification.
+p_sanjeev_bikhchandani	NEEDS_RESEARCH	topic_performance_cases_quotes	Performance, cases and quotes			https://en.wikipedia.org/wiki/Sanjeev_Bikhchandani	P1 sourced seed promotion requires deeper verification.
+p_don_valentine	FOUNDED	org_sequoia	Sequoia Capital	1972		https://en.wikipedia.org/wiki/Don_Valentine	Founder of Sequoia Capital.
+p_don_valentine	INVESTED_IN	asset_apple	Apple	1978		https://en.wikipedia.org/wiki/Don_Valentine	Early Sequoia investment.
+p_don_valentine	INVESTED_IN	asset_cisco	Cisco	1987		https://en.wikipedia.org/wiki/Don_Valentine	Sequoia investment.
+p_georges_doriot	FOUNDED	org_ardc	American Research and Development Corporation	1946		https://en.wikipedia.org/wiki/Georges_Doriot	First modern VC firm.
+p_georges_doriot	INVESTED_IN	asset_dec	Digital Equipment Corporation	1957		https://en.wikipedia.org/wiki/Georges_Doriot	Landmark 500x return.
+p_arthur_rock	INVESTED_IN	asset_intel	Intel	1968		https://en.wikipedia.org/wiki/Arthur_Rock	Co-organized Intel founding.
+p_arthur_rock	INVESTED_IN	asset_apple	Apple	1978		https://en.wikipedia.org/wiki/Arthur_Rock	Early Apple investor.
+p_arthur_rock	INVESTED_IN	asset_fairchild	Fairchild Semiconductor	1957		https://en.wikipedia.org/wiki/Arthur_Rock	Helped organize Traitorous Eight.
+p_li_ka_shing	FOUNDED	org_cheung_kong	Cheung Kong Industries	1950		https://en.wikipedia.org/wiki/Li_Ka-shing	Built business empire.
+p_li_ka_shing	LED	org_ck_hutchison	CK Hutchison Holdings	1979		https://en.wikipedia.org/wiki/Li_Ka-shing	Acquired Hutchison Whampoa.
+p_li_ka_shing	FOUNDED	org_horizons_ventures	Horizons Ventures	2006		https://en.wikipedia.org/wiki/Horizons_Ventures	Tech VC arm.
+p_nelson_peltz	FOUNDED	org_trian	Trian Fund Management	2005		https://en.wikipedia.org/wiki/Nelson_Peltz	Activist fund.
+p_nelson_peltz	INVESTED_IN	asset_pg	Procter & Gamble	2017		https://en.wikipedia.org/wiki/Nelson_Peltz	Major activist campaign.
+p_nelson_peltz	INVESTED_IN	asset_disney	The Walt Disney Company	2023		https://en.wikipedia.org/wiki/Nelson_Peltz	Proxy fight campaign.
+p_bill_ruane	FOUNDED	fund_sequoia	Sequoia Fund	1970		https://en.wikipedia.org/wiki/Bill_Ruane	At Buffett's recommendation.
+p_bill_ruane	MENTORED_BY	p_benjamin_graham	Benjamin Graham			https://en.wikipedia.org/wiki/Bill_Ruane	Columbia class with Buffett.
+p_bernard_baruch	HAS_RESOURCE	book_my_own_story	Baruch: My Own Story	1957		https://en.wikipedia.org/wiki/Bernard_Baruch	Autobiography.
+p_michael_price	LED	org_mutual_series	Mutual Series	1988	1996	https://en.wikipedia.org/wiki/Michael_Price_(financier)	Ran Mutual Series after Max Heine.
+p_michael_price	MENTORED_BY	org_max_heine	Max Heine			https://en.wikipedia.org/wiki/Michael_Price_(financier)	Learned deep value from Heine.
+p_eddie_lampert	FOUNDED	org_esl	ESL Investments	1988		https://en.wikipedia.org/wiki/Eddie_Lampert	Hedge fund.
+p_eddie_lampert	INVESTED_IN	asset_kmart_sears	Kmart/Sears	2003		https://en.wikipedia.org/wiki/Eddie_Lampert	Kmart bankruptcy acquisition and Sears merger.
+p_korekawa_ginzo	INVESTED_IN	asset_dowa_mining	Dowa Mining			https://en.wikipedia.org/wiki/Ginz%C5%8D_Korekawa	Representative Japanese stock.
+p_yoshiaki_murakami	FOUNDED	org_mac	M&A Consulting	1999		https://en.wikipedia.org/wiki/Yoshiaki_Murakami	Activist fund.
+p_cheah_cheng_hye	FOUNDED	org_value_partners	Value Partners Group	1993		https://en.wikipedia.org/wiki/Cheah_Cheng_Hye	Asia value fund.
+p_hetty_green	HAS_RESOURCE	book_witch_wall_street	Hetty: The Genius and Madness of America's First Female Tycoon	2004		https://en.wikipedia.org/wiki/Hetty_Green	Biography.
+p_whitney_tilson	FOUNDED	org_t2_partners	T2 Partners	2004	2017	https://en.wikipedia.org/wiki/Whitney_Tilson	Value hedge fund, later closed.
+p_martin_whitman	FOUNDED	org_third_avenue	Third Avenue Management	1986		https://www.thirdave.com/	Founded the deep-value manager.
+p_martin_whitman	MANAGED	fund_third_ave_value	Third Avenue Value Fund	1990	2012	https://en.wikipedia.org/wiki/Martin_J._Whitman	Flagship fund, ~11% annualized.
+p_christopher_browne	LED	org_tweedy_browne	Tweedy, Browne Company	1969		https://www.tweedyfunds.com/	Managing director of the Graham-tradition value firm.
+p_christopher_browne	MANAGED	fund_tweedy_global_value	Tweedy, Browne Global Value Fund	1993		https://www.tweedyfunds.com/	Global value flagship.
+p_glenn_greenberg	COFOUNDED	org_chieftain_capital	Chieftain Capital Management	1984	2009	https://en.wikipedia.org/wiki/Glenn_Greenberg	Co-founded with John Shapiro.
+p_glenn_greenberg	FOUNDED	org_brave_warrior	Brave Warrior Advisors	2010		https://www.bravewarrioradvisors.com/	Renamed firm after the 2009 split.
+p_charles_brandes	FOUNDED	org_brandes	Brandes Investment Partners	1974		https://www.brandes.com/	Founded the global value firm.
+p_charles_brandes	MENTORED_BY	p_benjamin_graham	Benjamin Graham			https://en.wikipedia.org/wiki/Charles_Brandes	Personally influenced by Graham.
+p_robert_rodriguez	LED	org_fpa	First Pacific Advisors	1983		https://fpa.com/	Led FPA equity and fixed income.
+p_robert_rodriguez	MANAGED	fund_fpa_capital	FPA Capital Fund	1984	2010	https://en.wikipedia.org/wiki/Robert_L._Rodriguez	Long-term value equity record.
+p_chuck_royce	FOUNDED	org_royce	Royce & Associates	1972		https://www.royceinvest.com/	Built the small-cap specialist.
+p_chuck_royce	MANAGED	fund_royce_penn_mutual	Royce Pennsylvania Mutual Fund	1972		https://www.royceinvest.com/	Flagship small-cap fund.
+p_kenneth_heebner	COFOUNDED	org_cgm	Capital Growth Management	1990		https://www.cgmfunds.com/	Co-founded the firm.
+p_kenneth_heebner	MANAGED	fund_cgm_focus	CGM Focus Fund	1997		https://en.wikipedia.org/wiki/Ken_Heebner	Top-performing 2000s equity fund.
+p_wallace_weitz	FOUNDED	org_weitz	Weitz Investment Management	1983		https://weitzinvestments.com/	Founded the Omaha value firm.
+p_wallace_weitz	MANAGED	fund_weitz_value	Weitz Value Fund	1986		https://weitzinvestments.com/	Flagship value fund.
+p_boone_pickens	FOUNDED	org_mesa_petroleum	Mesa Petroleum	1956		https://en.wikipedia.org/wiki/T._Boone_Pickens	Built the independent oil producer.
+p_boone_pickens	FOUNDED	org_bp_capital	BP Capital Management	1996		https://www.boonepickens.com/	Energy-focused hedge fund.
+p_boone_pickens	INVESTED_IN	asset_gulf_oil	Gulf Oil	1984		https://en.wikipedia.org/wiki/T._Boone_Pickens	Landmark 1980s takeover battle.
+p_tom_perkins	COFOUNDED	org_kleiner_perkins	Kleiner Perkins	1972		https://www.kleinerperkins.com/	Co-founded modern VC firm.
+p_tom_perkins	PARTNERED_WITH	p_eugene_kleiner	Eugene Kleiner	1972		https://en.wikipedia.org/wiki/Tom_Perkins_(businessman)	Founding partnership.
+p_tom_perkins	INVESTED_IN	asset_genentech	Genentech	1976		https://en.wikipedia.org/wiki/Genentech	Landmark biotech backing.
+p_jerome_kohlberg	COFOUNDED	org_kkr	Kohlberg Kravis Roberts	1976		https://www.kkr.com/	Co-founded the LBO pioneer.
+p_jerome_kohlberg	PARTNERED_WITH	p_henry_kravis	Henry Kravis	1976	1987	https://en.wikipedia.org/wiki/Jerome_Kohlberg_Jr.	The K of KKR; mentor to Kravis and Roberts.
+p_jerome_kohlberg	FOUNDED	org_kohlberg_co	Kohlberg & Company	1987		https://en.wikipedia.org/wiki/Jerome_Kohlberg_Jr.	Founded after leaving KKR.
+p_pete_peterson	COFOUNDED	org_blackstone	Blackstone Group	1985		https://www.blackstone.com/	Co-founded the alternatives giant.
+p_pete_peterson	PARTNERED_WITH	p_stephen_schwarzman	Stephen Schwarzman	1985		https://en.wikipedia.org/wiki/Peter_G._Peterson	Blackstone founding partnership.
+p_kirk_kerkorian	FOUNDED	org_tracinda	Tracinda Corporation	1976		https://en.wikipedia.org/wiki/Kirk_Kerkorian	Personal holding company.
+p_kirk_kerkorian	INVESTED_IN	asset_mgm	MGM	1969		https://en.wikipedia.org/wiki/Kirk_Kerkorian	Built and rebuilt MGM Grand.
+p_kirk_kerkorian	INVESTED_IN	asset_chrysler	Chrysler	1990		https://en.wikipedia.org/wiki/Kirk_Kerkorian	Major automaker stake and buyout bid.
+p_james_goldsmith	FOUNDED	org_general_oriental	General Oriental Investments			https://en.wikipedia.org/wiki/James_Goldsmith	Personal investment vehicle.
+p_james_goldsmith	INVESTED_IN	asset_crown_zellerbach	Crown Zellerbach	1985		https://en.wikipedia.org/wiki/James_Goldsmith	Landmark 1980s takeover.
+p_robert_wilson	FOUNDED	org_wilson_associates	Wilson & Associates	1969	1986	https://en.wikipedia.org/wiki/Robert_Wilson_(financier)	Solo long-short hedge fund.
+p_john_w_henry	FOUNDED	org_jwh	John W. Henry & Company	1981	2012	https://en.wikipedia.org/wiki/John_W._Henry	Trend-following managed futures.
+p_john_w_henry	FOUNDED	org_fenway_sports	Fenway Sports Group	2001		https://en.wikipedia.org/wiki/John_W._Henry	Sports holding company.
+p_philip_carret	FOUNDED	org_pioneer_fund	Pioneer Fund	1928		https://en.wikipedia.org/wiki/Philip_Carret	One of the first U.S. mutual funds.
+p_philip_carret	FOUNDED	org_carret_co	Carret & Company	1963		https://www.carret.com/	Investment advisory firm.
+p_ralph_wanger	FOUNDED	org_wanger_asset	Wanger Asset Management	1992		https://en.wikipedia.org/wiki/Ralph_Wanger	Founded the firm.
+p_ralph_wanger	MANAGED	fund_acorn	Acorn Fund	1970	2003	https://en.wikipedia.org/wiki/Ralph_Wanger	Small-cap growth flagship.
+p_shelby_davis	FOUNDED	org_davis_co	Shelby Cullom Davis & Company	1947		https://en.wikipedia.org/wiki/Shelby_Cullom_Davis	Insurance-stock investing firm.
+p_richard_donchian	FOUNDED	org_futures_inc	Futures, Inc.	1949		https://en.wikipedia.org/wiki/Richard_Donchian	First publicly held managed-futures fund.
+p_richard_donchian	WORKED_AT	org_merrill_lynch	Merrill Lynch			https://en.wikipedia.org/wiki/Richard_Donchian	Developed trend-following research.
+p_alexander_darwall	FOUNDED	org_devon_equity	Devon Equity Management	2019		https://www.devonem.com/	Founded after managing Jupiter European.
+p_andre_kostolany	AUTHORED	book_kostolany_money	The Art of Thinking About Money	1999		https://en.wikipedia.org/wiki/Andr%C3%A9_Kostolany	Best-selling investment book.
+p_ann_miura_ko	COFOUNDED	org_floodgate	Floodgate	2010		https://www.floodgate.com/	Co-founded the seed fund.
+p_bill_lipschutz	FOUNDED	org_hathersage	Hathersage Capital Management	1995		https://www.hathersage.com/	Founded FX-focused firm.
+p_bill_lipschutz	WORKED_AT	org_salomon_brothers	Salomon Brothers			https://en.wikipedia.org/wiki/Bill_Lipschutz	Star currency trader.
+p_geoff_wilson	FOUNDED	org_wilson_asset_management	Wilson Asset Management	1997		https://www.wilsonassetmanagement.com.au/	Founded the LIC manager.
+p_hamish_douglass	COFOUNDED	org_magellan	Magellan Financial Group	2006		https://www.magellangroup.com.au/	Co-founded with Chris Mackay.
+p_hamish_douglass	PARTNERED_WITH	p_chris_mackay	Chris Mackay	2006		https://www.magellangroup.com.au/	Magellan co-founders.
+p_jim_slater	FOUNDED	org_slater_walker	Slater Walker	1964	1975	https://en.wikipedia.org/wiki/Jim_Slater_(businessman)	Built and lost the conglomerate.
+p_jim_slater	AUTHORED	book_zulu_principle	The Zulu Principle	1992		https://en.wikipedia.org/wiki/The_Zulu_Principle	Classic UK growth-investing book.
+p_mark_slater	FOUNDED	org_slater_investments	Slater Investments	1994		https://www.slaterinvestments.com/	Founded the fund firm.
+p_william_eckhardt	FOUNDED	org_eckhardt_trading	Eckhardt Trading Company	1991		https://www.eckhardttrading.com/	Founded systematic CTA.
+p_william_eckhardt	PARTNERED_WITH	p_richard_dennis	Richard Dennis			https://en.wikipedia.org/wiki/Richard_Dennis	The Turtle Traders experiment.
+p_marty_schwartz	AUTHORED	book_pit_bull	Pit Bull: Lessons from Wall Street's Champion Day Trader	1998		https://en.wikipedia.org/wiki/Martin_Schwartz_(trader)	Trading memoir.
+p_tom_basso	FOUNDED	org_trendstat_capital	Trendstat Capital Management	1984		https://enjoytheride.world/	Trend-following CTA.
+p_vijay_kedia	FOUNDED	org_kedia_securities	Kedia Securities	1992		https://en.wikipedia.org/wiki/Vijay_Kedia	Personal investment vehicle.
+p_kerr_neilson	FOUNDED	org_platinum	Platinum Asset Management	1994		https://www.platinum.com.au/	Founded the global manager.
+p_kevin_oleary	FOUNDED	org_oleary_ventures	O'Leary Ventures	2018		https://www.olearyventures.com/	Venture and brand investing.
+p_kevin_oleary	COFOUNDED	org_softkey	SoftKey / The Learning Company	1986		https://en.wikipedia.org/wiki/Kevin_O%27Leary	Software company sold to Mattel.
+p_william_browne	LED	org_tweedy_browne	Tweedy, Browne Company			https://www.tweedyfunds.com/	Longtime managing director.
+p_william_browne	PARTNERED_WITH	p_christopher_browne	Christopher Browne			https://www.tweedyfunds.com/	Tweedy, Browne partners.
+p_david_webb	FOUNDED	org_webb_site	Webb-site.com	1998		https://webb-site.com/	Independent governance platform.
+p_chris_mackay	LED	org_mff_capital	MFF Capital Investments	2006		https://www.mffcapital.com.au/	Manages the listed investment company.
+p_chris_mackay	COFOUNDED	org_magellan	Magellan Financial Group	2006		https://www.magellangroup.com.au/	Co-founded with Hamish Douglass.
+p_hugh_young	LED	org_aberdeen_asia	Aberdeen / abrdn Asia	1985		https://www.abrdn.com/	Built the Asian equities franchise.
+p_chamath_palihapitiya	FOUNDED	org_social_capital	Social Capital	2011		https://www.socialcapital.com/	Founded the VC and growth firm.
+p_chamath_palihapitiya	WORKED_AT	org_facebook	Facebook			https://en.wikipedia.org/wiki/Chamath_Palihapitiya	Early growth executive.
+p_kenneth_andrade	FOUNDED	org_old_bridge_capital	Old Bridge Capital	2016		https://en.wikipedia.org/wiki/Kenneth_Andrade	Founded his own firm.
+p_kenneth_andrade	WORKED_AT	org_idfc_mf	IDFC Mutual Fund			https://en.wikipedia.org/wiki/Kenneth_Andrade	Star mid/small-cap manager.
+p_madhu_kela	FOUNDED	org_mk_ventures	MK Ventures			https://en.wikipedia.org/wiki/Madhusudan_Kela	Family-office investment platform.
+p_madhu_kela	WORKED_AT	org_reliance_capital	Reliance Capital			https://en.wikipedia.org/wiki/Madhusudan_Kela	Chief investment strategist.
+p_sanjay_bakshi	LED	org_valuequest_capital	ValueQuest Capital			https://fundooprofessor.wordpress.com/	Value fund adviser.
+p_sanjay_bakshi	WORKED_AT	org_flame_university	FLAME University			https://fundooprofessor.wordpress.com/	Taught behavioral finance and valuation.
+p_scott_minerd	LED	org_guggenheim	Guggenheim Partners	2005	2022	https://www.guggenheiminvestments.com/	Global Chief Investment Officer.
+p_richard_woolnough	LED	org_mandg	M&G Investments	2004		https://www.mandg.com/	Leading UK bond manager.
+p_richard_woolnough	MANAGED	fund_mg_optimal_income	M&G Optimal Income Fund	2006		https://www.mandg.com/	Flagship flexible bond fund.
+p_kenneth_dart	FOUNDED	org_dart_management	Dart Management			https://en.wikipedia.org/wiki/Kenneth_Dart	Distressed sovereign-debt vehicle.
+p_kenneth_dart	LED	org_dart_container	Dart Container			https://en.wikipedia.org/wiki/Kenneth_Dart	Family packaging business.
+p_ge_lan	WORKED_AT	org_china_europe_fund	中欧基金 (China Europe Fund)	2014		https://www.zofund.com/	Healthcare investment director.
+p_ge_lan	MANAGED	fund_zhongou_medical	中欧医疗健康混合	2016		https://www.zofund.com/	Flagship healthcare fund.
+p_liu_yanchun	WORKED_AT	org_invesco_great_wall	景顺长城基金	2015		https://www.igwfmc.com/	Deputy GM and equity manager.
+p_liu_yanchun	MANAGED	fund_igw_emerging_growth	景顺长城新兴成长混合	2015		https://www.igwfmc.com/	Flagship consumer-growth fund.
+p_zhao_jun	FOUNDED	org_springs_capital	淡水泉投资 (Springs Capital)	2007		https://en.wikipedia.org/wiki/Hedge_fund	Founded contrarian hedge fund firm.
+p_zhao_jun	WORKED_AT	org_harvest_fund	嘉实基金 (Harvest Fund)	2000	2007	https://fund.eastmoney.com/	Research director and institutional CIO.
+p_yang_dong	FOUNDED	org_ningquan	宁泉资产 (Ningquan Asset)	2018		https://news.cnstock.com/news,jg-201803-4198621.htm	Founded private fund firm.
+p_yang_dong	LED	org_xingquan_fund	兴全基金 (Xingquan Fund)	2003	2017	https://news.cnstock.com/news,jg-201803-4198621.htm	General manager for 13 years.
+p_zhou_yingbo	FOUNDED	org_yunzhou_capital	运舟资本 (Yunzhou Capital)	2022		https://fund.eastmoney.com/	Founded private fund firm.
+p_zhou_yingbo	WORKED_AT	org_china_europe_fund	中欧基金 (China Europe Fund)	2014	2022	https://fund.eastmoney.com/	Star growth/technology manager.
+p_xiao_nan	WORKED_AT	org_efund	易方达基金 (E Fund)	2006		https://www.efunds.com.cn/	Consumer-sector fund manager.
+p_xiao_nan	MANAGED	fund_efund_consumer	易方达消费行业	2012		https://www.efunds.com.cn/	Flagship consumer fund.
+p_douglas_leone	LED	org_sequoia	Sequoia Capital	1988	2022	https://www.sequoiacap.com/	Global managing partner.
+p_douglas_leone	PARTNERED_WITH	p_michael_moritz	Michael Moritz	1996	2022	https://www.sequoiacap.com/	Co-led Sequoia.
+p_brad_feld	COFOUNDED	org_foundry_group	Foundry Group	2007		https://www.foundry.vc/	Co-founded early-stage firm.
+p_brad_feld	COFOUNDED	org_techstars	Techstars	2006		https://www.techstars.com/	Co-founded accelerator network.
+p_david_cowan	LED	org_bessemer	Bessemer Venture Partners	1992		https://www.bvp.com/	Longtime partner.
+p_david_cowan	INVESTED_IN	asset_verisign	VeriSign	1995		https://www.bvp.com/	Landmark security investment.
+p_albert_wenger	LED	org_usv	Union Square Ventures	2008		https://www.usv.com/	Managing partner.
+p_albert_wenger	INVESTED_IN	asset_etsy	Etsy	2007		https://www.usv.com/	Representative investment.
+p_peter_levine	WORKED_AT	org_a16z	Andreessen Horowitz	2011		https://a16z.com/	Enterprise/infrastructure GP.
+p_peter_levine	INVESTED_IN	asset_github	GitHub	2012		https://a16z.com/	Representative investment.
+p_david_hornik	FOUNDED	org_lobby_capital	Lobby Capital	2020		https://www.lobby.vc/	Founded early-stage firm.
+p_david_hornik	WORKED_AT	org_august_capital	August Capital	2000	2020	https://www.augustcap.com/	Longtime general partner.
+p_sonja_hoel_perkins	WORKED_AT	org_menlo_ventures	Menlo Ventures	1994	2005	https://www.menlovc.com/	Early female partner.
+p_sonja_hoel_perkins	COFOUNDED	org_broadway_angels	Broadway Angels	2010		https://www.broadwayangels.com/	Women-investor network.
+p_forest_baskett	WORKED_AT	org_nea	New Enterprise Associates	1999		https://www.nea.com/	Technology general partner.
+p_forest_baskett	WORKED_AT	org_sgi	Silicon Graphics			https://en.wikipedia.org/wiki/Silicon_Graphics	Former chief technology officer.
+p_franklin_pitcher_johnson_jr	FOUNDED	org_asset_management_co	Asset Management Company	1965		https://en.wikipedia.org/wiki/Franklin_P._Johnson_Jr.	Early VC firm.
+p_franklin_pitcher_johnson_jr	COFOUNDED	org_draper_johnson	Draper and Johnson Investment Company	1962		https://en.wikipedia.org/wiki/Franklin_P._Johnson_Jr.	With William Henry Draper III.
+p_freada_kapor_klein	COFOUNDED	org_kapor_capital	Kapor Capital			https://www.kaporcapital.com/	Gap-closing impact VC.
+p_freada_kapor_klein	FOUNDED	org_lpfi	Level Playing Field Institute			https://en.wikipedia.org/wiki/Freada_Kapor_Klein	Diversity nonprofit.
+p_andrew_s_rappaport	WORKED_AT	org_august_capital	August Capital	1996		https://www.augustcap.com/	General partner.
+p_frank_brosens	COFOUNDED	org_taconic	Taconic Capital Advisors	1999		https://www.taconiccap.com/	Co-founded event-driven fund.
+p_frank_brosens	WORKED_AT	org_goldman_sachs	Goldman Sachs	1982	1999	https://en.wikipedia.org/wiki/Taconic_Capital	Co-head of risk arbitrage.
+p_angus_tulloch	LED	org_stewart_investors	Stewart Investors (First State Stewart)	1988	2017	https://www.stewartinvestors.com/	Led Asia-Pacific/EM investing.
+p_david_gait	WORKED_AT	org_stewart_investors	Stewart Investors	1997		https://www.stewartinvestors.com/	Sustainable funds manager.
+p_barbara_corcoran	FOUNDED	org_corcoran_group	The Corcoran Group	1973	2001	https://barbaracorcoran.com/	Built and sold NYC brokerage.
+p_ashish_kacholia	COFOUNDED	org_hungama_digital	Hungama Digital Media			https://en.wikipedia.org/wiki/Ashish_Kacholia	Co-founded before investing full time.
+p_ashish_kacholia	WORKED_AT	org_lucky_securities	Lucky Securities			https://en.wikipedia.org/wiki/Ashish_Kacholia	Early brokerage career.
+p_nemish_shah	COFOUNDED	org_enam	ENAM			https://www.enam.com/	Co-founded the investment house.
+p_pe_david_bonderman	COFOUNDED	org_tpg	TPG	1992		https://www.tpg.com/	Co-founded the private-equity firm.
+p_pe_david_bonderman	INVESTED_IN	asset_continental_airlines	Continental Airlines	1993		https://www.tpg.com/	Landmark turnaround.
+p_pe_jim_coulter	COFOUNDED	org_tpg	TPG	1992		https://www.tpg.com/	Co-founded the private-equity firm.
+p_pe_marc_rowan	COFOUNDED	org_apollo	Apollo Global Management	1990		https://www.apollo.com/	Co-founded; later CEO.
+p_pe_marc_rowan	LED	org_athene	Athene	2009		https://www.apollo.com/	Built insurance/permanent-capital arm.
+p_pe_josh_harris	COFOUNDED	org_apollo	Apollo Global Management	1990		https://en.wikipedia.org/wiki/Josh_Harris_(businessman)	Apollo co-founder.
+p_pe_josh_harris	FOUNDED	org_26north	26North	2022		https://www.26north.com/	Founded second alternatives platform.
+p_pe_joseph_bae	LED	org_kkr	KKR	1996		https://www.kkr.com/	Co-CEO; built Asia franchise.
+p_pe_scott_nuttall	LED	org_kkr	KKR	1996		https://www.kkr.com/	Co-CEO; built credit/capital markets.
+p_pe_jon_gray	LED	org_blackstone	Blackstone	1992		https://www.blackstone.com/	President and COO; built real estate.
+p_pe_jon_gray	INVESTED_IN	asset_hilton	Hilton Worldwide	2007		https://www.blackstone.com/	Landmark real-estate buyout.
+p_pe_orlando_bravo	COFOUNDED	org_thoma_bravo	Thoma Bravo	2008		https://www.thomabravo.com/	Built software-focused PE firm.
+p_pe_robert_smith	FOUNDED	org_vista_equity	Vista Equity Partners	2000		https://www.vistaequitypartners.com/	Founded enterprise-software PE firm.
+p_pe_egon_durban	LED	org_silver_lake	Silver Lake	1999		https://www.silverlake.com/	Co-CEO; led major tech deals.
+p_pe_egon_durban	INVESTED_IN	asset_dell	Dell	2013		https://www.silverlake.com/	Landmark technology buyout.
+p_jeffrey_gundlach	FOUNDED	org_doubleline	DoubleLine Capital	2009		https://www.doubleline.com/	Founded the bond manager.
+p_jeffrey_gundlach	WORKED_AT	org_tcw	TCW	1985	2009	https://en.wikipedia.org/wiki/Jeffrey_Gundlach	Star bond manager before DoubleLine.
+p_hf_alan_howard	COFOUNDED	org_brevan_howard	Brevan Howard	2002		https://www.brevanhoward.com/	Co-founded the macro fund.
+p_hf_boaz_weinstein	FOUNDED	org_saba_capital	Saba Capital Management	2009		https://www.sabacapital.com/	Founded credit hedge fund.
+p_hf_boaz_weinstein	WORKED_AT	org_deutsche_bank	Deutsche Bank	1998	2009	https://en.wikipedia.org/wiki/Boaz_Weinstein	Head of credit trading.
+p_chris_hohn	FOUNDED	org_tci_fund	TCI Fund Management	2003		https://www.tcifund.com/	Founded activist hedge fund.
+p_hf_michael_platt	COFOUNDED	org_bluecrest	BlueCrest Capital Management	2000		https://www.bluecrestcapital.com/	Co-founded the macro fund.
+p_hf_leda_braga	FOUNDED	org_systematica	Systematica Investments	2015		https://www.systematica.com/	Founded systematic firm.
+p_hf_leda_braga	WORKED_AT	org_bluecrest	BlueCrest Capital Management	2001	2015	https://en.wikipedia.org/wiki/Leda_Braga	Led quantitative strategies.
+p_hf_kyle_bass	FOUNDED	org_hayman_capital	Hayman Capital Management	2006		https://www.haymancapitalmanagement.com/	Founded the macro fund.
+p_daniel_iversen	LED	org_pimco	PIMCO	1998		https://www.pimco.com/	Group CIO; manages PIMCO Income.
+p_glenn_dubin	COFOUNDED	org_highbridge	Highbridge Capital Management	1992		https://www.highbridge.com/	Co-founded multi-strategy fund.
+p_fund_henry_singleton	COFOUNDED	org_teledyne	Teledyne	1960		https://en.wikipedia.org/wiki/Henry_Singleton	Built and allocated capital masterfully.
+p_venture_vinod_khosla	FOUNDED	org_khosla_ventures	Khosla Ventures	2004		https://www.khoslaventures.com/	Founded the venture firm.
+p_venture_vinod_khosla	COFOUNDED	org_sun_microsystems	Sun Microsystems	1982		https://en.wikipedia.org/wiki/Vinod_Khosla	Co-founded before venture career.
+p_global_macro_jim_rogers	COFOUNDED	org_quantum_fund	Quantum Fund	1973		https://www.jimrogers.com/	Co-founded with George Soros.
+p_global_macro_jim_rogers	PARTNERED_WITH	p_george_soros	George Soros	1973	1980	https://en.wikipedia.org/wiki/Jim_Rogers	Quantum Fund partnership.

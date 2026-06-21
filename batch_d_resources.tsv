@@ -1,0 +1,21 @@
+id	person_id	type	title	publisher_or_platform	year_or_status	url	note
+r_ge_lan_official	p_ge_lan	official_website	中欧基金 (China Europe Fund)	China Europe Fund	active	https://www.zofund.com/	Official fund-company site.
+r_liu_yanchun_official	p_liu_yanchun	official_website	景顺长城基金 (Invesco Great Wall)	Invesco Great Wall	active	https://www.igwfmc.com/	Official fund-company site.
+r_xiao_nan_official	p_xiao_nan	official_website	易方达基金 (E Fund)	E Fund Management	active	https://www.efunds.com.cn/	Official fund-company site.
+r_leone_official	p_douglas_leone	official_website	Sequoia Capital	Sequoia Capital	active	https://www.sequoiacap.com/	Official firm site.
+r_feld_official	p_brad_feld	official_website	Foundry Group	Foundry Group	active	https://www.foundry.vc/	Official venture firm site.
+r_feld_blog	p_brad_feld	blog	Brad Feld blog	Brad Feld	active	https://feld.com/	Long-running VC blog.
+r_cowan_official	p_david_cowan	official_website	Bessemer Venture Partners	Bessemer Venture Partners	active	https://www.bvp.com/	Official firm site.
+r_wenger_official	p_albert_wenger	official_website	Union Square Ventures	Union Square Ventures	active	https://www.usv.com/	Official firm site.
+r_wenger_blog	p_albert_wenger	blog	Continuations	Albert Wenger	active	https://continuations.com/	Personal blog on networks and capital.
+r_levine_official	p_peter_levine	official_website	Andreessen Horowitz	Andreessen Horowitz	active	https://a16z.com/	Official firm site.
+r_hornik_official	p_david_hornik	official_website	Lobby Capital	Lobby Capital	active	https://www.lobby.vc/	Official firm site.
+r_sonja_official	p_sonja_hoel_perkins	official_website	Broadway Angels	Broadway Angels	active	https://www.broadwayangels.com/	Women-investor angel group she co-founded.
+r_baskett_official	p_forest_baskett	official_website	New Enterprise Associates	New Enterprise Associates	active	https://www.nea.com/	Official firm site.
+r_freada_official	p_freada_kapor_klein	official_website	Kapor Capital	Kapor Capital	active	https://www.kaporcapital.com/	Official firm site.
+r_rappaport_official	p_andrew_s_rappaport	official_website	August Capital	August Capital	active	https://www.augustcap.com/	Official firm site.
+r_brosens_official	p_frank_brosens	official_website	Taconic Capital Advisors	Taconic Capital Advisors	active	https://www.taconiccap.com/	Official firm site.
+r_tulloch_official	p_angus_tulloch	official_website	Stewart Investors	Stewart Investors	active	https://www.stewartinvestors.com/	Official firm site.
+r_gait_official	p_david_gait	official_website	Stewart Investors	Stewart Investors	active	https://www.stewartinvestors.com/	Official firm site.
+r_corcoran_official	p_barbara_corcoran	official_website	Barbara Corcoran	Barbara Corcoran	active	https://barbaracorcoran.com/	Official personal site.
+r_nemish_official	p_nemish_shah	official_website	ENAM	ENAM	active	https://www.enam.com/	Official firm site.

@@ -1,0 +1,33 @@
+source_id	relation	target_id	target_label	start_year	end_year	evidence_url	note
+p_pe_david_bonderman	COFOUNDED	org_tpg	TPG	1992		https://www.tpg.com/	Co-founded the private-equity firm.
+p_pe_david_bonderman	INVESTED_IN	asset_continental_airlines	Continental Airlines	1993		https://www.tpg.com/	Landmark turnaround.
+p_pe_jim_coulter	COFOUNDED	org_tpg	TPG	1992		https://www.tpg.com/	Co-founded the private-equity firm.
+p_pe_marc_rowan	COFOUNDED	org_apollo	Apollo Global Management	1990		https://www.apollo.com/	Co-founded; later CEO.
+p_pe_marc_rowan	LED	org_athene	Athene	2009		https://www.apollo.com/	Built insurance/permanent-capital arm.
+p_pe_josh_harris	COFOUNDED	org_apollo	Apollo Global Management	1990		https://en.wikipedia.org/wiki/Josh_Harris_(businessman)	Apollo co-founder.
+p_pe_josh_harris	FOUNDED	org_26north	26North	2022		https://www.26north.com/	Founded second alternatives platform.
+p_pe_joseph_bae	LED	org_kkr	KKR	1996		https://www.kkr.com/	Co-CEO; built Asia franchise.
+p_pe_scott_nuttall	LED	org_kkr	KKR	1996		https://www.kkr.com/	Co-CEO; built credit/capital markets.
+p_pe_jon_gray	LED	org_blackstone	Blackstone	1992		https://www.blackstone.com/	President and COO; built real estate.
+p_pe_jon_gray	INVESTED_IN	asset_hilton	Hilton Worldwide	2007		https://www.blackstone.com/	Landmark real-estate buyout.
+p_pe_orlando_bravo	COFOUNDED	org_thoma_bravo	Thoma Bravo	2008		https://www.thomabravo.com/	Built software-focused PE firm.
+p_pe_robert_smith	FOUNDED	org_vista_equity	Vista Equity Partners	2000		https://www.vistaequitypartners.com/	Founded enterprise-software PE firm.
+p_pe_egon_durban	LED	org_silver_lake	Silver Lake	1999		https://www.silverlake.com/	Co-CEO; led major tech deals.
+p_pe_egon_durban	INVESTED_IN	asset_dell	Dell	2013		https://www.silverlake.com/	Landmark technology buyout.
+p_jeffrey_gundlach	FOUNDED	org_doubleline	DoubleLine Capital	2009		https://www.doubleline.com/	Founded the bond manager.
+p_jeffrey_gundlach	WORKED_AT	org_tcw	TCW	1985	2009	https://en.wikipedia.org/wiki/Jeffrey_Gundlach	Star bond manager before DoubleLine.
+p_hf_alan_howard	COFOUNDED	org_brevan_howard	Brevan Howard	2002		https://www.brevanhoward.com/	Co-founded the macro fund.
+p_hf_boaz_weinstein	FOUNDED	org_saba_capital	Saba Capital Management	2009		https://www.sabacapital.com/	Founded credit hedge fund.
+p_hf_boaz_weinstein	WORKED_AT	org_deutsche_bank	Deutsche Bank	1998	2009	https://en.wikipedia.org/wiki/Boaz_Weinstein	Head of credit trading.
+p_chris_hohn	FOUNDED	org_tci_fund	TCI Fund Management	2003		https://www.tcifund.com/	Founded activist hedge fund.
+p_hf_michael_platt	COFOUNDED	org_bluecrest	BlueCrest Capital Management	2000		https://www.bluecrestcapital.com/	Co-founded the macro fund.
+p_hf_leda_braga	FOUNDED	org_systematica	Systematica Investments	2015		https://www.systematica.com/	Founded systematic firm.
+p_hf_leda_braga	WORKED_AT	org_bluecrest	BlueCrest Capital Management	2001	2015	https://en.wikipedia.org/wiki/Leda_Braga	Led quantitative strategies.
+p_hf_kyle_bass	FOUNDED	org_hayman_capital	Hayman Capital Management	2006		https://www.haymancapitalmanagement.com/	Founded the macro fund.
+p_daniel_iversen	LED	org_pimco	PIMCO	1998		https://www.pimco.com/	Group CIO; manages PIMCO Income.
+p_glenn_dubin	COFOUNDED	org_highbridge	Highbridge Capital Management	1992		https://www.highbridge.com/	Co-founded multi-strategy fund.
+p_fund_henry_singleton	COFOUNDED	org_teledyne	Teledyne	1960		https://en.wikipedia.org/wiki/Henry_Singleton	Built and allocated capital masterfully.
+p_venture_vinod_khosla	FOUNDED	org_khosla_ventures	Khosla Ventures	2004		https://www.khoslaventures.com/	Founded the venture firm.
+p_venture_vinod_khosla	COFOUNDED	org_sun_microsystems	Sun Microsystems	1982		https://en.wikipedia.org/wiki/Vinod_Khosla	Co-founded before venture career.
+p_global_macro_jim_rogers	COFOUNDED	org_quantum_fund	Quantum Fund	1973		https://www.jimrogers.com/	Co-founded with George Soros.
+p_global_macro_jim_rogers	PARTNERED_WITH	p_george_soros	George Soros	1973	1980	https://en.wikipedia.org/wiki/Jim_Rogers	Quantum Fund partnership.

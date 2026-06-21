@@ -1,0 +1,42 @@
+source_id	relation	target_id	target_label	start_year	end_year	evidence_url	note
+p_ge_lan	WORKED_AT	org_china_europe_fund	中欧基金 (China Europe Fund)	2014		https://www.zofund.com/	Healthcare investment director.
+p_ge_lan	MANAGED	fund_zhongou_medical	中欧医疗健康混合	2016		https://www.zofund.com/	Flagship healthcare fund.
+p_liu_yanchun	WORKED_AT	org_invesco_great_wall	景顺长城基金	2015		https://www.igwfmc.com/	Deputy GM and equity manager.
+p_liu_yanchun	MANAGED	fund_igw_emerging_growth	景顺长城新兴成长混合	2015		https://www.igwfmc.com/	Flagship consumer-growth fund.
+p_zhao_jun	FOUNDED	org_springs_capital	淡水泉投资 (Springs Capital)	2007		https://en.wikipedia.org/wiki/Hedge_fund	Founded contrarian hedge fund firm.
+p_zhao_jun	WORKED_AT	org_harvest_fund	嘉实基金 (Harvest Fund)	2000	2007	https://fund.eastmoney.com/	Research director and institutional CIO.
+p_yang_dong	FOUNDED	org_ningquan	宁泉资产 (Ningquan Asset)	2018		https://news.cnstock.com/news,jg-201803-4198621.htm	Founded private fund firm.
+p_yang_dong	LED	org_xingquan_fund	兴全基金 (Xingquan Fund)	2003	2017	https://news.cnstock.com/news,jg-201803-4198621.htm	General manager for 13 years.
+p_zhou_yingbo	FOUNDED	org_yunzhou_capital	运舟资本 (Yunzhou Capital)	2022		https://fund.eastmoney.com/	Founded private fund firm.
+p_zhou_yingbo	WORKED_AT	org_china_europe_fund	中欧基金 (China Europe Fund)	2014	2022	https://fund.eastmoney.com/	Star growth/technology manager.
+p_xiao_nan	WORKED_AT	org_efund	易方达基金 (E Fund)	2006		https://www.efunds.com.cn/	Consumer-sector fund manager.
+p_xiao_nan	MANAGED	fund_efund_consumer	易方达消费行业	2012		https://www.efunds.com.cn/	Flagship consumer fund.
+p_douglas_leone	LED	org_sequoia	Sequoia Capital	1988	2022	https://www.sequoiacap.com/	Global managing partner.
+p_douglas_leone	PARTNERED_WITH	p_michael_moritz	Michael Moritz	1996	2022	https://www.sequoiacap.com/	Co-led Sequoia.
+p_brad_feld	COFOUNDED	org_foundry_group	Foundry Group	2007		https://www.foundry.vc/	Co-founded early-stage firm.
+p_brad_feld	COFOUNDED	org_techstars	Techstars	2006		https://www.techstars.com/	Co-founded accelerator network.
+p_david_cowan	LED	org_bessemer	Bessemer Venture Partners	1992		https://www.bvp.com/	Longtime partner.
+p_david_cowan	INVESTED_IN	asset_verisign	VeriSign	1995		https://www.bvp.com/	Landmark security investment.
+p_albert_wenger	LED	org_usv	Union Square Ventures	2008		https://www.usv.com/	Managing partner.
+p_albert_wenger	INVESTED_IN	asset_etsy	Etsy	2007		https://www.usv.com/	Representative investment.
+p_peter_levine	WORKED_AT	org_a16z	Andreessen Horowitz	2011		https://a16z.com/	Enterprise/infrastructure GP.
+p_peter_levine	INVESTED_IN	asset_github	GitHub	2012		https://a16z.com/	Representative investment.
+p_david_hornik	FOUNDED	org_lobby_capital	Lobby Capital	2020		https://www.lobby.vc/	Founded early-stage firm.
+p_david_hornik	WORKED_AT	org_august_capital	August Capital	2000	2020	https://www.augustcap.com/	Longtime general partner.
+p_sonja_hoel_perkins	WORKED_AT	org_menlo_ventures	Menlo Ventures	1994	2005	https://www.menlovc.com/	Early female partner.
+p_sonja_hoel_perkins	COFOUNDED	org_broadway_angels	Broadway Angels	2010		https://www.broadwayangels.com/	Women-investor network.
+p_forest_baskett	WORKED_AT	org_nea	New Enterprise Associates	1999		https://www.nea.com/	Technology general partner.
+p_forest_baskett	WORKED_AT	org_sgi	Silicon Graphics			https://en.wikipedia.org/wiki/Silicon_Graphics	Former chief technology officer.
+p_franklin_pitcher_johnson_jr	FOUNDED	org_asset_management_co	Asset Management Company	1965		https://en.wikipedia.org/wiki/Franklin_P._Johnson_Jr.	Early VC firm.
+p_franklin_pitcher_johnson_jr	COFOUNDED	org_draper_johnson	Draper and Johnson Investment Company	1962		https://en.wikipedia.org/wiki/Franklin_P._Johnson_Jr.	With William Henry Draper III.
+p_freada_kapor_klein	COFOUNDED	org_kapor_capital	Kapor Capital			https://www.kaporcapital.com/	Gap-closing impact VC.
+p_freada_kapor_klein	FOUNDED	org_lpfi	Level Playing Field Institute			https://en.wikipedia.org/wiki/Freada_Kapor_Klein	Diversity nonprofit.
+p_andrew_s_rappaport	WORKED_AT	org_august_capital	August Capital	1996		https://www.augustcap.com/	General partner.
+p_frank_brosens	COFOUNDED	org_taconic	Taconic Capital Advisors	1999		https://www.taconiccap.com/	Co-founded event-driven fund.
+p_frank_brosens	WORKED_AT	org_goldman_sachs	Goldman Sachs	1982	1999	https://en.wikipedia.org/wiki/Taconic_Capital	Co-head of risk arbitrage.
+p_angus_tulloch	LED	org_stewart_investors	Stewart Investors (First State Stewart)	1988	2017	https://www.stewartinvestors.com/	Led Asia-Pacific/EM investing.
+p_david_gait	WORKED_AT	org_stewart_investors	Stewart Investors	1997		https://www.stewartinvestors.com/	Sustainable funds manager.
+p_barbara_corcoran	FOUNDED	org_corcoran_group	The Corcoran Group	1973	2001	https://barbaracorcoran.com/	Built and sold NYC brokerage.
+p_ashish_kacholia	COFOUNDED	org_hungama_digital	Hungama Digital Media			https://en.wikipedia.org/wiki/Ashish_Kacholia	Co-founded before investing full time.
+p_ashish_kacholia	WORKED_AT	org_lucky_securities	Lucky Securities			https://en.wikipedia.org/wiki/Ashish_Kacholia	Early brokerage career.
+p_nemish_shah	COFOUNDED	org_enam	ENAM			https://www.enam.com/	Co-founded the investment house.

@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="阿希什·达万 line art avatar">
+  <defs>
+    <style>
+      .line{fill:none;stroke:#E8E8E8;stroke-width:7;stroke-linecap:round;stroke-linejoin:round}
+      .thin{fill:none;stroke:#E8E8E8;stroke-width:4;stroke-linecap:round;stroke-linejoin:round;opacity:.85}
+      .soft{fill:none;stroke:#E8E8E8;stroke-width:3;stroke-linecap:round;stroke-linejoin:round;opacity:.45}
+      .dot{fill:#E8E8E8;opacity:.8}
+      .hair{fill:none;stroke:#E8E8E8;stroke-width:5;stroke-linecap:round;stroke-linejoin:round}
+      .detail{fill:none;stroke:#E8E8E8;stroke-width:3;stroke-linecap:round;stroke-linejoin:round;opacity:.7}
+      .feature{fill:none;stroke:#E8E8E8;stroke-width:4;stroke-linecap:round;stroke-linejoin:round;opacity:.9}
+    </style>
+  </defs>
+  <!-- circular frame -->
+  <path class="thin" d="M456 293 A210 210 0 0 1 83 350"/>
+  <path class="soft" d="M336 36 A210 210 0 0 1 266 440"/>
+  <path class="soft" d="M439 332 A210 210 0 0 1 66 320"/>
+  <circle class="dot" cx="53" cy="193" r="4"/>
+  <circle class="dot" cx="66" cy="297" r="5"/>
+  <circle class="dot" cx="338" cy="420" r="3"/>
+  <circle class="dot" cx="419" cy="110" r="5"/>
+  <path class="soft" d="M285 425 Q200 396 157 382 Q114 368 93 328 Q71 288 56 241 Q41 193 64 148 Q86 103 127 78 Q168 52 213 40 L258 27"/>
+  <path class="soft" d="M388 98 Q416 178 419 217 Q422 256 398 286 Q374 316 350 343 Q327 370 291 376 Q256 381 219 378 Q182 374 161 344 L139 315"/>
+  <!-- hair -->
+  <path class="hair" d="M226.3842298559384 179.55264005200283 C226.3842298559384 142.6115879306509 285.6157701440616 142.6115879306509 285.6157701440616 179.55264005200283"/>
+  <path class="hair" d="M304.8434204948044 179.55264005200283 Q302.9901927654741 158.58211399132688 301.3494954662805 152.6115879306509"/>
+  <path class="hair" d="M253.7570527342382 179.55264005200283 Q260.96659043860456 158.58211399132688 256.1355053848618 152.6115879306509"/>
+  <path class="hair" d="M261.99279683697955 179.55264005200283 Q263.33232420863015 158.58211399132688 266.37919082138865 152.6115879306509"/>
+  <path class="hair" d="M265.4015789036628 179.55264005200283 Q261.1023409347441 158.58211399132688 253.80589341610292 152.6115879306509"/>
+  <path class="hair" d="M250.90892680013042 179.55264005200283 Q249.28100065684694 158.58211399132688 256.39535026684854 152.6115879306509"/>
+  <!-- face outline -->
+  <path class="line" d="M290 175 C294 189 295 224 281 261 C265 298 256 304 256 304"/>
+  <path class="line" d="M221 175 C217 189 215 224 229 261 C247 298 256 304 256 304"/>
+  <path class="thin" d="M221 175 Q256 170 290 175"/>
+  <!-- ears -->
+  <path class="detail" d="M217 215 Q212 221 217 229"/>
+  <path class="soft" d="M217 220 Q214 220 217 224"/>
+  <path class="detail" d="M295 215 Q300 221 295 229"/>
+  <path class="soft" d="M295 220 Q298 220 295 224"/>
+  <!-- eyes -->
+  <path class="feature" d="M227 218 Q241.3578744132258 211 255 218"/>
+  <path class="detail" d="M229 219 Q241.3578744132258 222 254 219"/>
+  <circle class="dot" cx="241" cy="218" r="5"/>
+  <path class="feature" d="M257 220 Q270.6421255867742 213 285 220"/>
+  <path class="detail" d="M258 221 Q270.6421255867742 225 283 221"/>
+  <circle class="dot" cx="271" cy="220" r="5"/>
+  <!-- eyebrows -->
+  <path class="feature" d="M234 205 Q241 195 250 206" stroke-width="3.5"/>
+  <path class="feature" d="M264 207 Q271 202 279 208" stroke-width="2.9"/>
+  <!-- nose -->
+  <path class="detail" d="M251 228 Q250 236 254 252"/>
+  <path class="detail" d="M252 256 Q254 257 260 256"/>
+  <!-- mouth -->
+  <path class="feature" d="M244 276 Q256 273 268 276"/>
+  <path class="detail" d="M247 277 Q256 280 265 277"/>
+  <path class="thin" d="M244 276 Q256 278 268 276"/>
+  <!-- glasses -->
+  <path class="feature" d="M230.61280407373485 217.65402052684584 A10.74507033949094 10.74507033949094 0 1 1 252.10294475271675 217.65402052684584 A10.74507033949094 10.74507033949094 0 1 1 230.61280407373485 217.65402052684584" stroke-width="3"/>
+  <path class="feature" d="M259.8970552472833 220.00156756192848 A10.74507033949094 10.74507033949094 0 1 1 281.3871959262652 220.00156756192848 A10.74507033949094 10.74507033949094 0 1 1 259.8970552472833 220.00156756192848" stroke-width="3"/>
+  <path class="feature" d="M248.33519281549263 214.65402052684584 Q256.0 209.65402052684584 263.66480718450737 214.65402052684584" stroke-width="3"/>
+  <path class="feature" d="M231.58962865005222 215.65402052684584 L224.6123102477854 212.65402052684584" stroke-width="3"/>
+  <path class="feature" d="M280.4103713499478 215.65402052684584 L287.38768975221467 212.65402052684584" stroke-width="3"/>
+  <!-- expression lines -->
+  <path class="soft" d="M237.20134401541432 189.55264005200283 Q256 187.55264005200283 274.7986559845857 189.55264005200283"/>
+  <path class="soft" d="M237.20134401541432 197.55264005200283 Q256 195.55264005200283 274.7986559845857 197.55264005200283"/>
+  <path class="soft" d="M237.20134401541432 205.55264005200283 Q256 203.55264005200283 274.7986559845857 205.55264005200283"/>
+  <!-- neck & shoulders -->
+  <path class="line" d="M237.95811732986903 303.9298132639962 L234.95811732986903 344.99475938113585"/>
+  <path class="line" d="M274.041882670131 303.9298132639962 L277.041882670131 344.99475938113585"/>
+  <path class="line" d="M234.95811732986903 344.99475938113585 Q205.1918348764961 340.97532135117285 154.3836697529922 365.97532135117285"/>
+  <path class="line" d="M277.041882670131 344.99475938113585 Q306.8081651235039 340.97532135117285 357.6163302470078 365.97532135117285"/>
+  <path class="thin" d="M232.95811732986903 344.99475938113585 Q256 359.99475938113585 279.041882670131 344.99475938113585"/>
+  <!-- peak motif -->
+  <path class="soft" d="M180 485 L220 472.25 L256 463.75 L292 474.375 L332 485"/>
+  <path class="soft" d="M195 485 L235 476.5 L265 470.125 L305 478.625 L320 485"/>
+</svg>

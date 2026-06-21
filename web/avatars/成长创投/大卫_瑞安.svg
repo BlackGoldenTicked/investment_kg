@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="大卫·瑞安 line art avatar">
+  <defs>
+    <style>
+      .line{fill:none;stroke:#E8E8E8;stroke-width:7;stroke-linecap:round;stroke-linejoin:round}
+      .thin{fill:none;stroke:#E8E8E8;stroke-width:4;stroke-linecap:round;stroke-linejoin:round;opacity:.85}
+      .soft{fill:none;stroke:#E8E8E8;stroke-width:3;stroke-linecap:round;stroke-linejoin:round;opacity:.45}
+      .dot{fill:#E8E8E8;opacity:.8}
+      .hair{fill:none;stroke:#E8E8E8;stroke-width:5;stroke-linecap:round;stroke-linejoin:round}
+      .detail{fill:none;stroke:#E8E8E8;stroke-width:3;stroke-linecap:round;stroke-linejoin:round;opacity:.7}
+      .feature{fill:none;stroke:#E8E8E8;stroke-width:4;stroke-linecap:round;stroke-linejoin:round;opacity:.9}
+    </style>
+  </defs>
+  <!-- circular frame -->
+  <path class="thin" d="M359 42 A214 214 0 0 1 162 422"/>
+  <path class="thin" d="M53 215 A204 204 0 0 1 448 163"/>
+  <path class="soft" d="M92 360 A209 209 0 0 1 352 44"/>
+  <circle class="dot" cx="43" cy="217" r="5"/>
+  <circle class="dot" cx="404" cy="80" r="3"/>
+  <path class="soft" d="M392 388 Q303 422 256 429 Q208 436 180 394 Q152 353 109 332 Q66 310 61 263 Q55 215 71 172 Q88 128 123 100 L158 72"/>
+  <path class="soft" d="M115 177 Q130 91 168 69 Q206 46 250 47 Q294 48 335 64 Q376 80 405 115 Q434 150 433 194 Q432 238 433 285 L434 332"/>
+  <path class="soft" d="M429 165 Q419 249 421 294 Q422 340 382 361 Q342 383 303 401 Q264 419 216 421 Q168 422 147 378 Q126 333 96 301 L65 269"/>
+  <!-- hair -->
+  <path class="hair" d="M231.35166352938387 191.11800136512824 Q256 186.49066848683765 280.64833647061613 191.11800136512824"/>
+  <!-- face outline -->
+  <path class="line" d="M288 186 C291 198 293 225 288 254 C264 284 256 289 256 289"/>
+  <path class="line" d="M224 186 C220 198 219 225 224 254 C248 284 256 289 256 289"/>
+  <path class="thin" d="M224 186 Q256 181 288 186"/>
+  <!-- ears -->
+  <path class="detail" d="M219 218 Q212 224 219 233"/>
+  <path class="soft" d="M219 223 Q215 223 219 228"/>
+  <path class="detail" d="M293 218 Q300 224 293 233"/>
+  <path class="soft" d="M293 223 Q297 223 293 228"/>
+  <!-- eyes -->
+  <path class="feature" d="M229 221 Q243.37893838241098 215 258 221"/>
+  <path class="detail" d="M231 222 Q243.37893838241098 225 256 222"/>
+  <circle class="dot" cx="243" cy="221" r="5"/>
+  <path class="feature" d="M254 218 Q268.621061617589 212 283 218"/>
+  <path class="detail" d="M256 219 Q268.621061617589 222 281 219"/>
+  <circle class="dot" cx="269" cy="218" r="5"/>
+  <!-- eyebrows -->
+  <path class="feature" d="M236 209 Q243 200 253 210" stroke-width="2.6"/>
+  <path class="feature" d="M261 207 Q269 203 279 208" stroke-width="2.8"/>
+  <!-- nose -->
+  <path class="detail" d="M257 230 Q255 233 254 244"/>
+  <path class="detail" d="M253 248 Q254 249 259 248"/>
+  <!-- mouth -->
+  <path class="feature" d="M250 272 Q256 265 262 272"/>
+  <path class="detail" d="M253 273 Q256 274 259 273"/>
+  <path class="thin" d="M250 272 Q256 271 262 272"/>
+  <!-- facial hair -->
+  <path class="detail" d="M250.85744046915374 267.99937221261894 Q256 261.99937221261894 261.14255953084626 267.99937221261894"/>
+  <path class="detail" d="M251.50026041050953 269.99937221261894 Q256 264.99937221261894 260.4997395894905 269.99937221261894"/>
+  <!-- neck & shoulders -->
+  <path class="line" d="M238.8628917251363 288.50933151316235 L235.8628917251363 317.1131631064482"/>
+  <path class="line" d="M273.1371082748637 288.50933151316235 L276.1371082748637 317.1131631064482"/>
+  <path class="line" d="M235.8628917251363 317.1131631064482 Q205.96943758727457 313.58972216164386 155.93887517454917 338.58972216164386"/>
+  <path class="line" d="M276.1371082748637 317.1131631064482 Q306.03056241272543 313.58972216164386 356.06112482545086 338.58972216164386"/>
+  <path class="line" d="M230.8628917251363 309.1131631064482 L251 329.1131631064482 L256 322.1131631064482"/>
+  <path class="line" d="M281.1371082748637 309.1131631064482 L261 329.1131631064482 L256 322.1131631064482"/>
+  <!-- peak motif -->
+  <path class="soft" d="M180 485 L220 472.25 L256 463.75 L292 474.375 L332 485"/>
+  <path class="soft" d="M195 485 L235 476.5 L265 470.125 L305 478.625 L320 485"/>
+</svg>

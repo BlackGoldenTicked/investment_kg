@@ -1,0 +1,519 @@
+person_id	name_en	category	confidence	resource_count	edge_count	source_url_count	has_life_summary	has_record_summary	has_style_tags	has_quote_or_principle	has_official_resource	has_book	has_interview	has_video	has_blog	has_paper	has_performance_resource	completeness_score	coverage_tier	missing_items
+p_warren_buffett	Warren Buffett	master	high	5	6	2	yes	yes	yes	yes	yes	no	no	yes	yes	no	yes	10	strong	
+p_charlie_munger	Charlie Munger	master	high	4	3	2	yes	yes	yes	yes	yes	yes	no	no	no	no	yes	9	strong	interview_or_video
+p_benjamin_graham	Benjamin Graham	master	high	3	2	2	yes	yes	yes	yes	no	yes	no	no	no	no	no	7	usable	official_resource;interview_or_video;performance_source
+p_philip_fisher	Philip Fisher	master	medium	2	1	1	yes	yes	yes	yes	no	yes	no	no	no	no	no	7	usable	official_resource;interview_or_video;performance_source
+p_john_templeton	John Templeton	master	high	4	1	2	yes	yes	yes	yes	yes	no	no	no	no	no	yes	8	usable	interview_or_video;book_blog_or_paper
+p_peter_lynch	Peter Lynch	fund_manager	high	3	2	2	yes	yes	yes	yes	no	yes	no	no	no	no	yes	8	usable	official_resource;interview_or_video
+p_george_soros	George Soros	master	high	4	4	2	yes	yes	yes	yes	no	yes	no	no	no	no	yes	8	usable	official_resource;interview_or_video
+p_stanley_druckenmiller	Stanley Druckenmiller	fund_manager	medium	2	2	1	yes	yes	yes	yes	no	no	no	no	no	no	yes	7	usable	official_resource;interview_or_video;book_blog_or_paper
+p_ray_dalio	Ray Dalio	fund_manager	high	6	2	2	yes	yes	yes	yes	yes	yes	yes	no	no	no	yes	10	strong	
+p_jim_simons	Jim Simons	fund_manager	medium	5	2	2	yes	yes	yes	yes	yes	yes	no	no	no	yes	yes	10	strong	interview_or_video
+p_edward_thorp	Edward Thorp	master	medium	3	2	1	yes	yes	yes	yes	no	yes	no	no	no	no	no	7	usable	official_resource;interview_or_video;performance_source
+p_howard_marks	Howard Marks	fund_manager	high	6	2	2	yes	yes	yes	yes	yes	yes	yes	no	yes	no	yes	11	strong	
+p_seth_klarman	Seth Klarman	fund_manager	high	5	2	2	yes	yes	yes	yes	yes	yes	no	no	no	no	yes	9	strong	interview_or_video
+p_joel_greenblatt	Joel Greenblatt	fund_manager	medium	3	1	1	yes	yes	yes	yes	yes	yes	no	no	no	no	yes	9	strong	interview_or_video
+p_michael_burry	Michael Burry	fund_manager	medium	3	1	1	yes	yes	yes	yes	no	yes	no	no	no	no	yes	8	usable	official_resource;interview_or_video
+p_bill_gross	Bill Gross	fund_manager	high	2	2	2	yes	yes	yes	yes	yes	no	no	no	no	no	yes	8	usable	interview_or_video;book_blog_or_paper
+p_john_bogle	John Bogle	master	high	9	2	5	yes	yes	yes	yes	yes	no	no	no	yes	no	yes	9	strong	interview_or_video
+p_david_swensen	David Swensen	allocator	medium	3	1	1	yes	yes	yes	yes	yes	yes	no	no	no	no	yes	9	strong	interview_or_video
+p_carl_icahn	Carl Icahn	master	medium	3	1	1	yes	yes	yes	yes	yes	no	no	no	no	no	yes	8	usable	interview_or_video;book_blog_or_paper
+p_paul_tudor_jones	Paul Tudor Jones	trader	medium	2	1	1	yes	yes	yes	yes	no	no	no	no	no	no	yes	7	usable	official_resource;interview_or_video;book_blog_or_paper
+p_julian_robertson	Julian Robertson	fund_manager	medium	3	2	1	yes	yes	yes	yes	no	no	no	no	no	no	yes	7	usable	official_resource;interview_or_video;book_blog_or_paper
+p_bruce_berkowitz	Bruce Berkowitz	fund_manager	high	1	1	1	yes	yes	yes	yes	no	no	no	no	no	no	yes	7	usable	official_resource;interview_or_video;book_blog_or_paper
+p_david_herro	David Herro	fund_manager	high	1	1	1	yes	yes	yes	yes	no	no	no	no	no	no	yes	7	usable	official_resource;interview_or_video;book_blog_or_paper
+p_rajiv_jain	Rajiv Jain	fund_manager	high	1	1	1	yes	yes	yes	yes	no	no	no	no	no	no	yes	7	usable	official_resource;interview_or_video;book_blog_or_paper
+p_cathie_wood	Cathie Wood	fund_manager	medium	4	1	2	yes	yes	yes	yes	yes	no	no	no	no	yes	yes	9	strong	interview_or_video
+p_terry_smith	Terry Smith	fund_manager	high	4	1	2	yes	yes	yes	yes	no	yes	no	no	yes	no	no	8	usable	official_resource;interview_or_video;performance_source
+p_nick_train	Nick Train	fund_manager	high	3	1	2	yes	yes	yes	yes	no	no	no	no	no	no	no	6	usable	official_resource;interview_or_video;book_blog_or_paper;performance_source
+p_francisco_parames	Francisco Garcia Parames	fund_manager	high	1	1	1	yes	yes	yes	yes	no	no	no	no	no	no	yes	7	usable	official_resource;interview_or_video;book_blog_or_paper
+p_edouard_carmignac	Edouard Carmignac	fund_manager	high	1	1	1	yes	yes	yes	yes	no	no	no	no	no	no	yes	7	usable	official_resource;interview_or_video;book_blog_or_paper
+p_li_lu	Li Lu	fund_manager	medium	4	2	2	yes	yes	yes	yes	no	no	yes	no	no	no	yes	8	usable	official_resource;book_blog_or_paper
+p_zhang_lei	Zhang Lei	fund_manager	medium	3	2	2	yes	yes	yes	yes	no	yes	no	no	no	no	no	7	usable	official_resource;interview_or_video;performance_source
+p_duan_yongping	Duan Yongping	retail_or_independent	medium	2	2	2	yes	yes	yes	yes	no	no	no	no	no	no	no	6	usable	official_resource;interview_or_video;book_blog_or_paper;performance_source
+p_rakesh_jhunjhunwala	Rakesh Jhunjhunwala	retail_or_independent	medium	2	2	2	yes	yes	yes	yes	no	no	no	no	no	no	no	6	usable	official_resource;interview_or_video;book_blog_or_paper;performance_source
+p_mohnish_pabrai	Mohnish Pabrai	fund_manager	medium	2	2	1	yes	yes	yes	yes	no	yes	no	no	no	no	yes	8	usable	official_resource;interview_or_video
+p_guy_spier	Guy Spier	fund_manager	medium	1	1	1	yes	yes	yes	yes	no	yes	no	no	no	no	no	7	usable	official_resource;interview_or_video;performance_source
+p_william_oneil	William J. O'Neil	trader	medium	2	1	1	yes	yes	yes	yes	no	yes	no	no	no	no	no	7	usable	official_resource;interview_or_video;performance_source
+p_nicolas_darvas	Nicolas Darvas	retail_or_independent	low	1	1	1	yes	yes	yes	yes	no	yes	no	no	no	no	no	7	usable	official_resource;interview_or_video;performance_source
+p_jesse_livermore	Jesse Livermore	trader	medium	2	1	1	yes	yes	yes	yes	no	yes	no	no	no	no	no	7	usable	official_resource;interview_or_video;performance_source
+p_lin_yuan	Lin Yuan	retail_or_independent	low	1	1	1	yes	yes	yes	yes	no	no	no	no	no	no	no	6	usable	official_resource;interview_or_video;book_blog_or_paper;performance_source
+p_dan_bin	Dan Bin	fund_manager	low	1	1	1	yes	yes	yes	yes	no	no	no	no	no	no	no	6	usable	official_resource;interview_or_video;book_blog_or_paper;performance_source
+p_feng_liu	Feng Liu	fund_manager	low	1	1	1	yes	yes	yes	yes	no	no	no	no	no	no	no	6	usable	official_resource;interview_or_video;book_blog_or_paper;performance_source
+p_walter_schloss	Walter Schloss	master	medium	1	2	1	yes	yes	yes	yes	no	no	no	no	no	no	no	6	usable	official_resource;interview_or_video;book_blog_or_paper;performance_source
+p_irving_kahn	Irving Kahn	master	medium	1	2	1	yes	yes	yes	yes	no	no	no	no	no	no	no	6	usable	official_resource;interview_or_video;book_blog_or_paper;performance_source
+p_lou_simpson	Lou Simpson	fund_manager	medium	1	2	1	yes	yes	yes	yes	no	no	no	no	no	no	no	6	usable	official_resource;interview_or_video;book_blog_or_paper;performance_source
+p_tom_russo	Tom Russo	fund_manager	medium	1	1	1	yes	yes	yes	yes	no	no	no	no	no	no	no	6	usable	official_resource;interview_or_video;book_blog_or_paper;performance_source
+p_chuck_akre	Chuck Akre	fund_manager	medium	3	1	1	yes	yes	yes	yes	yes	no	no	no	no	no	yes	8	usable	interview_or_video;book_blog_or_paper
+p_tom_gayner	Tom Gayner	fund_manager	medium	1	1	1	yes	yes	yes	yes	no	no	no	no	no	no	no	6	usable	official_resource;interview_or_video;book_blog_or_paper;performance_source
+p_prem_watsa	Prem Watsa	fund_manager	medium	1	1	1	yes	yes	yes	yes	no	no	no	no	no	no	no	6	usable	official_resource;interview_or_video;book_blog_or_paper;performance_source
+p_peter_cundill	Peter Cundill	fund_manager	medium	1	1	1	yes	yes	yes	yes	no	no	no	no	no	no	no	6	usable	official_resource;interview_or_video;book_blog_or_paper;performance_source
+p_francis_chou	Francis Chou	fund_manager	medium	1	1	1	yes	yes	yes	yes	no	no	no	no	no	no	no	6	usable	official_resource;interview_or_video;book_blog_or_paper;performance_source
+p_jean_marie_eveillard	Jean-Marie Eveillard	fund_manager	medium	1	1	1	yes	yes	yes	yes	no	no	no	no	no	no	no	6	usable	official_resource;interview_or_video;book_blog_or_paper;performance_source
+p_marty_whitman	Martin J. Whitman	fund_manager	medium	1	1	1	yes	yes	yes	yes	no	no	no	no	no	no	no	6	usable	official_resource;interview_or_video;book_blog_or_paper;performance_source
+p_bill_nygren	Bill Nygren	fund_manager	medium	1	1	1	yes	yes	yes	yes	no	no	no	no	no	no	no	6	usable	official_resource;interview_or_video;book_blog_or_paper;performance_source
+p_mason_hawkins	Mason Hawkins	fund_manager	medium	1	1	1	yes	yes	yes	yes	no	no	no	no	no	no	no	6	usable	official_resource;interview_or_video;book_blog_or_paper;performance_source
+p_donald_yacktman	Donald Yacktman	fund_manager	medium	1	1	1	yes	yes	yes	yes	no	no	no	no	no	no	no	6	usable	official_resource;interview_or_video;book_blog_or_paper;performance_source
+p_ron_baron	Ron Baron	fund_manager	medium	1	1	1	yes	yes	yes	yes	no	no	no	no	no	no	no	6	usable	official_resource;interview_or_video;book_blog_or_paper;performance_source
+p_ken_fisher	Ken Fisher	fund_manager	medium	1	1	1	yes	yes	yes	yes	no	no	no	no	no	no	no	6	usable	official_resource;interview_or_video;book_blog_or_paper;performance_source
+p_mario_gabelli	Mario Gabelli	fund_manager	medium	1	1	1	yes	yes	yes	yes	no	no	no	no	no	no	no	6	usable	official_resource;interview_or_video;book_blog_or_paper;performance_source
+p_bill_miller	Bill Miller	fund_manager	medium	1	1	1	yes	yes	yes	yes	no	no	no	no	no	no	no	6	usable	official_resource;interview_or_video;book_blog_or_paper;performance_source
+p_will_danoff	Will Danoff	fund_manager	medium	1	1	1	yes	yes	yes	yes	no	no	no	no	no	no	no	6	usable	official_resource;interview_or_video;book_blog_or_paper;performance_source
+p_joel_tillinghast	Joel Tillinghast	fund_manager	high	2	1	1	yes	yes	yes	yes	no	no	no	no	no	no	yes	7	usable	official_resource;interview_or_video;book_blog_or_paper
+p_anthony_bolton	Anthony Bolton	fund_manager	medium	1	1	1	yes	yes	yes	yes	no	no	no	no	no	no	no	6	usable	official_resource;interview_or_video;book_blog_or_paper;performance_source
+p_neil_woodford	Neil Woodford	fund_manager	medium	1	1	1	yes	yes	yes	yes	no	no	no	no	no	no	no	6	usable	official_resource;interview_or_video;book_blog_or_paper;performance_source
+p_alexander_darwall	Alexander Darwall	fund_manager	medium	2	1	1	yes	yes	yes	yes	yes	no	no	no	no	no	no	7	usable	interview_or_video;book_blog_or_paper;performance_source
+p_mark_slater	Mark Slater	fund_manager	medium	2	1	1	yes	yes	yes	yes	yes	no	no	no	no	no	no	7	usable	interview_or_video;book_blog_or_paper;performance_source
+p_jim_slater	Jim Slater	fund_manager	medium	1	2	1	yes	yes	yes	yes	no	no	no	no	no	no	no	6	usable	official_resource;interview_or_video;book_blog_or_paper;performance_source
+p_mark_mobius	Mark Mobius	fund_manager	medium	1	1	1	yes	yes	yes	yes	no	no	no	no	no	no	no	6	usable	official_resource;interview_or_video;book_blog_or_paper;performance_source
+p_allan_gray	Allan Gray	fund_manager	medium	1	2	1	yes	yes	yes	yes	no	no	no	no	no	no	no	6	usable	official_resource;interview_or_video;book_blog_or_paper;performance_source
+p_william_browne	William Browne	fund_manager	medium	2	2	1	yes	yes	yes	yes	yes	no	no	no	no	no	no	7	usable	interview_or_video;book_blog_or_paper;performance_source
+p_alvaro_guzman	Alvaro Guzman de Lazaro	fund_manager	high	1	1	1	yes	yes	yes	yes	no	no	no	no	no	no	yes	7	usable	official_resource;interview_or_video;book_blog_or_paper
+p_fernando_bernad	Fernando Bernad	fund_manager	high	1	1	1	yes	yes	yes	yes	no	no	no	no	no	no	yes	7	usable	official_resource;interview_or_video;book_blog_or_paper
+p_luis_stuhlberger	Luis Stuhlberger	fund_manager	medium	1	1	1	yes	yes	yes	yes	no	no	no	no	no	no	no	6	usable	official_resource;interview_or_video;book_blog_or_paper;performance_source
+p_jorge_paulo_lemann	Jorge Paulo Lemann	allocator	medium	1	1	1	yes	yes	yes	yes	no	no	no	no	no	no	no	6	usable	official_resource;interview_or_video;book_blog_or_paper;performance_source
+p_nicolai_tangen	Nicolai Tangen	allocator	high	2	2	2	yes	yes	yes	yes	no	no	yes	no	no	no	no	7	usable	official_resource;book_blog_or_paper;performance_source
+p_yngve_slyngstad	Yngve Slyngstad	allocator	medium	1	1	1	yes	yes	yes	yes	no	no	no	no	no	no	no	6	usable	official_resource;interview_or_video;book_blog_or_paper;performance_source
+p_jeremy_grantham	Jeremy Grantham	fund_manager	medium	1	1	1	yes	yes	yes	yes	no	no	no	no	no	no	no	6	usable	official_resource;interview_or_video;book_blog_or_paper;performance_source
+p_mohamed_el_erian	Mohamed El-Erian	allocator	medium	1	1	1	yes	yes	yes	yes	no	no	no	no	no	no	no	6	usable	official_resource;interview_or_video;book_blog_or_paper;performance_source
+p_bruce_kovner	Bruce Kovner	fund_manager	medium	2	1	1	yes	yes	yes	yes	no	yes	no	no	no	no	no	7	usable	official_resource;interview_or_video;performance_source
+p_louis_bacon	Louis Bacon	fund_manager	medium	1	1	1	yes	yes	yes	yes	no	no	no	no	no	no	no	6	usable	official_resource;interview_or_video;book_blog_or_paper;performance_source
+p_michael_steinhardt	Michael Steinhardt	fund_manager	medium	1	1	1	yes	yes	yes	yes	no	no	no	no	no	no	no	6	usable	official_resource;interview_or_video;book_blog_or_paper;performance_source
+p_kenneth_griffin	Kenneth C. Griffin	fund_manager	medium	1	1	1	yes	yes	yes	yes	no	no	no	no	no	no	no	6	usable	official_resource;interview_or_video;book_blog_or_paper;performance_source
+p_steven_cohen	Steven A. Cohen	fund_manager	medium	1	2	1	yes	yes	yes	yes	no	no	no	no	no	no	no	6	usable	official_resource;interview_or_video;book_blog_or_paper;performance_source
+p_david_tepper	David Tepper	fund_manager	medium	1	1	1	yes	yes	yes	yes	no	no	no	no	no	no	no	6	usable	official_resource;interview_or_video;book_blog_or_paper;performance_source
+p_john_paulson	John Paulson	fund_manager	medium	1	1	1	yes	yes	yes	yes	no	no	no	no	no	no	no	6	usable	official_resource;interview_or_video;book_blog_or_paper;performance_source
+p_daniel_loeb	Daniel Loeb	fund_manager	medium	2	1	2	yes	yes	yes	yes	no	no	no	no	no	no	no	6	usable	official_resource;interview_or_video;book_blog_or_paper;performance_source
+p_bill_ackman	Bill Ackman	fund_manager	medium	1	2	1	yes	yes	yes	yes	no	no	no	no	no	no	no	6	usable	official_resource;interview_or_video;book_blog_or_paper;performance_source
+p_david_einhorn	David Einhorn	fund_manager	medium	1	1	1	yes	yes	yes	yes	no	no	no	no	no	no	no	6	usable	official_resource;interview_or_video;book_blog_or_paper;performance_source
+p_chase_coleman	Chase Coleman	fund_manager	medium	2	2	2	yes	yes	yes	yes	no	no	no	no	no	no	no	6	usable	official_resource;interview_or_video;book_blog_or_paper;performance_source
+p_lee_ainslie	Lee Ainslie	fund_manager	medium	1	2	1	yes	yes	yes	yes	no	no	no	no	no	no	no	6	usable	official_resource;interview_or_video;book_blog_or_paper;performance_source
+p_andreas_halvorsen	Andreas Halvorsen	fund_manager	medium	1	2	1	yes	yes	yes	yes	no	no	no	no	no	no	no	6	usable	official_resource;interview_or_video;book_blog_or_paper;performance_source
+p_israel_englander	Israel Englander	fund_manager	medium	1	1	1	yes	yes	yes	yes	no	no	no	no	no	no	no	6	usable	official_resource;interview_or_video;book_blog_or_paper;performance_source
+p_cliff_asness	Cliff Asness	fund_manager	medium	1	2	1	yes	yes	yes	yes	no	no	no	no	no	no	no	6	usable	official_resource;interview_or_video;book_blog_or_paper;performance_source
+p_david_shaw	David E. Shaw	fund_manager	medium	1	1	1	yes	yes	yes	yes	no	no	no	no	no	no	no	6	usable	official_resource;interview_or_video;book_blog_or_paper;performance_source
+p_peter_brown	Peter Brown	fund_manager	medium	1	2	1	yes	yes	yes	yes	no	no	no	no	no	no	no	6	usable	official_resource;interview_or_video;book_blog_or_paper;performance_source
+p_robert_mercer	Robert Mercer	fund_manager	medium	1	1	1	yes	yes	yes	yes	no	no	no	no	no	no	no	6	usable	official_resource;interview_or_video;book_blog_or_paper;performance_source
+p_john_overdeck	John Overdeck	fund_manager	medium	1	1	1	yes	yes	yes	yes	no	no	no	no	no	no	no	6	usable	official_resource;interview_or_video;book_blog_or_paper;performance_source
+p_david_siegel_twosigma	David Siegel	fund_manager	medium	1	1	1	yes	yes	yes	yes	no	no	no	no	no	no	no	6	usable	official_resource;interview_or_video;book_blog_or_paper;performance_source
+p_richard_dennis	Richard Dennis	trader	medium	1	2	1	yes	yes	yes	yes	no	no	no	no	no	no	no	6	usable	official_resource;interview_or_video;book_blog_or_paper;performance_source
+p_william_eckhardt	William Eckhardt	trader	medium	2	2	1	yes	yes	yes	yes	yes	no	no	no	no	no	no	7	usable	interview_or_video;book_blog_or_paper;performance_source
+p_ed_seykota	Ed Seykota	trader	medium	1	1	1	yes	yes	yes	yes	no	no	no	no	no	no	no	6	usable	official_resource;interview_or_video;book_blog_or_paper;performance_source
+p_larry_hite	Larry Hite	trader	medium	1	1	1	yes	yes	yes	yes	no	no	no	no	no	no	no	6	usable	official_resource;interview_or_video;book_blog_or_paper;performance_source
+p_marty_schwartz	Marty Schwartz	trader	medium	1	1	1	yes	yes	yes	yes	no	no	no	no	no	no	no	6	usable	official_resource;interview_or_video;book_blog_or_paper;performance_source
+p_linda_raschke	Linda Bradford Raschke	trader	medium	2	1	1	yes	yes	yes	yes	no	yes	no	no	no	no	no	7	usable	official_resource;interview_or_video;performance_source
+p_mark_minervini	Mark Minervini	trader	medium	1	1	1	yes	yes	yes	yes	no	no	no	no	no	no	no	6	usable	official_resource;interview_or_video;book_blog_or_paper;performance_source
+p_tom_basso	Tom Basso	trader	medium	2	1	1	yes	yes	yes	yes	yes	no	no	no	no	no	no	7	usable	interview_or_video;book_blog_or_paper;performance_source
+p_bill_lipschutz	Bill Lipschutz	trader	medium	2	2	1	yes	yes	yes	yes	yes	no	no	no	no	no	no	7	usable	interview_or_video;book_blog_or_paper;performance_source
+p_rakesh_damani	Radhakishan Damani	retail_or_independent	medium	1	1	1	yes	yes	yes	yes	no	no	no	no	no	no	no	6	usable	official_resource;interview_or_video;book_blog_or_paper;performance_source
+p_raamdeo_agrawal	Raamdeo Agrawal	fund_manager	medium	1	1	1	yes	yes	yes	yes	no	no	no	no	no	no	no	6	usable	official_resource;interview_or_video;book_blog_or_paper;performance_source
+p_vijay_kedia	Vijay Kedia	retail_or_independent	low	1	1	1	yes	yes	yes	yes	no	no	no	no	no	no	no	6	usable	official_resource;interview_or_video;book_blog_or_paper;performance_source
+p_ashish_kacholia	Ashish Kacholia	retail_or_independent	low	1	2	1	yes	yes	yes	yes	no	no	no	no	no	no	no	6	usable	official_resource;interview_or_video;book_blog_or_paper;performance_source
+p_nemish_shah	Nemish Shah	retail_or_independent	low	2	1	1	yes	yes	yes	yes	yes	no	no	no	no	no	no	7	usable	interview_or_video;book_blog_or_paper;performance_source
+p_saurabh_mukherjea	Saurabh Mukherjea	fund_manager	medium	1	1	1	yes	yes	yes	yes	no	no	no	no	no	no	no	6	usable	official_resource;interview_or_video;book_blog_or_paper;performance_source
+p_prashant_jain	Prashant Jain	fund_manager	medium	1	1	1	yes	yes	yes	yes	no	no	no	no	no	no	no	6	usable	official_resource;interview_or_video;book_blog_or_paper;performance_source
+p_sankaran_naren	S. Naren	fund_manager	medium	1	1	1	yes	yes	yes	yes	no	no	no	no	no	no	no	6	usable	official_resource;interview_or_video;book_blog_or_paper;performance_source
+p_masayoshi_son	Masayoshi Son	allocator	medium	1	2	1	yes	yes	yes	yes	no	no	no	no	no	no	no	6	usable	official_resource;interview_or_video;book_blog_or_paper;performance_source
+p_neil_shen	Neil Shen	venture	high	2	2	2	yes	yes	yes	yes	no	no	no	no	no	no	yes	7	usable	official_resource;interview_or_video;book_blog_or_paper
+p_jenny_lee	Jenny Lee	venture	high	1	0	1	yes	yes	yes	yes	no	no	no	no	no	no	yes	6	usable	relationship_edge;official_resource;interview_or_video;book_blog_or_paper
+p_anna_fang	Anna Fang	venture	high	1	1	1	yes	yes	yes	yes	no	no	no	no	no	no	yes	7	usable	official_resource;interview_or_video;book_blog_or_paper
+p_xu_xiaoping	Xu Xiaoping	venture	medium	1	1	1	yes	yes	yes	yes	no	no	no	no	no	no	no	6	usable	official_resource;interview_or_video;book_blog_or_paper;performance_source
+p_zhu_xiaohu	Zhu Xiaohu	venture	medium	1	1	1	yes	yes	yes	yes	no	no	no	no	no	no	no	6	usable	official_resource;interview_or_video;book_blog_or_paper;performance_source
+p_hans_tung	Hans Tung	venture	high	1	0	1	yes	yes	yes	yes	no	no	no	no	no	no	yes	6	usable	relationship_edge;official_resource;interview_or_video;book_blog_or_paper
+p_jixun_foo	Jixun Foo	venture	high	1	0	1	yes	yes	yes	yes	no	no	no	no	no	no	yes	6	usable	relationship_edge;official_resource;interview_or_video;book_blog_or_paper
+p_kathy_xu	Kathy Xu	venture	medium	1	1	1	yes	yes	yes	yes	no	no	no	no	no	no	no	6	usable	official_resource;interview_or_video;book_blog_or_paper;performance_source
+p_alfred_lin	Alfred Lin	venture	high	1	1	1	yes	yes	yes	yes	no	no	no	no	no	no	yes	7	usable	official_resource;interview_or_video;book_blog_or_paper
+p_michael_moritz	Michael Moritz	venture	medium	1	1	1	yes	yes	yes	yes	no	no	no	no	no	no	no	6	usable	official_resource;interview_or_video;book_blog_or_paper;performance_source
+p_doug_leone	Doug Leone	venture	high	1	1	1	yes	yes	yes	yes	no	no	no	no	no	no	yes	7	usable	official_resource;interview_or_video;book_blog_or_paper
+p_roelof_botha	Roelof Botha	venture	high	1	1	1	yes	yes	yes	yes	no	no	no	no	no	no	no	6	usable	official_resource;interview_or_video;book_blog_or_paper;performance_source
+p_john_doerr	John Doerr	venture	medium	1	1	1	yes	yes	yes	yes	no	no	no	no	no	no	no	6	usable	official_resource;interview_or_video;book_blog_or_paper;performance_source
+p_bill_gurley	Bill Gurley	venture	medium	1	1	1	yes	yes	yes	yes	no	no	no	no	no	no	no	6	usable	official_resource;interview_or_video;book_blog_or_paper;performance_source
+p_peter_fenton	Peter Fenton	venture	high	1	1	1	yes	yes	yes	yes	no	no	no	no	no	no	yes	7	usable	official_resource;interview_or_video;book_blog_or_paper
+p_marc_andreessen	Marc Andreessen	venture	medium	1	1	1	yes	yes	yes	yes	no	no	no	no	no	no	no	6	usable	official_resource;interview_or_video;book_blog_or_paper;performance_source
+p_ben_horowitz	Ben Horowitz	venture	medium	1	1	1	yes	yes	yes	yes	no	no	no	no	no	no	no	6	usable	official_resource;interview_or_video;book_blog_or_paper;performance_source
+p_peter_thiel	Peter Thiel	venture	medium	1	1	1	yes	yes	yes	yes	no	no	no	no	no	no	no	6	usable	official_resource;interview_or_video;book_blog_or_paper;performance_source
+p_mary_meeker	Mary Meeker	venture	high	1	1	1	yes	yes	yes	yes	no	no	no	no	no	no	no	6	usable	official_resource;interview_or_video;book_blog_or_paper;performance_source
+p_fred_wilson	Fred Wilson	venture	medium	1	1	1	yes	yes	yes	yes	no	no	no	no	yes	no	no	7	usable	official_resource;interview_or_video;performance_source
+p_jim_goetz	Jim Goetz	venture	medium	1	1	1	yes	yes	yes	yes	no	no	no	no	no	no	no	6	usable	official_resource;interview_or_video;book_blog_or_paper;performance_source
+p_josh_kopelman	Josh Kopelman	venture	high	1	0	1	yes	yes	yes	yes	no	no	no	no	no	no	yes	6	usable	relationship_edge;official_resource;interview_or_video;book_blog_or_paper
+p_chris_sacca	Chris Sacca	venture	medium	1	1	1	yes	yes	yes	yes	no	no	no	no	no	no	no	6	usable	official_resource;interview_or_video;book_blog_or_paper;performance_source
+p_yuri_milner	Yuri Milner	venture	medium	1	1	1	yes	yes	yes	yes	no	no	no	no	no	no	no	6	usable	official_resource;interview_or_video;book_blog_or_paper;performance_source
+p_lee_fixel	Lee Fixel	venture	high	1	1	1	yes	yes	yes	yes	no	no	no	no	no	no	yes	7	usable	official_resource;interview_or_video;book_blog_or_paper
+p_danny_rimer	Danny Rimer	venture	high	1	0	1	yes	yes	yes	yes	no	no	no	no	no	no	yes	6	usable	relationship_edge;official_resource;interview_or_video;book_blog_or_paper
+p_luciana_lixandru	Luciana Lixandru	venture	high	1	0	1	yes	yes	yes	yes	no	no	no	no	no	no	yes	6	usable	relationship_edge;official_resource;interview_or_video;book_blog_or_paper
+p_brian_singerman	Brian Singerman	venture	high	1	0	1	yes	yes	yes	yes	no	no	no	no	no	no	yes	6	usable	relationship_edge;official_resource;interview_or_video;book_blog_or_paper
+p_elad_gil	Elad Gil	venture	high	1	0	1	yes	yes	yes	yes	no	no	no	no	no	no	yes	6	usable	relationship_edge;official_resource;interview_or_video;book_blog_or_paper
+p_kirsten_green	Kirsten Green	venture	high	1	1	1	yes	yes	yes	yes	no	no	no	no	no	no	yes	7	usable	official_resource;interview_or_video;book_blog_or_paper
+p_ann_miura_ko	Ann Miura-Ko	venture	medium	2	1	1	yes	yes	yes	yes	yes	no	no	no	no	no	no	7	usable	interview_or_video;book_blog_or_paper;performance_source
+p_aileen_lee	Aileen Lee	venture	medium	1	1	1	yes	yes	yes	yes	no	no	no	no	no	no	no	6	usable	official_resource;interview_or_video;book_blog_or_paper;performance_source
+p_kai_fu_lee	Kai-Fu Lee	venture	medium	1	1	1	yes	yes	yes	yes	no	no	no	no	no	no	no	6	usable	official_resource;interview_or_video;book_blog_or_paper;performance_source
+p_wang_yawei	Wang Yawei	fund_manager	low	1	1	1	yes	yes	yes	yes	no	no	no	no	no	no	no	6	usable	official_resource;interview_or_video;book_blog_or_paper;performance_source
+p_qiu_guolu	Qiu Guolu	fund_manager	low	1	3	1	yes	yes	yes	yes	no	no	no	no	no	no	no	6	usable	official_resource;interview_or_video;book_blog_or_paper;performance_source
+p_deng_xiaofeng	Deng Xiaofeng	fund_manager	low	1	1	1	yes	yes	yes	yes	no	no	no	no	no	no	no	6	usable	official_resource;interview_or_video;book_blog_or_paper;performance_source
+p_zhang_kun	Zhang Kun	fund_manager	low	1	1	1	yes	yes	yes	yes	no	no	no	no	no	no	no	6	usable	official_resource;interview_or_video;book_blog_or_paper;performance_source
+p_zhu_shaoxing	Zhu Shaoxing	fund_manager	low	1	1	1	yes	yes	yes	yes	no	no	no	no	no	no	no	6	usable	official_resource;interview_or_video;book_blog_or_paper;performance_source
+p_xie_zhiyu	Xie Zhiyu	fund_manager	low	1	1	1	yes	yes	yes	yes	no	no	no	no	no	no	no	6	usable	official_resource;interview_or_video;book_blog_or_paper;performance_source
+p_fu_pengbo	Fu Pengbo	fund_manager	low	1	1	1	yes	yes	yes	yes	no	no	no	no	no	no	no	6	usable	official_resource;interview_or_video;book_blog_or_paper;performance_source
+p_chen_guangming	Chen Guangming	fund_manager	low	1	1	1	yes	yes	yes	yes	no	no	no	no	no	no	no	6	usable	official_resource;interview_or_video;book_blog_or_paper;performance_source
+p_dong_chengfei	Dong Chengfei	fund_manager	low	1	1	1	yes	yes	yes	yes	no	no	no	no	no	no	no	6	usable	official_resource;interview_or_video;book_blog_or_paper;performance_source
+p_wang_guobin	Wang Guobin	fund_manager	low	1	1	1	yes	yes	yes	yes	no	no	no	no	no	no	no	6	usable	official_resource;interview_or_video;book_blog_or_paper;performance_source
+p_zhao_danyang	Zhao Danyang	fund_manager	low	1	1	1	yes	yes	yes	yes	no	no	no	no	no	no	no	6	usable	official_resource;interview_or_video;book_blog_or_paper;performance_source
+p_qiu_guogen	Qiu Guogen	fund_manager	low	1	1	1	yes	yes	yes	yes	no	no	no	no	no	no	no	6	usable	official_resource;interview_or_video;book_blog_or_paper;performance_source
+p_ge_weidong	Ge Weidong	trader	low	1	1	1	yes	yes	yes	yes	no	no	no	no	no	no	no	6	usable	official_resource;interview_or_video;book_blog_or_paper;performance_source
+p_li_chi	Li Chi	fund_manager	low	1	0	1	yes	yes	yes	yes	no	no	no	no	no	no	no	5	thin	relationship_edge;official_resource;interview_or_video;book_blog_or_paper;performance_source
+p_yang_dong	Yang Dong	fund_manager	low	1	2	1	yes	yes	yes	yes	no	no	no	no	no	no	no	6	usable	official_resource;interview_or_video;book_blog_or_paper;performance_source
+p_li_jie	Li Jie	retail_or_independent	low	1	0	1	yes	yes	yes	yes	no	no	no	no	no	no	no	5	thin	relationship_edge;official_resource;interview_or_video;book_blog_or_paper;performance_source
+p_liang_hong	Liang Hong	retail_or_independent	low	1	0	1	yes	yes	yes	yes	no	no	no	no	no	no	no	5	thin	relationship_edge;official_resource;interview_or_video;book_blog_or_paper;performance_source
+p_shan_weijian	Shan Weijian	private_equity	medium	1	1	1	yes	yes	yes	yes	no	no	no	no	no	no	no	6	usable	official_resource;interview_or_video;book_blog_or_paper;performance_source
+p_henry_kravis	Henry Kravis	private_equity	medium	1	1	1	yes	yes	yes	yes	no	no	no	no	no	no	no	6	usable	official_resource;interview_or_video;book_blog_or_paper;performance_source
+p_stephen_schwarzman	Stephen Schwarzman	private_equity	medium	1	1	1	yes	yes	yes	yes	no	no	no	no	no	no	no	6	usable	official_resource;interview_or_video;book_blog_or_paper;performance_source
+p_david_rubenstein	David Rubenstein	private_equity	medium	1	1	1	yes	yes	yes	yes	no	no	no	no	no	no	no	6	usable	official_resource;interview_or_video;book_blog_or_paper;performance_source
+p_leon_black	Leon Black	private_equity	medium	1	1	1	yes	yes	yes	yes	no	no	no	no	no	no	no	6	usable	official_resource;interview_or_video;book_blog_or_paper;performance_source
+p_kkr_george_roberts	George Roberts	private_equity	medium	1	1	1	yes	yes	yes	yes	no	no	no	no	no	no	no	6	usable	official_resource;interview_or_video;book_blog_or_paper;performance_source
+p_kerr_neilson	Kerr Neilson	fund_manager	medium	2	1	1	yes	yes	yes	yes	yes	no	no	no	no	no	no	7	usable	interview_or_video;book_blog_or_paper;performance_source
+p_hamish_douglass	Hamish Douglass	fund_manager	medium	2	2	1	yes	yes	yes	yes	yes	no	no	no	no	no	no	7	usable	interview_or_video;book_blog_or_paper;performance_source
+p_geoff_wilson	Geoff Wilson	fund_manager	medium	2	1	1	yes	yes	yes	yes	yes	no	no	no	no	no	no	7	usable	interview_or_video;book_blog_or_paper;performance_source
+p_abigail_johnson	Abigail Johnson	allocator	medium	1	1	1	yes	yes	yes	yes	no	no	no	no	no	no	no	6	usable	official_resource;interview_or_video;book_blog_or_paper;performance_source
+p_larry_fink	Larry Fink	allocator	medium	1	1	1	yes	yes	yes	yes	no	no	no	no	no	no	no	6	usable	official_resource;interview_or_video;book_blog_or_paper;performance_source
+p_barbara_corcoran	Barbara Corcoran	retail_or_independent	low	2	1	1	yes	yes	yes	yes	yes	no	no	no	no	no	no	7	usable	interview_or_video;book_blog_or_paper;performance_source
+p_kevin_oleary	Kevin O'Leary	retail_or_independent	low	2	2	1	yes	yes	yes	yes	yes	no	no	no	no	no	no	7	usable	interview_or_video;book_blog_or_paper;performance_source
+p_tobias_carlisle	Tobias Carlisle	fund_manager	medium	1	1	1	yes	yes	yes	yes	no	no	no	no	no	no	no	6	usable	official_resource;interview_or_video;book_blog_or_paper;performance_source
+p_michael_mauboussin	Michael Mauboussin	allocator	medium	1	1	1	yes	yes	yes	yes	no	no	no	no	no	no	no	6	usable	official_resource;interview_or_video;book_blog_or_paper;performance_source
+p_aswath_damodaran	Aswath Damodaran	allocator	medium	1	1	1	yes	yes	yes	yes	no	no	no	no	no	no	yes	7	usable	official_resource;interview_or_video;book_blog_or_paper
+p_john_neff	John Neff	fund_manager	medium	1	1	1	yes	yes	yes	yes	no	no	no	no	no	no	no	6	usable	official_resource;interview_or_video;book_blog_or_paper;performance_source
+p_richard_chandler	Richard Chandler	fund_manager	medium	1	1	1	yes	yes	yes	yes	no	no	no	no	no	no	no	6	usable	official_resource;interview_or_video;book_blog_or_paper;performance_source
+p_christopher_chandler	Christopher Chandler	fund_manager	medium	1	1	1	yes	yes	yes	yes	no	no	no	no	no	no	no	6	usable	official_resource;interview_or_video;book_blog_or_paper;performance_source
+p_wilbur_ross	Wilbur Ross	private_equity	medium	1	1	1	yes	yes	yes	yes	no	no	no	no	no	no	no	6	usable	official_resource;interview_or_video;book_blog_or_paper;performance_source
+p_sam_zell	Sam Zell	real_assets	medium	1	1	1	yes	yes	yes	yes	no	no	no	no	no	no	no	6	usable	official_resource;interview_or_video;book_blog_or_paper;performance_source
+p_stephen_mandel	Stephen Mandel	fund_manager	medium	1	2	1	yes	yes	yes	yes	no	no	no	no	no	no	no	6	usable	official_resource;interview_or_video;book_blog_or_paper;performance_source
+p_philippe_laffont	Philippe Laffont	fund_manager	medium	1	2	1	yes	yes	yes	yes	no	no	no	no	no	no	no	6	usable	official_resource;interview_or_video;book_blog_or_paper;performance_source
+p_joe_lonsdale	Joe Lonsdale	venture	medium	2	5	2	yes	yes	yes	yes	yes	no	no	no	no	no	no	7	usable	interview_or_video;book_blog_or_paper;performance_source
+p_paul_graham	Paul Graham	venture	medium	2	7	2	yes	yes	yes	yes	yes	no	no	no	no	no	no	7	usable	interview_or_video;book_blog_or_paper;performance_source
+p_alfred_winslow_jones	Alfred Winslow Jones	fund_manager	medium	2	2	2	yes	yes	yes	yes	no	no	no	no	no	no	no	6	usable	official_resource;interview_or_video;book_blog_or_paper;performance_source
+p_chris_rokos	Chris Rokos	fund_manager	medium	2	2	2	yes	yes	yes	yes	yes	no	no	no	no	no	no	7	usable	interview_or_video;book_blog_or_paper;performance_source
+p_larry_robbins	Larry Robbins	fund_manager	medium	2	1	2	yes	yes	yes	yes	no	no	no	no	no	no	yes	7	usable	official_resource;interview_or_video;book_blog_or_paper
+p_nancy_zimmerman	Nancy Zimmerman	fund_manager	medium	2	1	2	yes	yes	yes	yes	yes	no	no	no	no	no	no	7	usable	interview_or_video;book_blog_or_paper;performance_source
+p_ann_lamont	Ann Lamont	venture	medium	2	2	2	yes	yes	yes	yes	yes	no	yes	no	no	no	no	8	usable	book_blog_or_paper;performance_source
+p_eugene_kleiner	Eugene Kleiner	venture	medium	2	2	2	yes	yes	yes	yes	yes	no	no	no	no	no	no	7	usable	interview_or_video;book_blog_or_paper;performance_source
+p_garry_tan	Garry Tan	venture	medium	2	3	2	yes	yes	yes	yes	yes	no	no	no	no	no	no	7	usable	interview_or_video;book_blog_or_paper;performance_source
+p_paul_singer	Paul Singer	fund_manager	medium	2	2	2	yes	yes	yes	yes	yes	no	no	no	no	no	no	7	usable	interview_or_video;book_blog_or_paper;performance_source
+p_barry_rosenstein	Barry Rosenstein	fund_manager	medium	2	2	2	yes	yes	yes	yes	yes	no	no	no	no	no	no	7	usable	interview_or_video;book_blog_or_paper;performance_source
+p_nir_bar_dea	Nir Bar Dea	allocator	medium	2	2	2	yes	yes	yes	yes	yes	no	yes	no	no	no	no	8	usable	book_blog_or_paper;performance_source
+p_jim_breyer	Jim Breyer	venture	medium	2	3	2	yes	yes	yes	yes	yes	no	no	no	no	no	no	7	usable	interview_or_video;book_blog_or_paper;performance_source
+p_alexis_ohanian	Alexis Ohanian	venture	medium	3	3	3	yes	yes	yes	yes	yes	no	no	no	no	no	no	7	usable	interview_or_video;book_blog_or_paper;performance_source
+p_andrew_hall	Andrew Hall	fund_manager	medium	2	2	2	yes	yes	yes	yes	no	no	no	no	no	no	no	6	usable	official_resource;interview_or_video;book_blog_or_paper;performance_source
+p_greg_coffey	Greg Coffey	fund_manager	medium	2	3	2	yes	yes	yes	yes	yes	no	no	no	no	no	no	7	usable	interview_or_video;book_blog_or_paper;performance_source
+p_nicola_horlick	Nicola Horlick	fund_manager	medium	2	3	2	yes	yes	yes	yes	yes	no	no	no	no	no	no	7	usable	interview_or_video;book_blog_or_paper;performance_source
+p_tao_li	Tao Li	fund_manager	medium	2	2	2	yes	yes	yes	yes	yes	no	no	no	no	no	no	7	usable	interview_or_video;book_blog_or_paper;performance_source
+p_daniel_zwirn	Daniel Zwirn	fund_manager	medium	2	2	2	yes	yes	yes	yes	yes	no	no	no	no	no	no	7	usable	interview_or_video;book_blog_or_paper;performance_source
+p_bryan_rosenblatt	Bryan Rosenblatt	venture	medium	2	2	1	yes	yes	yes	yes	yes	no	no	no	yes	no	no	8	usable	interview_or_video;performance_source
+p_joanne_wilson	Joanne Wilson	venture	medium	2	2	2	yes	yes	yes	yes	yes	no	no	no	no	no	no	7	usable	interview_or_video;book_blog_or_paper;performance_source
+p_jewel_burks_solomon	Jewel Burks Solomon	venture	medium	2	2	2	yes	yes	yes	yes	yes	no	no	no	no	no	no	7	usable	interview_or_video;book_blog_or_paper;performance_source
+p_sitar_teli	Sitar Teli	venture	medium	2	2	2	yes	yes	yes	yes	yes	no	no	no	no	no	no	7	usable	interview_or_video;book_blog_or_paper;performance_source
+p_wally_wang	Wally Wang	venture	medium	2	2	1	yes	yes	yes	yes	yes	no	no	no	no	no	no	7	usable	interview_or_video;book_blog_or_paper;performance_source
+p_vikram_chachra	Vikram Chachra	venture	medium	2	2	2	yes	yes	yes	yes	yes	no	no	no	no	no	no	7	usable	interview_or_video;book_blog_or_paper;performance_source
+p_bruce_gibney	Bruce Gibney	venture	medium	2	2	2	yes	yes	yes	yes	no	no	no	no	no	no	no	6	usable	official_resource;interview_or_video;book_blog_or_paper;performance_source
+p_ethan_cho	Ethan Cho	venture	medium	2	2	2	yes	yes	yes	yes	yes	no	no	no	yes	no	no	8	usable	interview_or_video;performance_source
+p_ian_wace	Ian Wace	fund_manager	medium	2	2	2	yes	yes	yes	yes	yes	no	no	no	no	no	no	7	usable	interview_or_video;book_blog_or_paper;performance_source
+p_james_dinan	James Dinan	fund_manager	medium	2	2	2	yes	yes	yes	yes	no	no	yes	no	no	no	no	7	usable	official_resource;book_blog_or_paper;performance_source
+p_jeffrey_w_ubben	Jeffrey W. Ubben	fund_manager	medium	2	2	2	yes	yes	yes	yes	no	no	no	no	no	no	no	6	usable	official_resource;interview_or_video;book_blog_or_paper;performance_source
+p_ole_andreas_halvorsen	Ole Andreas Halvorsen	fund_manager	medium	2	2	2	yes	yes	yes	yes	no	no	no	no	no	no	no	6	usable	official_resource;interview_or_video;book_blog_or_paper;performance_source
+p_paul_marshall	Paul Marshall	fund_manager	medium	2	2	2	yes	yes	yes	yes	yes	no	no	no	no	no	no	7	usable	interview_or_video;book_blog_or_paper;performance_source
+p_robert_citrone	Robert Citrone	fund_manager	medium	2	2	2	yes	yes	yes	yes	no	no	no	no	no	no	no	6	usable	official_resource;interview_or_video;book_blog_or_paper;performance_source
+p_ewan_kirk	Ewan Kirk	fund_manager	medium	2	2	2	yes	yes	yes	yes	no	no	no	no	no	no	no	6	usable	official_resource;interview_or_video;book_blog_or_paper;performance_source
+p_bill_maris	Bill Maris	venture	medium	2	2	2	yes	yes	yes	yes	yes	no	no	no	no	no	no	7	usable	interview_or_video;book_blog_or_paper;performance_source
+p_liang_wenfeng	Liang Wenfeng	fund_manager	medium	2	2	2	yes	yes	yes	yes	yes	no	no	no	no	no	no	7	usable	interview_or_video;book_blog_or_paper;performance_source
+p_martin_s_schwartz	Martin S. Schwartz	trader	medium	2	2	2	yes	yes	yes	yes	no	yes	no	no	no	no	no	7	usable	official_resource;interview_or_video;performance_source
+p_adam_sender	Adam Sender	fund_manager	medium	2	2	2	yes	yes	yes	yes	no	no	no	no	no	no	no	6	usable	official_resource;interview_or_video;book_blog_or_paper;performance_source
+p_hugh_sloane	Hugh Sloane	fund_manager	medium	2	2	2	yes	yes	yes	yes	no	no	no	no	no	no	yes	7	usable	official_resource;interview_or_video;book_blog_or_paper
+p_john_armitage	John Armitage	fund_manager	medium	2	2	2	yes	yes	yes	yes	no	no	no	no	no	no	no	6	usable	official_resource;interview_or_video;book_blog_or_paper;performance_source
+p_jeffrey_talpins	Jeffrey Talpins	fund_manager	medium	2	2	2	yes	yes	yes	yes	yes	no	no	no	no	no	no	7	usable	interview_or_video;book_blog_or_paper;performance_source
+p_nathan_anderson	Nathan Anderson	fund_manager	medium	2	2	2	yes	yes	yes	yes	no	no	no	no	no	no	no	6	usable	official_resource;interview_or_video;book_blog_or_paper;performance_source
+p_nicholas_roditi	Nicholas Roditi	fund_manager	medium	2	2	2	yes	yes	yes	yes	no	no	no	no	no	no	no	6	usable	official_resource;interview_or_video;book_blog_or_paper;performance_source
+p_remy_w_trafelet	Remy W. Trafelet	fund_manager	medium	2	2	2	yes	yes	yes	yes	no	no	no	no	no	no	yes	7	usable	official_resource;interview_or_video;book_blog_or_paper
+p_russell_abrams	Russell Abrams	fund_manager	low	2	2	2	yes	yes	yes	yes	no	no	no	no	no	no	no	6	usable	official_resource;interview_or_video;book_blog_or_paper;performance_source
+p_harvey_mcgrath	Harvey McGrath	allocator	medium	2	2	2	yes	yes	yes	yes	yes	no	no	no	no	no	no	7	usable	interview_or_video;book_blog_or_paper;performance_source
+p_heath_freeman	Heath Freeman	fund_manager	low	2	2	2	yes	yes	yes	yes	no	no	no	no	no	no	no	6	usable	official_resource;interview_or_video;book_blog_or_paper;performance_source
+p_bernard_selz	Bernard Selz	fund_manager	medium	2	2	2	yes	yes	yes	yes	no	no	no	no	no	no	no	6	usable	official_resource;interview_or_video;book_blog_or_paper;performance_source
+p_charles_murphy	Charles Murphy	fund_manager	low	2	2	2	yes	yes	yes	yes	no	no	no	no	no	no	no	6	usable	official_resource;interview_or_video;book_blog_or_paper;performance_source
+p_george_robinson	George Robinson	fund_manager	medium	2	2	2	yes	yes	yes	yes	no	no	no	no	no	no	no	6	usable	official_resource;interview_or_video;book_blog_or_paper;performance_source
+p_james_matthews	James Matthews	fund_manager	medium	2	2	2	yes	yes	yes	yes	no	no	no	no	no	no	no	6	usable	official_resource;interview_or_video;book_blog_or_paper;performance_source
+p_julien_balkany	Julien Balkany	fund_manager	medium	2	2	2	yes	yes	yes	yes	no	no	no	no	no	no	no	6	usable	official_resource;interview_or_video;book_blog_or_paper;performance_source
+p_oliver_marti	Oliver Marti	fund_manager	medium	2	2	2	yes	yes	yes	yes	no	no	no	no	no	no	no	6	usable	official_resource;interview_or_video;book_blog_or_paper;performance_source
+p_patrick_degorce	Patrick Degorce	fund_manager	medium	2	2	2	yes	yes	yes	yes	no	no	no	no	no	no	no	6	usable	official_resource;interview_or_video;book_blog_or_paper;performance_source
+p_paul_newey	Paul Newey	venture	medium	2	2	2	yes	yes	yes	yes	yes	no	no	no	no	no	no	7	usable	interview_or_video;book_blog_or_paper;performance_source
+p_ryan_lee	Ryan Lee	fund_manager	low	2	2	2	yes	yes	yes	yes	no	no	no	no	no	no	no	6	usable	official_resource;interview_or_video;book_blog_or_paper;performance_source
+p_tim_tacchi	Tim Tacchi	fund_manager	medium	2	2	2	yes	yes	yes	yes	no	no	yes	no	no	no	no	7	usable	official_resource;book_blog_or_paper;performance_source
+p_lawrence_goldfarb	Lawrence Goldfarb	fund_manager	low	2	1	2	yes	yes	yes	yes	yes	no	no	no	no	no	no	7	usable	interview_or_video;book_blog_or_paper;performance_source
+p_david_yong	David Yong	venture	low	2	1	2	yes	yes	yes	yes	yes	no	no	no	no	no	no	7	usable	interview_or_video;book_blog_or_paper;performance_source
+p_gerald_glasauer	Gerald Glasauer	venture	medium	2	1	2	yes	yes	yes	yes	yes	no	no	no	no	no	no	7	usable	interview_or_video;book_blog_or_paper;performance_source
+p_kristen_faulkner	Kristen Faulkner	venture	low	2	1	2	yes	yes	yes	yes	yes	no	no	no	no	no	no	7	usable	interview_or_video;book_blog_or_paper;performance_source
+p_mark_dubowitz	Mark Dubowitz	venture	low	2	1	2	yes	yes	yes	yes	yes	no	no	no	no	no	no	7	usable	interview_or_video;book_blog_or_paper;performance_source
+p_moritz_baier_lentz	Moritz Baier-Lentz	venture	medium	2	1	2	yes	yes	yes	yes	yes	no	no	no	no	no	no	7	usable	interview_or_video;book_blog_or_paper;performance_source
+p_william_saito	William Saito	venture	low	2	1	2	yes	yes	yes	yes	yes	no	no	no	no	no	no	7	usable	interview_or_video;book_blog_or_paper;performance_source
+p_ertan_enginalev	Ertan Enginalev	fund_manager	low	1	1	1	yes	yes	yes	yes	yes	no	no	no	no	no	no	7	usable	interview_or_video;book_blog_or_paper;performance_source
+p_patrick_horsman	Patrick Horsman	fund_manager	low	1	1	1	yes	yes	yes	yes	yes	no	no	no	no	no	no	7	usable	interview_or_video;book_blog_or_paper;performance_source
+p_ramon_verastegui	Ramon Verastegui	fund_manager	medium	1	1	1	yes	yes	yes	yes	yes	no	no	no	no	no	no	7	usable	interview_or_video;book_blog_or_paper;performance_source
+p_brian_zhan	Brian Zhan	venture	low	1	1	1	yes	yes	yes	yes	yes	no	no	no	no	no	no	7	usable	interview_or_video;book_blog_or_paper;performance_source
+p_burak_arik	Burak Arik	venture	low	1	1	1	yes	yes	yes	yes	yes	no	no	no	no	no	no	7	usable	interview_or_video;book_blog_or_paper;performance_source
+p_chalinda_abeykoon	Chalinda Abeykoon	venture	medium	1	1	1	yes	yes	yes	yes	yes	no	no	no	no	no	no	7	usable	interview_or_video;book_blog_or_paper;performance_source
+p_inmaculada_martinez	Inmaculada Martinez	venture	low	1	1	1	yes	yes	yes	yes	yes	no	no	no	no	no	no	7	usable	interview_or_video;book_blog_or_paper;performance_source
+p_jakob_diepenbrock	Jakob Diepenbrock	venture	medium	1	1	1	yes	yes	yes	yes	yes	no	no	no	no	no	no	7	usable	interview_or_video;book_blog_or_paper;performance_source
+p_jesse_robbins	Jesse Robbins	venture	low	2	1	2	yes	yes	yes	yes	yes	no	no	no	no	no	no	7	usable	interview_or_video;book_blog_or_paper;performance_source
+p_mark_everett_bonham	Mark Everett Bonham	venture	low	1	1	1	yes	yes	yes	yes	yes	no	no	no	no	no	no	7	usable	interview_or_video;book_blog_or_paper;performance_source
+p_oleg_mukhanov	Oleg Mukhanov	venture	medium	2	1	2	yes	yes	yes	yes	yes	no	no	no	no	no	no	7	usable	interview_or_video;book_blog_or_paper;performance_source
+p_peter_saddington	Peter Saddington	venture	low	1	1	1	yes	yes	yes	yes	yes	no	no	no	no	no	no	7	usable	interview_or_video;book_blog_or_paper;performance_source
+p_robert_tepper	Robert Tepper	venture	low	1	1	1	yes	yes	yes	yes	no	no	no	no	yes	no	no	7	usable	official_resource;interview_or_video;performance_source
+p_vitaly_soldatenko	Vitaly Soldatenko	venture	low	1	1	1	yes	yes	yes	yes	yes	no	no	no	no	no	no	7	usable	interview_or_video;book_blog_or_paper;performance_source
+p_james_altucher	James Altucher	fund_manager	medium	2	1	2	yes	yes	yes	yes	yes	no	no	no	no	no	no	7	usable	interview_or_video;book_blog_or_paper;performance_source
+p_max_otte	Max Otte	fund_manager	low	2	1	2	yes	yes	yes	yes	yes	no	no	no	no	no	no	7	usable	interview_or_video;book_blog_or_paper;performance_source
+p_florian_homm	Florian Homm	fund_manager	low	2	1	2	yes	yes	yes	yes	yes	no	no	no	no	no	no	7	usable	interview_or_video;book_blog_or_paper;performance_source
+p_joi_ito	Joi Ito	venture	low	2	1	2	yes	yes	yes	yes	yes	no	no	no	no	no	no	7	usable	interview_or_video;book_blog_or_paper;performance_source
+p_bill_hwang	Bill Hwang	fund_manager	low	1	1	1	yes	yes	yes	yes	no	no	no	no	no	no	no	6	usable	official_resource;interview_or_video;book_blog_or_paper;performance_source
+p_are_s_berg	Are Søberg	fund_manager	medium	2	0	2	no	yes	yes	no	yes	no	no	no	no	no	no	4	thin	life_summary;quote_or_principle;relationship_edge;interview_or_video;book_blog_or_paper;performance_source
+p_himayani_puri	Himayani Puri	fund_manager	medium	2	1	2	yes	yes	yes	no	yes	no	no	no	no	no	no	6	usable	quote_or_principle;interview_or_video;book_blog_or_paper;performance_source
+p_kenton_gray	Kenton Gray	fund_manager	medium	2	0	2	no	yes	yes	no	yes	no	no	no	no	no	no	4	thin	life_summary;quote_or_principle;relationship_edge;interview_or_video;book_blog_or_paper;performance_source
+p_nikola_bro_eta	Nikola Broćeta	fund_manager	medium	2	0	2	no	yes	yes	no	yes	no	no	no	no	no	no	4	thin	life_summary;quote_or_principle;relationship_edge;interview_or_video;book_blog_or_paper;performance_source
+p_albert_wenger	Albert Wenger	venture	medium	4	2	2	yes	yes	yes	yes	yes	no	no	no	yes	no	no	8	usable	interview_or_video;performance_source
+p_alex_van_someren	Alex van Someren	venture	medium	2	1	2	yes	yes	yes	no	no	no	no	no	no	no	no	5	thin	quote_or_principle;official_resource;interview_or_video;book_blog_or_paper;performance_source
+p_andrew_s_rappaport	Andrew S. Rappaport	venture	medium	3	1	2	yes	yes	yes	yes	yes	no	no	no	no	no	no	7	usable	interview_or_video;book_blog_or_paper;performance_source
+p_brad_feld	Brad Feld	venture	medium	4	2	2	yes	yes	yes	yes	yes	no	no	no	yes	no	no	8	usable	interview_or_video;performance_source
+p_brad_harrison	Brad Harrison	venture	medium	2	0	2	no	yes	yes	no	no	no	no	no	no	no	no	3	thin	life_summary;quote_or_principle;relationship_edge;official_resource;interview_or_video;book_blog_or_paper;performance_source
+p_brianne_kimmel	Brianne Kimmel	venture	medium	2	0	2	no	yes	yes	no	no	no	no	no	no	no	no	3	thin	life_summary;quote_or_principle;relationship_edge;official_resource;interview_or_video;book_blog_or_paper;performance_source
+p_chamath_palihapitiya	Chamath Palihapitiya	venture	medium	3	3	2	yes	yes	yes	yes	yes	no	no	no	no	no	no	7	usable	interview_or_video;book_blog_or_paper;performance_source
+p_chase_koch	Chase Koch	venture	medium	2	1	2	yes	yes	yes	no	no	no	no	no	no	no	no	5	thin	quote_or_principle;official_resource;interview_or_video;book_blog_or_paper;performance_source
+p_david_cowan	David Cowan	venture	medium	3	2	2	yes	yes	yes	yes	yes	no	no	no	no	no	no	7	usable	interview_or_video;book_blog_or_paper;performance_source
+p_david_hornik	David Hornik	venture	medium	3	3	2	yes	yes	yes	yes	yes	no	no	no	no	no	no	7	usable	interview_or_video;book_blog_or_paper;performance_source
+p_deena_shakir	Deena Shakir	venture	medium	2	0	2	no	yes	yes	no	no	no	no	no	no	no	no	3	thin	life_summary;quote_or_principle;relationship_edge;official_resource;interview_or_video;book_blog_or_paper;performance_source
+p_douglas_leone	Douglas Leone	venture	medium	3	3	2	yes	yes	yes	yes	yes	no	no	no	no	no	no	7	usable	interview_or_video;book_blog_or_paper;performance_source
+p_evelyn_berezin	Evelyn Berezin	venture	medium	2	1	2	yes	yes	yes	no	no	no	no	no	no	no	no	5	thin	quote_or_principle;official_resource;interview_or_video;book_blog_or_paper;performance_source
+p_florian_heinemann	Florian Heinemann	venture	medium	2	0	2	no	yes	yes	no	no	no	no	no	no	no	no	3	thin	life_summary;quote_or_principle;relationship_edge;official_resource;interview_or_video;book_blog_or_paper;performance_source
+p_forest_baskett	Forest Baskett	venture	medium	3	2	2	yes	yes	yes	yes	yes	no	no	no	no	no	no	7	usable	interview_or_video;book_blog_or_paper;performance_source
+p_franklin_pitcher_johnson_jr	Franklin Pitcher Johnson Jr.	venture	medium	2	2	2	yes	yes	yes	yes	no	no	no	no	no	no	no	6	usable	official_resource;interview_or_video;book_blog_or_paper;performance_source
+p_freada_kapor_klein	Freada Kapor Klein	venture	medium	3	2	2	yes	yes	yes	yes	yes	no	no	no	no	no	no	7	usable	interview_or_video;book_blog_or_paper;performance_source
+p_george_kurtz	George Kurtz	venture	medium	2	1	2	yes	yes	yes	no	no	no	no	no	no	no	no	5	thin	quote_or_principle;official_resource;interview_or_video;book_blog_or_paper;performance_source
+p_howard_ellis_cox_jr	Howard Ellis Cox Jr.	venture	medium	2	0	2	no	yes	yes	no	no	no	no	no	no	no	no	3	thin	life_summary;quote_or_principle;relationship_edge;official_resource;interview_or_video;book_blog_or_paper;performance_source
+p_ivor_royston	Ivor Royston	venture	medium	2	0	2	no	yes	yes	no	no	no	no	no	no	no	no	3	thin	life_summary;quote_or_principle;relationship_edge;official_resource;interview_or_video;book_blog_or_paper;performance_source
+p_jack_altman	Jack Altman	venture	medium	2	0	2	no	yes	yes	no	no	no	no	no	no	no	no	3	thin	life_summary;quote_or_principle;relationship_edge;official_resource;interview_or_video;book_blog_or_paper;performance_source
+p_jack_wyant	Jack Wyant	venture	medium	2	0	2	no	yes	yes	no	no	no	no	no	no	no	no	3	thin	life_summary;quote_or_principle;relationship_edge;official_resource;interview_or_video;book_blog_or_paper;performance_source
+p_jennifer_fonstad	Jennifer Fonstad	venture	medium	2	0	2	no	yes	yes	no	no	no	no	no	no	no	no	3	thin	life_summary;quote_or_principle;relationship_edge;official_resource;interview_or_video;book_blog_or_paper;performance_source
+p_jessica_o_matthews	Jessica O. Matthews	venture	medium	2	0	2	no	yes	yes	no	no	no	no	no	no	no	no	3	thin	life_summary;quote_or_principle;relationship_edge;official_resource;interview_or_video;book_blog_or_paper;performance_source
+p_jessica_verrilli	Jessica Verrilli	venture	medium	2	0	2	no	yes	yes	no	no	no	no	no	no	no	no	3	thin	life_summary;quote_or_principle;relationship_edge;official_resource;interview_or_video;book_blog_or_paper;performance_source
+p_joanna_rees	Joanna Rees	venture	medium	2	0	2	no	yes	yes	no	no	no	no	no	no	no	no	3	thin	life_summary;quote_or_principle;relationship_edge;official_resource;interview_or_video;book_blog_or_paper;performance_source
+p_john_kluge_jr	John Kluge Jr.	venture	medium	2	0	2	no	yes	yes	no	no	no	no	no	no	no	no	3	thin	life_summary;quote_or_principle;relationship_edge;official_resource;interview_or_video;book_blog_or_paper;performance_source
+p_john_o_farrell	John O'Farrell	venture	medium	2	0	2	no	yes	yes	no	no	no	no	no	no	no	no	3	thin	life_summary;quote_or_principle;relationship_edge;official_resource;interview_or_video;book_blog_or_paper;performance_source
+p_jordan_fudge	Jordan Fudge	venture	medium	2	0	2	no	yes	yes	no	no	no	no	no	no	no	no	3	thin	life_summary;quote_or_principle;relationship_edge;official_resource;interview_or_video;book_blog_or_paper;performance_source
+p_khaled_bin_alwaleed_bin_talal_al_saud	Khaled bin Alwaleed bin Talal Al Saud	venture	medium	2	0	2	no	yes	yes	no	no	no	no	no	no	no	no	3	thin	life_summary;quote_or_principle;relationship_edge;official_resource;interview_or_video;book_blog_or_paper;performance_source
+p_larsen_jensen	Larsen Jensen	venture	medium	2	0	2	no	yes	yes	no	no	no	no	no	no	no	no	3	thin	life_summary;quote_or_principle;relationship_edge;official_resource;interview_or_video;book_blog_or_paper;performance_source
+p_leslie_feinzaig	Leslie Feinzaig	venture	medium	2	0	2	no	yes	yes	no	no	no	no	no	no	no	no	3	thin	life_summary;quote_or_principle;relationship_edge;official_resource;interview_or_video;book_blog_or_paper;performance_source
+p_lydia_jett	Lydia Jett	venture	medium	2	0	2	no	yes	yes	no	no	no	no	no	no	no	no	3	thin	life_summary;quote_or_principle;relationship_edge;official_resource;interview_or_video;book_blog_or_paper;performance_source
+p_marie_ekeland	Marie Ekeland	venture	medium	2	1	2	yes	yes	yes	no	no	no	no	no	no	no	no	5	thin	quote_or_principle;official_resource;interview_or_video;book_blog_or_paper;performance_source
+p_mark_suster	Mark Suster	venture	medium	2	0	2	no	yes	yes	no	no	no	no	no	no	no	no	3	thin	life_summary;quote_or_principle;relationship_edge;official_resource;interview_or_video;book_blog_or_paper;performance_source
+p_mike_solana	Mike Solana	venture	medium	2	1	2	yes	yes	yes	no	no	no	no	no	no	no	no	5	thin	quote_or_principle;official_resource;interview_or_video;book_blog_or_paper;performance_source
+p_nicholas_brathwaite	Nicholas Brathwaite	venture	medium	2	0	2	no	yes	yes	no	no	no	no	no	no	no	no	3	thin	life_summary;quote_or_principle;relationship_edge;official_resource;interview_or_video;book_blog_or_paper;performance_source
+p_peter_levine	Peter Levine	venture	medium	3	3	2	yes	yes	yes	yes	yes	no	no	no	no	no	no	7	usable	interview_or_video;book_blog_or_paper;performance_source
+p_risto_siilasmaa	Risto Siilasmaa	venture	medium	2	1	2	yes	yes	yes	no	no	no	no	no	no	no	no	5	thin	quote_or_principle;official_resource;interview_or_video;book_blog_or_paper;performance_source
+p_s_somasegar	S. Somasegar	venture	medium	2	1	2	yes	yes	yes	no	no	no	no	no	no	no	no	5	thin	quote_or_principle;official_resource;interview_or_video;book_blog_or_paper;performance_source
+p_scott_hassan	Scott Hassan	venture	medium	2	1	2	yes	yes	yes	no	no	no	no	no	no	no	no	5	thin	quote_or_principle;official_resource;interview_or_video;book_blog_or_paper;performance_source
+p_shaun_maguire	Shaun Maguire	venture	medium	2	1	2	yes	yes	yes	no	no	no	no	no	no	no	no	5	thin	quote_or_principle;official_resource;interview_or_video;book_blog_or_paper;performance_source
+p_shelly_bell	Shelly Bell	venture	medium	2	0	2	no	yes	yes	no	no	no	no	no	no	no	no	3	thin	life_summary;quote_or_principle;relationship_edge;official_resource;interview_or_video;book_blog_or_paper;performance_source
+p_shervin_pishevar	Shervin Pishevar	venture	medium	2	0	2	no	yes	yes	no	no	no	no	no	no	no	no	3	thin	life_summary;quote_or_principle;relationship_edge;official_resource;interview_or_video;book_blog_or_paper;performance_source
+p_shivon_zilis	Shivon Zilis	venture	medium	2	1	2	yes	yes	yes	no	no	no	no	no	no	no	no	5	thin	quote_or_principle;official_resource;interview_or_video;book_blog_or_paper;performance_source
+p_sir_thomas_skinner_1st_bt	Sir Thomas Skinner, 1st Bt.	venture	medium	2	0	2	no	yes	yes	no	no	no	no	no	no	no	no	3	thin	life_summary;quote_or_principle;relationship_edge;official_resource;interview_or_video;book_blog_or_paper;performance_source
+p_solina_chau	Solina Chau	venture	medium	2	1	2	yes	yes	yes	no	no	no	no	no	no	no	no	5	thin	quote_or_principle;official_resource;interview_or_video;book_blog_or_paper;performance_source
+p_sonja_hoel_perkins	Sonja Hoel Perkins	venture	medium	3	3	2	yes	yes	yes	yes	yes	no	no	no	no	no	no	7	usable	interview_or_video;book_blog_or_paper;performance_source
+p_sriram_krishnan	Sriram Krishnan	venture	medium	2	1	2	yes	yes	yes	no	no	no	no	no	no	no	no	5	thin	quote_or_principle;official_resource;interview_or_video;book_blog_or_paper;performance_source
+p_stephen_e_coit	Stephen E. Coit	venture	medium	2	0	2	no	yes	yes	no	no	no	no	no	no	no	no	3	thin	life_summary;quote_or_principle;relationship_edge;official_resource;interview_or_video;book_blog_or_paper;performance_source
+p_tahira_rehmatullah	Tahira Rehmatullah	venture	medium	2	0	2	no	yes	yes	no	no	no	no	no	no	no	no	3	thin	life_summary;quote_or_principle;relationship_edge;official_resource;interview_or_video;book_blog_or_paper;performance_source
+p_walter_channing	Walter Channing	venture	medium	2	0	2	no	yes	yes	no	no	no	no	no	no	no	no	3	thin	life_summary;quote_or_principle;relationship_edge;official_resource;interview_or_video;book_blog_or_paper;performance_source
+p_adam_frej	Adam Frej	fund_manager	low	2	0	1	no	yes	yes	no	no	no	no	no	no	no	no	3	thin	life_summary;quote_or_principle;relationship_edge;official_resource;interview_or_video;book_blog_or_paper;performance_source
+p_anne_carolyn_dinning	Anne Carolyn Dinning	fund_manager	low	2	0	1	no	yes	yes	no	yes	no	no	no	no	no	no	4	thin	life_summary;quote_or_principle;relationship_edge;interview_or_video;book_blog_or_paper;performance_source
+p_eddie_c_brown	Eddie C. Brown	fund_manager	low	2	0	2	no	yes	yes	no	no	no	no	no	no	no	no	3	thin	life_summary;quote_or_principle;relationship_edge;official_resource;interview_or_video;book_blog_or_paper;performance_source
+p_eden_webley	Eden Webley	fund_manager	low	1	0	1	no	yes	yes	no	no	no	no	no	no	no	no	3	thin	life_summary;quote_or_principle;relationship_edge;official_resource;interview_or_video;book_blog_or_paper;performance_source
+p_eileen_rominger	Eileen Rominger	fund_manager	low	2	1	2	yes	yes	yes	no	no	no	no	no	no	no	no	5	thin	quote_or_principle;official_resource;interview_or_video;book_blog_or_paper;performance_source
+p_fahmi_quadir	Fahmi Quadir	fund_manager	low	2	0	1	no	yes	yes	no	no	no	no	no	no	no	no	3	thin	life_summary;quote_or_principle;relationship_edge;official_resource;interview_or_video;book_blog_or_paper;performance_source
+p_frank_brosens	Frank Brosens	fund_manager	low	3	2	1	yes	yes	yes	yes	yes	no	no	no	no	no	no	7	usable	interview_or_video;book_blog_or_paper;performance_source
+p_galen_hall	Galen Hall	fund_manager	low	2	0	1	no	yes	yes	no	no	no	no	no	no	no	no	3	thin	life_summary;quote_or_principle;relationship_edge;official_resource;interview_or_video;book_blog_or_paper;performance_source
+p_gina_miller	Gina Miller	fund_manager	low	2	0	2	no	yes	yes	no	no	no	no	no	no	no	no	3	thin	life_summary;quote_or_principle;relationship_edge;official_resource;interview_or_video;book_blog_or_paper;performance_source
+p_helen_young_hayes	Helen Young Hayes	fund_manager	low	2	0	2	no	yes	yes	no	no	no	no	no	no	no	no	3	thin	life_summary;quote_or_principle;relationship_edge;official_resource;interview_or_video;book_blog_or_paper;performance_source
+p_jan_petter_sissener	Jan Petter Sissener	fund_manager	low	2	0	2	no	yes	yes	no	no	no	no	no	no	no	no	3	thin	life_summary;quote_or_principle;relationship_edge;official_resource;interview_or_video;book_blog_or_paper;performance_source
+p_keith_meister	Keith Meister	fund_manager	low	2	0	1	no	yes	yes	no	yes	no	no	no	no	no	no	4	thin	life_summary;quote_or_principle;relationship_edge;interview_or_video;book_blog_or_paper;performance_source
+p_manu_daftary	Manu Daftary	fund_manager	low	2	0	2	no	yes	yes	no	no	no	no	no	no	no	no	3	thin	life_summary;quote_or_principle;relationship_edge;official_resource;interview_or_video;book_blog_or_paper;performance_source
+p_matt_halbower	Matt Halbower	fund_manager	low	2	0	1	no	yes	yes	no	no	no	no	no	no	no	no	3	thin	life_summary;quote_or_principle;relationship_edge;official_resource;interview_or_video;book_blog_or_paper;performance_source
+p_mick_mcguire	Mick McGuire	fund_manager	low	2	0	1	no	yes	yes	no	no	no	no	no	no	no	no	3	thin	life_summary;quote_or_principle;relationship_edge;official_resource;interview_or_video;book_blog_or_paper;performance_source
+p_pankaj_tibrewal	Pankaj Tibrewal	fund_manager	low	2	0	2	no	yes	yes	no	no	no	no	no	no	no	no	3	thin	life_summary;quote_or_principle;relationship_edge;official_resource;interview_or_video;book_blog_or_paper;performance_source
+p_patrick_o_shaughnessy	Patrick O'Shaughnessy	fund_manager	low	2	0	1	no	yes	yes	no	yes	no	no	no	no	no	no	4	thin	life_summary;quote_or_principle;relationship_edge;interview_or_video;book_blog_or_paper;performance_source
+p_paul_glazer	Paul Glazer	fund_manager	low	2	1	1	yes	yes	yes	no	yes	no	no	no	no	no	no	6	usable	quote_or_principle;interview_or_video;book_blog_or_paper;performance_source
+p_philip_may	Philip May	fund_manager	low	2	1	2	yes	yes	yes	no	no	no	no	no	no	no	no	5	thin	quote_or_principle;official_resource;interview_or_video;book_blog_or_paper;performance_source
+p_richard_driehaus	Richard Driehaus	fund_manager	low	2	0	2	no	yes	yes	no	no	no	no	no	no	no	no	3	thin	life_summary;quote_or_principle;relationship_edge;official_resource;interview_or_video;book_blog_or_paper;performance_source
+p_robert_gibbins	Robert Gibbins	fund_manager	low	2	0	1	no	yes	yes	no	no	no	no	no	no	no	yes	4	thin	life_summary;quote_or_principle;relationship_edge;official_resource;interview_or_video;book_blog_or_paper
+p_roderick_hugo_campbell	Roderick Hugo Campbell	fund_manager	low	2	0	1	no	yes	yes	no	no	no	no	no	no	no	no	3	thin	life_summary;quote_or_principle;relationship_edge;official_resource;interview_or_video;book_blog_or_paper;performance_source
+p_takumi_shibata	Takumi Shibata	fund_manager	low	2	0	2	no	yes	yes	no	no	no	no	no	no	no	no	3	thin	life_summary;quote_or_principle;relationship_edge;official_resource;interview_or_video;book_blog_or_paper;performance_source
+p_william_danoff	William Danoff	fund_manager	low	2	0	2	no	yes	yes	no	no	no	no	no	no	no	no	3	thin	life_summary;quote_or_principle;relationship_edge;official_resource;interview_or_video;book_blog_or_paper;performance_source
+p_yizhong_chan	Yizhong Chan	fund_manager	low	2	1	1	yes	yes	yes	no	yes	no	no	no	no	no	no	6	usable	quote_or_principle;interview_or_video;book_blog_or_paper;performance_source
+p_abdullah_al_salloum	Abdullah Al-Salloum	fund_manager	medium	3	0	3	no	yes	yes	no	yes	no	no	no	no	no	no	4	thin	life_summary;quote_or_principle;relationship_edge;interview_or_video;book_blog_or_paper;performance_source
+p_anri_sugihara	Anri Sugihara	fund_manager	medium	3	0	3	no	yes	yes	no	yes	no	no	no	no	no	no	4	thin	life_summary;quote_or_principle;relationship_edge;interview_or_video;book_blog_or_paper;performance_source
+p_bijan_sabet	Bijan Sabet	fund_manager	medium	3	0	3	no	yes	yes	no	yes	no	no	no	no	no	no	4	thin	life_summary;quote_or_principle;relationship_edge;interview_or_video;book_blog_or_paper;performance_source
+p_bill_gates	Bill Gates	fund_manager	medium	3	1	3	yes	yes	yes	no	yes	no	no	no	no	no	no	6	usable	quote_or_principle;interview_or_video;book_blog_or_paper;performance_source
+p_bj_rg_lfur_thor_bj_rg_lfsson	Björgólfur Thor Björgólfsson	fund_manager	medium	3	0	3	no	yes	yes	no	yes	no	no	no	no	no	no	4	thin	life_summary;quote_or_principle;relationship_edge;interview_or_video;book_blog_or_paper;performance_source
+p_carina_tyrrell	Carina Tyrrell	fund_manager	medium	3	0	3	no	yes	yes	no	yes	no	no	no	no	no	no	4	thin	life_summary;quote_or_principle;relationship_edge;interview_or_video;book_blog_or_paper;performance_source
+p_carlos_cardoen	Carlos Cardoen	fund_manager	medium	3	0	3	no	yes	yes	no	yes	no	no	no	no	no	no	4	thin	life_summary;quote_or_principle;relationship_edge;interview_or_video;book_blog_or_paper;performance_source
+p_carlos_slim	Carlos Slim	fund_manager	medium	3	1	3	yes	yes	yes	no	yes	no	no	no	no	no	no	6	usable	quote_or_principle;interview_or_video;book_blog_or_paper;performance_source
+p_clifton_robbins	Clifton Robbins	fund_manager	medium	2	0	2	no	yes	yes	no	yes	no	no	no	no	no	no	4	thin	life_summary;quote_or_principle;relationship_edge;interview_or_video;book_blog_or_paper;performance_source
+p_deborah_meaden	Deborah Meaden	fund_manager	medium	3	0	3	no	yes	yes	no	yes	no	no	no	no	no	no	4	thin	life_summary;quote_or_principle;relationship_edge;interview_or_video;book_blog_or_paper;performance_source
+p_diogo_m_nica	Diogo Mónica	fund_manager	medium	3	0	3	no	yes	yes	no	yes	no	no	no	no	no	no	4	thin	life_summary;quote_or_principle;relationship_edge;interview_or_video;book_blog_or_paper;performance_source
+p_dmitry_balyasny	Dmitry Balyasny	fund_manager	medium	2	1	2	yes	yes	yes	no	yes	no	no	no	no	no	no	6	usable	quote_or_principle;interview_or_video;book_blog_or_paper;performance_source
+p_duncan_bannatyne	Duncan Bannatyne	fund_manager	medium	3	0	3	no	yes	yes	no	yes	no	no	no	no	no	no	4	thin	life_summary;quote_or_principle;relationship_edge;interview_or_video;book_blog_or_paper;performance_source
+p_fernando_de_leon	Fernando De Leon	fund_manager	medium	3	1	3	yes	yes	yes	no	yes	no	no	no	no	no	no	6	usable	quote_or_principle;interview_or_video;book_blog_or_paper;performance_source
+p_foster_friess	Foster Friess	fund_manager	medium	3	0	3	no	yes	yes	no	yes	no	no	no	no	no	no	4	thin	life_summary;quote_or_principle;relationship_edge;interview_or_video;book_blog_or_paper;performance_source
+p_frank_thelen	Frank Thelen	fund_manager	medium	3	0	3	no	yes	yes	no	yes	no	no	no	no	no	no	4	thin	life_summary;quote_or_principle;relationship_edge;interview_or_video;book_blog_or_paper;performance_source
+p_glenn_dubin	Glenn Dubin	fund_manager	medium	4	1	3	yes	yes	yes	yes	yes	no	no	no	no	no	no	7	usable	interview_or_video;book_blog_or_paper;performance_source
+p_graham_stephan	Graham Stephan	fund_manager	medium	3	0	3	no	yes	yes	no	yes	no	no	no	no	no	no	4	thin	life_summary;quote_or_principle;relationship_edge;interview_or_video;book_blog_or_paper;performance_source
+p_greg_brockman	Greg Brockman	fund_manager	medium	3	1	3	yes	yes	yes	no	yes	no	no	no	no	no	no	6	usable	quote_or_principle;interview_or_video;book_blog_or_paper;performance_source
+p_greg_jensen	Greg Jensen	fund_manager	medium	2	1	2	yes	yes	yes	no	yes	no	no	no	no	no	no	6	usable	quote_or_principle;interview_or_video;book_blog_or_paper;performance_source
+p_izak_parviz_nazarian	Izak Parviz Nazarian	fund_manager	medium	3	0	3	no	yes	yes	no	yes	no	no	no	no	no	no	4	thin	life_summary;quote_or_principle;relationship_edge;interview_or_video;book_blog_or_paper;performance_source
+p_jacob_wohl	Jacob Wohl	fund_manager	medium	3	1	3	yes	yes	yes	no	yes	no	no	no	no	no	no	6	usable	quote_or_principle;interview_or_video;book_blog_or_paper;performance_source
+p_jesse_lumsden	Jesse Lumsden	fund_manager	medium	3	0	3	no	yes	yes	no	yes	no	no	no	no	no	no	4	thin	life_summary;quote_or_principle;relationship_edge;interview_or_video;book_blog_or_paper;performance_source
+p_johan_h_andresen_jr	Johan H. Andresen Jr.	fund_manager	medium	3	0	3	no	yes	yes	no	yes	no	no	no	no	no	no	4	thin	life_summary;quote_or_principle;relationship_edge;interview_or_video;book_blog_or_paper;performance_source
+p_kenneth_dart	Kenneth Dart	fund_manager	medium	3	2	3	yes	yes	yes	yes	yes	no	no	no	no	no	no	7	usable	interview_or_video;book_blog_or_paper;performance_source
+p_khalid_bin_mahfouz	Khalid bin Mahfouz	fund_manager	medium	3	0	3	no	yes	yes	no	yes	no	no	no	no	no	no	4	thin	life_summary;quote_or_principle;relationship_edge;interview_or_video;book_blog_or_paper;performance_source
+p_konstantin_malofeyev	Konstantin Malofeyev	fund_manager	medium	3	1	3	yes	yes	yes	no	yes	no	no	no	no	no	no	6	usable	quote_or_principle;interview_or_video;book_blog_or_paper;performance_source
+p_kristofer_madu	Kristofer Madu	fund_manager	medium	3	1	3	yes	yes	yes	no	yes	no	no	no	no	no	no	6	usable	quote_or_principle;interview_or_video;book_blog_or_paper;performance_source
+p_alejandro_santo_domingo	Alejandro Santo Domingo	allocator	low	3	0	3	no	yes	yes	no	yes	no	no	no	no	no	no	4	thin	life_summary;quote_or_principle;relationship_edge;interview_or_video;book_blog_or_paper;performance_source
+p_bruce_flatt	Bruce Flatt	allocator	low	3	1	3	yes	yes	yes	no	yes	no	no	no	no	no	no	6	usable	quote_or_principle;interview_or_video;book_blog_or_paper;performance_source
+p_bruce_lisman	Bruce Lisman	allocator	low	3	0	3	no	yes	yes	no	yes	no	no	no	no	no	no	4	thin	life_summary;quote_or_principle;relationship_edge;interview_or_video;book_blog_or_paper;performance_source
+p_chris_hohn	Chris Hohn	allocator	low	3	2	2	yes	yes	yes	yes	yes	no	no	no	no	no	no	7	usable	interview_or_video;book_blog_or_paper;performance_source
+p_clayton_bennett	Clayton Bennett	allocator	low	3	0	3	no	yes	yes	no	yes	no	no	no	no	no	no	4	thin	life_summary;quote_or_principle;relationship_edge;interview_or_video;book_blog_or_paper;performance_source
+p_dan_pe_a	Dan Peña	allocator	low	3	0	3	no	yes	yes	no	yes	no	no	no	no	no	no	4	thin	life_summary;quote_or_principle;relationship_edge;interview_or_video;book_blog_or_paper;performance_source
+p_ed_sim	Ed Sim	fund_manager	low	2	1	2	yes	yes	yes	no	yes	no	no	no	no	no	no	6	usable	quote_or_principle;interview_or_video;book_blog_or_paper;performance_source
+p_joshua_oduyemi	Joshua Oduyemi	fund_manager	low	2	0	2	no	yes	yes	no	yes	no	no	no	no	no	no	4	thin	life_summary;quote_or_principle;relationship_edge;interview_or_video;book_blog_or_paper;performance_source
+p_katie_haun	Katie Haun	venture	medium	2	1	2	yes	yes	yes	no	no	no	no	no	no	no	no	5	thin	quote_or_principle;official_resource;interview_or_video;book_blog_or_paper;performance_source
+p_mark_cuban	Mark Cuban	venture	low	2	1	2	yes	yes	yes	no	no	no	no	no	no	no	no	5	thin	quote_or_principle;official_resource;interview_or_video;book_blog_or_paper;performance_source
+p_mark_warner	Mark Warner	venture	low	2	1	2	yes	yes	yes	no	no	no	no	no	no	no	no	5	thin	quote_or_principle;official_resource;interview_or_video;book_blog_or_paper;performance_source
+p_ronald_cohen	Ronald Cohen	venture	medium	2	1	2	yes	yes	yes	no	no	no	no	no	no	no	no	5	thin	quote_or_principle;official_resource;interview_or_video;book_blog_or_paper;performance_source
+p_scott_hartley	Scott Hartley	venture	low	2	1	2	yes	yes	yes	no	no	no	no	no	no	no	no	5	thin	quote_or_principle;official_resource;interview_or_video;book_blog_or_paper;performance_source
+p_simon_acland	Simon Acland	venture	low	2	1	2	yes	yes	yes	no	no	no	no	no	no	no	no	5	thin	quote_or_principle;official_resource;interview_or_video;book_blog_or_paper;performance_source
+p_daniel_lacalle	Daniel Lacalle	fund_manager	low	2	1	2	yes	yes	yes	no	no	no	no	no	no	no	no	5	thin	quote_or_principle;official_resource;interview_or_video;book_blog_or_paper;performance_source
+p_jacob_rees_mogg	Jacob Rees-Mogg	fund_manager	low	2	1	2	yes	yes	yes	no	no	no	no	no	no	no	no	5	thin	quote_or_principle;official_resource;interview_or_video;book_blog_or_paper;performance_source
+p_neil_barsky	Neil Barsky	fund_manager	low	1	1	1	yes	yes	yes	no	no	no	no	no	no	no	no	5	thin	quote_or_principle;official_resource;interview_or_video;book_blog_or_paper;performance_source
+p_stanley_fink_baron_fink	Stanley Fink, Baron Fink	fund_manager	medium	1	1	1	yes	yes	yes	no	no	no	no	no	no	no	no	5	thin	quote_or_principle;official_resource;interview_or_video;book_blog_or_paper;performance_source
+p_avid_larizadeh_duggan	Avid Larizadeh Duggan	venture	low	1	1	1	yes	yes	yes	no	no	no	no	no	no	no	no	5	thin	quote_or_principle;official_resource;interview_or_video;book_blog_or_paper;performance_source
+p_blake_masters	Blake Masters	venture	low	1	1	1	yes	yes	yes	no	no	no	no	no	no	no	no	5	thin	quote_or_principle;official_resource;interview_or_video;book_blog_or_paper;performance_source
+p_irene_aldridge	Irene Aldridge	fund_manager	low	1	1	1	yes	yes	yes	no	no	no	no	no	no	no	no	5	thin	quote_or_principle;official_resource;interview_or_video;book_blog_or_paper;performance_source
+p_george_noble	George Noble	fund_manager	low	2	1	2	yes	yes	yes	no	no	no	no	no	no	no	yes	6	usable	quote_or_principle;official_resource;interview_or_video;book_blog_or_paper
+p_jeffrey_gundlach	Jeffrey Gundlach	fixed_income	medium	3	3	2	yes	yes	yes	yes	yes	no	no	no	no	no	no	7	usable	interview_or_video;book_blog_or_paper;performance_source
+p_daniel_iversen	Daniel Ivascyn	fixed_income	medium	3	2	2	yes	yes	yes	yes	yes	no	no	no	no	no	yes	8	usable	interview_or_video;book_blog_or_paper
+p_james_anderson	James Anderson	fund_manager	medium	2	1	2	no	yes	yes	no	yes	no	no	no	no	no	no	5	thin	life_summary;quote_or_principle;interview_or_video;book_blog_or_paper;performance_source
+p_tom_slater	Tom Slater	fund_manager	medium	2	1	2	no	yes	yes	no	yes	no	no	no	no	no	no	5	thin	life_summary;quote_or_principle;interview_or_video;book_blog_or_paper;performance_source
+p_samire_arora	Samir Arora	fund_manager	low	2	1	1	no	yes	yes	no	yes	no	no	no	no	no	no	5	thin	life_summary;quote_or_principle;interview_or_video;book_blog_or_paper;performance_source
+p_trader_krieger	Andy Krieger	trader	low	2	1	1	no	yes	yes	no	yes	no	no	no	no	no	no	5	thin	life_summary;quote_or_principle;interview_or_video;book_blog_or_paper;performance_source
+p_trader_marcus	Michael Marcus	trader	low	2	1	1	no	yes	yes	no	no	no	no	no	no	no	no	4	thin	life_summary;quote_or_principle;official_resource;interview_or_video;book_blog_or_paper;performance_source
+p_trader_victor_sperandeo	Victor Sperandeo	trader	low	2	1	1	no	yes	yes	no	yes	no	no	no	no	no	no	5	thin	life_summary;quote_or_principle;interview_or_video;book_blog_or_paper;performance_source
+p_trader_toby_crabel	Toby Crabel	trader	low	2	1	1	no	yes	yes	no	yes	no	no	no	no	no	no	5	thin	life_summary;quote_or_principle;interview_or_video;book_blog_or_paper;performance_source
+p_trader_blair_hull	Blair Hull	trader	low	2	1	1	no	yes	yes	no	yes	no	no	no	no	no	no	5	thin	life_summary;quote_or_principle;interview_or_video;book_blog_or_paper;performance_source
+p_trader_jeff_yass	Jeff Yass	trader	low	2	1	1	no	yes	yes	no	no	no	no	no	no	no	no	4	thin	life_summary;quote_or_principle;official_resource;interview_or_video;book_blog_or_paper;performance_source
+p_pe_orlando_bravo	Orlando Bravo	private_equity	low	3	2	1	yes	yes	yes	yes	yes	no	no	no	no	no	no	7	usable	interview_or_video;book_blog_or_paper;performance_source
+p_pe_robert_smith	Robert F. Smith	private_equity	low	3	2	1	yes	yes	yes	yes	yes	no	no	no	no	no	no	7	usable	interview_or_video;book_blog_or_paper;performance_source
+p_pe_marc_rowan	Marc Rowan	private_equity	low	3	3	1	yes	yes	yes	yes	yes	no	no	no	no	no	no	7	usable	interview_or_video;book_blog_or_paper;performance_source
+p_pe_josh_harris	Josh Harris	private_equity	low	3	3	1	yes	yes	yes	yes	yes	no	no	no	no	no	no	7	usable	interview_or_video;book_blog_or_paper;performance_source
+p_pe_joseph_bae	Joseph Bae	private_equity	low	2	2	1	yes	yes	yes	yes	yes	no	no	no	no	no	no	7	usable	interview_or_video;book_blog_or_paper;performance_source
+p_pe_scott_nuttall	Scott Nuttall	private_equity	low	2	2	1	yes	yes	yes	yes	yes	no	no	no	no	no	no	7	usable	interview_or_video;book_blog_or_paper;performance_source
+p_pe_jon_gray	Jon Gray	private_equity	low	3	3	1	yes	yes	yes	yes	yes	no	no	no	no	no	no	7	usable	interview_or_video;book_blog_or_paper;performance_source
+p_pe_jim_coulter	Jim Coulter	private_equity	low	3	2	1	yes	yes	yes	yes	yes	no	no	no	no	no	no	7	usable	interview_or_video;book_blog_or_paper;performance_source
+p_pe_david_bonderman	David Bonderman	private_equity	low	3	3	1	yes	yes	yes	yes	yes	no	no	no	no	no	no	7	usable	interview_or_video;book_blog_or_paper;performance_source
+p_pe_egon_durban	Egon Durban	private_equity	low	2	3	1	yes	yes	yes	yes	yes	no	no	no	no	no	no	7	usable	interview_or_video;book_blog_or_paper;performance_source
+p_hf_boaz_weinstein	Boaz Weinstein	fund_manager	low	3	3	1	yes	yes	yes	yes	yes	no	no	no	no	no	no	7	usable	interview_or_video;book_blog_or_paper;performance_source
+p_hf_mark_baum	Steve Eisman	fund_manager	low	2	1	1	no	yes	yes	no	no	no	no	no	no	no	no	4	thin	life_summary;quote_or_principle;official_resource;interview_or_video;book_blog_or_paper;performance_source
+p_hf_kyle_bass	Kyle Bass	fund_manager	low	3	2	1	yes	yes	yes	yes	yes	no	no	no	no	no	no	7	usable	interview_or_video;book_blog_or_paper;performance_source
+p_hf_mark_spitznagel	Mark Spitznagel	fund_manager	low	2	1	1	no	yes	yes	no	no	no	no	no	no	no	no	4	thin	life_summary;quote_or_principle;official_resource;interview_or_video;book_blog_or_paper;performance_source
+p_hf_nassim_taleb	Nassim Nicholas Taleb	trader	low	2	1	1	no	yes	yes	no	no	no	no	no	no	no	no	4	thin	life_summary;quote_or_principle;official_resource;interview_or_video;book_blog_or_paper;performance_source
+p_hf_alan_howard	Alan Howard	fund_manager	low	3	2	1	yes	yes	yes	yes	yes	no	no	no	no	no	no	7	usable	interview_or_video;book_blog_or_paper;performance_source
+p_hf_michael_platt	Michael Platt	fund_manager	low	3	2	1	yes	yes	yes	yes	yes	no	no	no	no	no	no	7	usable	interview_or_video;book_blog_or_paper;performance_source
+p_hf_leda_braga	Leda Braga	fund_manager	low	3	3	1	yes	yes	yes	yes	yes	no	no	no	no	no	no	7	usable	interview_or_video;book_blog_or_paper;performance_source
+p_hf_david_harding	David Harding	fund_manager	low	2	1	1	no	yes	yes	no	no	no	no	no	no	no	no	4	thin	life_summary;quote_or_principle;official_resource;interview_or_video;book_blog_or_paper;performance_source
+p_hf_bill_dunn	Bill Dunn	trader	low	2	1	1	no	yes	yes	no	no	no	no	no	no	no	no	4	thin	life_summary;quote_or_principle;official_resource;interview_or_video;book_blog_or_paper;performance_source
+p_hf_jerry_parker	Jerry Parker	trader	low	2	1	1	no	yes	yes	no	yes	no	no	no	no	no	no	5	thin	life_summary;quote_or_principle;interview_or_video;book_blog_or_paper;performance_source
+p_hf_arminio_fraga	Arminio Fraga	fund_manager	low	2	1	1	no	yes	yes	no	no	no	no	no	no	no	no	4	thin	life_summary;quote_or_principle;official_resource;interview_or_video;book_blog_or_paper;performance_source
+p_venture_vinod_khosla	Vinod Khosla	venture	low	3	3	1	yes	yes	yes	yes	yes	no	no	no	no	no	no	7	usable	interview_or_video;book_blog_or_paper;performance_source
+p_venture_reid_hoffman	Reid Hoffman	venture	low	2	1	1	no	yes	yes	no	yes	no	no	no	no	no	no	5	thin	life_summary;quote_or_principle;interview_or_video;book_blog_or_paper;performance_source
+p_venture_mike_volpi	Mike Volpi	venture	low	2	1	1	no	yes	yes	no	yes	no	no	no	no	no	no	5	thin	life_summary;quote_or_principle;interview_or_video;book_blog_or_paper;performance_source
+p_venture_sonali_de_rycker	Sonali De Rycker	venture	low	2	1	1	no	yes	yes	no	yes	no	no	no	no	no	no	5	thin	life_summary;quote_or_principle;interview_or_video;book_blog_or_paper;performance_source
+p_venture_matt_cohler	Matt Cohler	venture	low	2	1	1	no	yes	yes	no	no	no	no	no	no	no	no	4	thin	life_summary;quote_or_principle;official_resource;interview_or_video;book_blog_or_paper;performance_source
+p_venture_mamoon_hamid	Mamoon Hamid	venture	low	2	1	1	no	yes	yes	no	yes	no	no	no	no	no	no	5	thin	life_summary;quote_or_principle;interview_or_video;book_blog_or_paper;performance_source
+p_venture_pat_grady	Pat Grady	venture	low	2	1	1	no	yes	yes	no	no	no	no	no	no	no	no	4	thin	life_summary;quote_or_principle;official_resource;interview_or_video;book_blog_or_paper;performance_source
+p_venture_hemant_taneja	Hemant Taneja	venture	low	2	1	1	no	yes	yes	no	yes	no	no	no	no	no	no	5	thin	life_summary;quote_or_principle;interview_or_video;book_blog_or_paper;performance_source
+p_venture_duane_kuang	Duane Kuang	venture	low	2	1	1	no	yes	yes	no	yes	no	no	no	no	no	no	5	thin	life_summary;quote_or_principle;interview_or_video;book_blog_or_paper;performance_source
+p_venture_gary_rieschel	Gary Rieschel	venture	low	2	1	1	no	yes	yes	no	yes	no	no	no	no	no	no	5	thin	life_summary;quote_or_principle;interview_or_video;book_blog_or_paper;performance_source
+p_venture_nisa_leung	Nisa Leung	venture	low	2	1	1	no	yes	yes	no	no	no	no	no	no	no	no	4	thin	life_summary;quote_or_principle;official_resource;interview_or_video;book_blog_or_paper;performance_source
+p_venture_lei_jun	Lei Jun	venture	low	2	1	1	no	yes	yes	no	yes	no	no	no	no	no	no	5	thin	life_summary;quote_or_principle;interview_or_video;book_blog_or_paper;performance_source
+p_venture_fang_fenglei	Fang Fenglei	private_equity	low	2	1	1	no	yes	yes	no	no	no	no	no	no	no	no	4	thin	life_summary;quote_or_principle;official_resource;interview_or_video;book_blog_or_paper;performance_source
+p_pe_john_zhao	John Zhao	private_equity	low	2	1	1	no	yes	yes	no	yes	no	no	no	no	no	no	5	thin	life_summary;quote_or_principle;interview_or_video;book_blog_or_paper;performance_source
+p_global_macro_felix_zulauf	Felix Zulauf	macro	low	2	1	1	no	yes	yes	no	yes	no	no	no	no	no	no	5	thin	life_summary;quote_or_principle;interview_or_video;book_blog_or_paper;performance_source
+p_global_macro_jim_rogers	Jim Rogers	fund_manager	medium	3	3	3	yes	yes	yes	yes	yes	no	no	no	no	no	no	7	usable	interview_or_video;book_blog_or_paper;performance_source
+p_personal_david_ryan	David Ryan	trader	low	2	1	1	no	yes	yes	no	no	no	no	no	no	no	no	4	thin	life_summary;quote_or_principle;official_resource;interview_or_video;book_blog_or_paper;performance_source
+p_personal_larry_williams	Larry Williams	trader	low	2	1	1	no	yes	yes	no	yes	no	no	no	no	no	no	5	thin	life_summary;quote_or_principle;interview_or_video;book_blog_or_paper;performance_source
+p_personal_monroe_trout	Monroe Trout	trader	low	2	1	1	no	yes	yes	no	no	no	no	no	no	no	no	4	thin	life_summary;quote_or_principle;official_resource;interview_or_video;book_blog_or_paper;performance_source
+p_fund_christopher_davis	Christopher Davis	fund_manager	low	2	1	1	no	yes	yes	no	yes	no	no	no	no	no	no	5	thin	life_summary;quote_or_principle;interview_or_video;book_blog_or_paper;performance_source
+p_fund_brian_rogers	Brian Rogers	fund_manager	low	2	1	1	no	yes	yes	no	no	no	no	no	no	no	no	4	thin	life_summary;quote_or_principle;official_resource;interview_or_video;book_blog_or_paper;performance_source
+p_fund_thomas_rowe_price	Thomas Rowe Price Jr.	master	medium	2	1	2	no	yes	yes	no	yes	no	no	no	no	no	no	5	thin	life_summary;quote_or_principle;interview_or_video;book_blog_or_paper;performance_source
+p_fund_henry_singleton	Henry Singleton	allocator	low	2	2	1	yes	yes	yes	yes	no	no	no	no	no	no	no	6	usable	official_resource;interview_or_video;book_blog_or_paper;performance_source
+p_fund_leon_cooperman	Leon Cooperman	fund_manager	low	2	1	1	no	yes	yes	no	no	no	no	no	no	no	no	4	thin	life_summary;quote_or_principle;official_resource;interview_or_video;book_blog_or_paper;performance_source
+p_scott_minerd	Scott Minerd	fixed_income	low	3	2	1	yes	yes	yes	yes	yes	no	no	no	no	no	no	7	usable	interview_or_video;book_blog_or_paper;performance_source
+p_dan_fuss	Dan Fuss	fixed_income	low	2	1	1	yes	yes	yes	no	yes	no	no	no	no	no	no	6	usable	quote_or_principle;interview_or_video;book_blog_or_paper;performance_source
+p_michael_hasenstab	Michael Hasenstab	fixed_income	low	2	1	1	yes	yes	yes	no	yes	no	no	no	no	no	no	6	usable	quote_or_principle;interview_or_video;book_blog_or_paper;performance_source
+p_hugh_young	Hugh Young	fund_manager	low	2	2	1	yes	yes	yes	yes	no	no	no	no	no	no	no	6	usable	official_resource;interview_or_video;book_blog_or_paper;performance_source
+p_angus_tulloch	Angus Tulloch	fund_manager	low	2	2	1	yes	yes	yes	yes	no	no	no	no	no	no	no	6	usable	official_resource;interview_or_video;book_blog_or_paper;performance_source
+p_david_gait	David Gait	fund_manager	low	2	2	1	yes	yes	yes	yes	no	no	no	no	no	no	no	6	usable	official_resource;interview_or_video;book_blog_or_paper;performance_source
+p_richard_woolnough	Richard Woolnough	fixed_income	low	2	3	1	yes	yes	yes	yes	no	no	no	no	no	no	no	6	usable	official_resource;interview_or_video;book_blog_or_paper;performance_source
+p_john_hempton	John Hempton	fund_manager	low	2	1	1	yes	yes	yes	no	yes	no	no	no	no	no	no	6	usable	quote_or_principle;interview_or_video;book_blog_or_paper;performance_source
+p_chris_mackay	Chris Mackay	fund_manager	low	3	3	1	yes	yes	yes	yes	yes	no	no	no	no	no	no	7	usable	interview_or_video;book_blog_or_paper;performance_source
+p_david_webb	David Webb	retail_or_independent	low	2	2	1	yes	yes	yes	yes	no	no	no	no	no	no	no	6	usable	official_resource;interview_or_video;book_blog_or_paper;performance_source
+p_zhao_jun	Zhao Jun	fund_manager	low	2	3	1	yes	yes	yes	yes	no	no	no	no	no	no	no	6	usable	official_resource;interview_or_video;book_blog_or_paper;performance_source
+p_cao_mingchang	Cao Mingchang	fund_manager	low	2	1	1	yes	yes	yes	no	no	no	no	no	no	no	no	5	thin	quote_or_principle;official_resource;interview_or_video;book_blog_or_paper;performance_source
+p_zhou_yingbo	Zhou Yingbo	fund_manager	low	2	3	1	yes	yes	yes	yes	no	no	no	no	no	no	no	6	usable	official_resource;interview_or_video;book_blog_or_paper;performance_source
+p_liu_yanchun	Liu Yanchun	fund_manager	low	2	3	1	yes	yes	yes	yes	no	no	no	no	no	no	no	6	usable	official_resource;interview_or_video;book_blog_or_paper;performance_source
+p_ge_lan	Ge Lan	fund_manager	low	2	3	1	yes	yes	yes	yes	no	no	no	no	no	no	no	6	usable	official_resource;interview_or_video;book_blog_or_paper;performance_source
+p_xiao_nan	Xiao Nan	fund_manager	low	2	3	1	yes	yes	yes	yes	no	no	no	no	no	no	no	6	usable	official_resource;interview_or_video;book_blog_or_paper;performance_source
+p_lin_lijun	Lin Lijun	fund_manager	low	2	1	1	yes	yes	yes	no	no	no	no	no	no	no	no	5	thin	quote_or_principle;official_resource;interview_or_video;book_blog_or_paper;performance_source
+p_sanjay_bakshi	Sanjay Bakshi	retail_or_independent	low	2	3	1	yes	yes	yes	yes	no	no	no	no	no	no	no	6	usable	official_resource;interview_or_video;book_blog_or_paper;performance_source
+p_madhu_kela	Madhu Kela	fund_manager	low	2	3	1	yes	yes	yes	yes	no	no	no	no	no	no	no	6	usable	official_resource;interview_or_video;book_blog_or_paper;performance_source
+p_sunil_singhania	Sunil Singhania	fund_manager	low	2	1	1	yes	yes	yes	no	yes	no	no	no	no	no	no	6	usable	quote_or_principle;interview_or_video;book_blog_or_paper;performance_source
+p_kenneth_andrade	Kenneth Andrade	fund_manager	low	2	3	1	yes	yes	yes	yes	no	no	no	no	no	no	no	6	usable	official_resource;interview_or_video;book_blog_or_paper;performance_source
+p_ashish_dhawan	Ashish Dhawan	fund_manager	low	2	1	1	yes	yes	yes	no	yes	no	no	no	no	no	no	6	usable	quote_or_principle;interview_or_video;book_blog_or_paper;performance_source
+p_shailendra_singh	Shailendra Singh	venture	low	2	1	1	yes	yes	yes	no	yes	no	no	no	no	no	no	6	usable	quote_or_principle;interview_or_video;book_blog_or_paper;performance_source
+p_sanjeev_bikhchandani	Sanjeev Bikhchandani	venture	low	2	1	1	yes	yes	yes	no	yes	no	no	no	no	no	no	6	usable	quote_or_principle;interview_or_video;book_blog_or_paper;performance_source
+p_don_valentine	Don Valentine	venture	high	2	3	2	yes	yes	yes	yes	no	no	no	no	no	no	no	6	usable	official_resource;interview_or_video;book_blog_or_paper;performance_source
+p_georges_doriot	Georges Doriot	venture	high	1	2	1	yes	yes	yes	yes	no	no	no	no	no	no	no	6	usable	official_resource;interview_or_video;book_blog_or_paper;performance_source
+p_arthur_rock	Arthur Rock	venture	high	1	3	1	yes	yes	yes	yes	no	no	no	no	no	no	no	6	usable	official_resource;interview_or_video;book_blog_or_paper;performance_source
+p_andre_kostolany	André Kostolany	master	high	1	1	1	yes	yes	yes	yes	no	no	no	no	no	no	no	6	usable	official_resource;interview_or_video;book_blog_or_paper;performance_source
+p_li_ka_shing	Li Ka-shing	allocator	high	1	3	1	yes	yes	yes	yes	no	no	no	no	no	no	no	6	usable	official_resource;interview_or_video;book_blog_or_paper;performance_source
+p_nelson_peltz	Nelson Peltz	fund_manager	high	1	3	1	yes	yes	yes	yes	no	no	no	no	no	no	no	6	usable	official_resource;interview_or_video;book_blog_or_paper;performance_source
+p_bill_ruane	Bill Ruane	fund_manager	high	1	2	1	yes	yes	yes	yes	no	no	no	no	no	no	no	6	usable	official_resource;interview_or_video;book_blog_or_paper;performance_source
+p_bernard_baruch	Bernard Baruch	master	medium	1	1	1	yes	yes	yes	yes	no	no	no	no	no	no	no	6	usable	official_resource;interview_or_video;book_blog_or_paper;performance_source
+p_michael_price	Michael Price	fund_manager	high	1	2	1	yes	yes	yes	yes	no	no	no	no	no	no	no	6	usable	official_resource;interview_or_video;book_blog_or_paper;performance_source
+p_eddie_lampert	Eddie Lampert	fund_manager	medium	1	2	1	yes	yes	yes	yes	no	no	no	no	no	no	no	6	usable	official_resource;interview_or_video;book_blog_or_paper;performance_source
+p_korekawa_ginzo	Ginzō Korekawa	retail_or_independent	medium	1	1	1	yes	yes	yes	yes	no	no	no	no	no	no	no	6	usable	official_resource;interview_or_video;book_blog_or_paper;performance_source
+p_yoshiaki_murakami	Yoshiaki Murakami	fund_manager	medium	1	1	1	yes	yes	yes	yes	no	no	no	no	no	no	no	6	usable	official_resource;interview_or_video;book_blog_or_paper;performance_source
+p_cheah_cheng_hye	Cheah Cheng Hye	fund_manager	medium	1	1	1	yes	yes	yes	yes	no	no	no	no	no	no	no	6	usable	official_resource;interview_or_video;book_blog_or_paper;performance_source
+p_hetty_green	Hetty Green	retail_or_independent	medium	1	1	1	yes	yes	yes	yes	no	no	no	no	no	no	no	6	usable	official_resource;interview_or_video;book_blog_or_paper;performance_source
+p_whitney_tilson	Whitney Tilson	fund_manager	medium	1	1	1	yes	yes	yes	yes	no	no	no	no	no	no	no	6	usable	official_resource;interview_or_video;book_blog_or_paper;performance_source
+p_martin_whitman	Martin Whitman	fund_manager	high	3	2	2	yes	yes	yes	yes	yes	no	no	no	no	no	yes	8	usable	interview_or_video;book_blog_or_paper
+p_christopher_browne	Christopher Browne	fund_manager	high	3	2	2	yes	yes	yes	yes	yes	no	no	no	no	no	yes	8	usable	interview_or_video;book_blog_or_paper
+p_glenn_greenberg	Glenn Greenberg	fund_manager	high	3	2	2	yes	yes	yes	yes	no	no	no	no	no	no	yes	7	usable	official_resource;interview_or_video;book_blog_or_paper
+p_charles_brandes	Charles Brandes	fund_manager	high	3	2	2	yes	yes	yes	yes	yes	no	no	no	no	no	yes	8	usable	interview_or_video;book_blog_or_paper
+p_robert_rodriguez	Robert Rodriguez	fund_manager	high	3	2	2	yes	yes	yes	yes	yes	no	no	no	no	no	yes	8	usable	interview_or_video;book_blog_or_paper
+p_chuck_royce	Chuck Royce	fund_manager	high	3	2	2	yes	yes	yes	yes	yes	no	no	no	no	no	yes	8	usable	interview_or_video;book_blog_or_paper
+p_kenneth_heebner	Kenneth Heebner	fund_manager	high	3	2	2	yes	yes	yes	yes	yes	no	no	no	no	no	yes	8	usable	interview_or_video;book_blog_or_paper
+p_wallace_weitz	Wallace Weitz	fund_manager	high	3	2	2	yes	yes	yes	yes	yes	no	no	no	no	no	yes	8	usable	interview_or_video;book_blog_or_paper
+p_boone_pickens	T. Boone Pickens	fund_manager	high	3	3	2	yes	yes	yes	yes	no	no	no	no	no	no	yes	7	usable	official_resource;interview_or_video;book_blog_or_paper
+p_tom_perkins	Tom Perkins	venture	high	2	3	2	yes	yes	yes	yes	yes	no	no	no	no	no	no	7	usable	interview_or_video;book_blog_or_paper;performance_source
+p_jerome_kohlberg	Jerome Kohlberg Jr.	private_equity	high	2	3	2	yes	yes	yes	yes	yes	no	no	no	no	no	no	7	usable	interview_or_video;book_blog_or_paper;performance_source
+p_pete_peterson	Pete Peterson	private_equity	high	2	2	2	yes	yes	yes	yes	yes	no	no	no	no	no	no	7	usable	interview_or_video;book_blog_or_paper;performance_source
+p_kirk_kerkorian	Kirk Kerkorian	fund_manager	high	1	3	1	yes	yes	yes	yes	no	no	no	no	no	no	no	6	usable	official_resource;interview_or_video;book_blog_or_paper;performance_source
+p_james_goldsmith	James Goldsmith	fund_manager	high	1	2	1	yes	yes	yes	yes	no	no	no	no	no	no	no	6	usable	official_resource;interview_or_video;book_blog_or_paper;performance_source
+p_robert_wilson	Robert W. Wilson	fund_manager	medium	1	1	1	yes	yes	yes	yes	no	no	no	no	no	no	no	6	usable	official_resource;interview_or_video;book_blog_or_paper;performance_source
+p_john_w_henry	John W. Henry	trader	high	1	2	1	yes	yes	yes	yes	no	no	no	no	no	no	no	6	usable	official_resource;interview_or_video;book_blog_or_paper;performance_source
+p_philip_carret	Philip Carret	master	high	2	2	2	yes	yes	yes	yes	yes	no	no	no	no	no	no	7	usable	interview_or_video;book_blog_or_paper;performance_source
+p_ralph_wanger	Ralph Wanger	fund_manager	high	1	2	1	yes	yes	yes	yes	no	no	no	no	no	no	no	6	usable	official_resource;interview_or_video;book_blog_or_paper;performance_source
+p_shelby_davis	Shelby Cullom Davis	fund_manager	high	1	1	1	yes	yes	yes	yes	no	no	no	no	no	no	no	6	usable	official_resource;interview_or_video;book_blog_or_paper;performance_source
+p_richard_donchian	Richard Donchian	trader	high	1	2	1	yes	yes	yes	yes	no	no	no	no	no	no	no	6	usable	official_resource;interview_or_video;book_blog_or_paper;performance_source
